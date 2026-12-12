@@ -1,0 +1,306 @@
+[
+  {
+    "id": "01",
+    "name": "投影文字",
+    "crop": [
+      256,
+      218,
+      380
+    ],
+    "seed": 41,
+    "pixels": "ac833809bed198010632a5b22b26fc54bde5eb64d4d89c4faa122f2fe8e771b4",
+    "figure_sha256": "3eb74c18ba6d37e3d7a285514e2f9f506c2931ec077e2104fe9253ed55b4c776",
+    "measures": {
+      "input": {
+        "change_mae255": 0.0,
+        "chroma_std": 25.319787979125977,
+        "luma_step": 7.115077972412109,
+        "output_sha256": "bb35b3f041851fe2658591faa723ef80b30688ed351e9835e041c0ad1729bf30"
+      },
+      "scaled": {
+        "change_mae255": 0.45324793457984924,
+        "chroma_std": 24.693193435668945,
+        "luma_step": 7.102100372314453,
+        "output_sha256": "fa4721f185345e5bbb346f55219c40f8e4a689dd6d8d56a8f3eea22d1306b665"
+      },
+      "rgb": {
+        "change_mae255": 4.1624674797058105,
+        "chroma_std": 21.22513198852539,
+        "luma_step": 4.8129472732543945,
+        "output_sha256": "2c846e7fe787c3d5f8bc78234acd9c94a679b4878a50e7d8b09453e754259d63"
+      },
+      "native": {
+        "change_mae255": 4.916904449462891,
+        "chroma_std": 21.022581100463867,
+        "luma_step": 4.386052131652832,
+        "output_sha256": "7f9f87e0e9a1e7f5bac579cbe74c73d9e4674578e622ec9c4f990688091ab9f5"
+      }
+    }
+  },
+  {
+    "id": "02",
+    "name": "北极熊屏摄",
+    "crop": [
+      170,
+      198,
+      418
+    ],
+    "seed": 41,
+    "pixels": "0c6969d49b1b69d5bb47a6f4ca2df4d5938c68e74f9fbf72d1a3d0d0d4c521ab",
+    "figure_sha256": "88bbd2c91ab25f90a04f73a2f9016c1d5a3724e2a1f34fb2bebae3daa0c8663b",
+    "measures": {
+      "input": {
+        "change_mae255": 0.0,
+        "chroma_std": 23.339305877685547,
+        "luma_step": 7.150388240814209,
+        "output_sha256": "c9bbb61d6e65bd717ba8662640ea71692ac1fac679a300749769624c323413ed"
+      },
+      "scaled": {
+        "change_mae255": 1.7000068426132202,
+        "chroma_std": 22.413455963134766,
+        "luma_step": 7.102545261383057,
+        "output_sha256": "959000cf504df56c5c515080ed6cc2cf9fea0f64e97926fd05daf1728fef57d6"
+      },
+      "rgb": {
+        "change_mae255": 4.341704845428467,
+        "chroma_std": 20.85550880432129,
+        "luma_step": 4.374552249908447,
+        "output_sha256": "b02b075a2cc163a9ba3e3502b18dd0497499c42d7f4e4eb137b8563eb30d3ae4"
+      },
+      "native": {
+        "change_mae255": 4.3467183113098145,
+        "chroma_std": 21.016803741455078,
+        "luma_step": 4.305961608886719,
+        "output_sha256": "cf603329498ca20796f7ae5a26d227ea3f0079f847e21c1238806dd4f9001e96"
+      }
+    }
+  },
+  {
+    "id": "03",
+    "name": "鲨鱼屏摄",
+    "crop": [
+      0,
+      22,
+      320
+    ],
+    "seed": 41,
+    "pixels": "7942a08fb720b977d2c5594f22ed811354d02afa7d844ed08e4101dc72cd4064",
+    "figure_sha256": "dd549bc23fe81e778f249e5a4f6af8d4167f4ebb1432ae26e180aac5d6d72661",
+    "measures": {
+      "input": {
+        "change_mae255": 0.0,
+        "chroma_std": 31.9581298828125,
+        "luma_step": 1.5569396018981934,
+        "output_sha256": "cba406af385c36f086a9925f0fe3dee7aba8304b3a84a7b3176353206e796f7e"
+      },
+      "scaled": {
+        "change_mae255": 0.41848957538604736,
+        "chroma_std": 31.318504333496094,
+        "luma_step": 1.5669875144958496,
+        "output_sha256": "99aa28694af8585b2efc4a2cf756dcdfa63dde71a44ab2f053fd82893fd903ba"
+      },
+      "rgb": {
+        "change_mae255": 2.178189992904663,
+        "chroma_std": 28.826812744140625,
+        "luma_step": 1.3583652973175049,
+        "output_sha256": "8e5bc36be84771b958458ccb03251fcc2f8da4ebd8735645b7fdc3fa90e02983"
+      },
+      "native": {
+        "change_mae255": 2.5740559101104736,
+        "chroma_std": 29.13175392150879,
+        "luma_step": 1.4075922966003418,
+        "output_sha256": "1c9050e270b536f82c951d98cd789c1858a6f2954e41089b3c6a4c5b910838de"
+      }
+    }
+  },
+  {
+    "id": "04",
+    "name": "系统设置",
+    "crop": [
+      6,
+      597,
+      280
+    ],
+    "seed": 41,
+    "pixels": "9e596e3eabbd4beb237d64010d5a203aebdf20c6b45cc65eb394a2d473f538b1",
+    "figure_sha256": "42a99f5aba10e0ca127fa38519451459c3ec93a0143a102079fc9ab32f87f812",
+    "measures": {
+      "input": {
+        "change_mae255": 0.0,
+        "chroma_std": 7.9242939949035645,
+        "luma_step": 3.061981201171875,
+        "output_sha256": "9720357ec8161b49fd88d644520009091764ccd5a0e1685187bf1e6e11375ec2"
+      },
+      "scaled": {
+        "change_mae255": 2.54498291015625,
+        "chroma_std": 7.3957624435424805,
+        "luma_step": 3.057490110397339,
+        "output_sha256": "adcde3249339d44f0f2c91173fdbf7712734710e242dffe2c0be90693327cd06"
+      },
+      "rgb": {
+        "change_mae255": 1.9581547975540161,
+        "chroma_std": 6.4266357421875,
+        "luma_step": 2.490359306335449,
+        "output_sha256": "e224a9ff378c908aaa3e57b9be438653af31165ad019d36305f14a4f8be51d86"
+      },
+      "native": {
+        "change_mae255": 1.4002125263214111,
+        "chroma_std": 6.6129255294799805,
+        "luma_step": 2.573613405227661,
+        "output_sha256": "c9df2f3b56cc927b1be59360921fd1e899bd027a9193806999334a9a95d2a24f"
+      }
+    }
+  },
+  {
+    "id": "05",
+    "name": "衬衫织纹",
+    "crop": [
+      181,
+      17,
+      386
+    ],
+    "seed": 41,
+    "pixels": "31f6a4f0da4bb55b5a051671050c46dde09e434f1da91f24aa6ac974bf437aca",
+    "figure_sha256": "7f387818ef591a66d1d229a53e535398bef3e7a0033aed16679ce68122e48120",
+    "measures": {
+      "input": {
+        "change_mae255": 0.0,
+        "chroma_std": 5.448917388916016,
+        "luma_step": 21.607563018798828,
+        "output_sha256": "c325257c6d0b1d061870f6be94d1e92b9d749865350ea3b6658b1f4986fbc7ba"
+      },
+      "scaled": {
+        "change_mae255": 3.3707234859466553,
+        "chroma_std": 5.029038906097412,
+        "luma_step": 21.164854049682617,
+        "output_sha256": "3bd53e43ef1578051fa73f87553280ee819060faf098a8e1f1cd420083ed83c9"
+      },
+      "rgb": {
+        "change_mae255": 27.321969985961914,
+        "chroma_std": 4.47874116897583,
+        "luma_step": 4.774869918823242,
+        "output_sha256": "eb2f99e417ef8b7448e6aee7bcb969b852c5488d40de51093176f253095fb19e"
+      },
+      "native": {
+        "change_mae255": 26.78997039794922,
+        "chroma_std": 4.656814098358154,
+        "luma_step": 4.917940139770508,
+        "output_sha256": "61b55f254ddb00d8304f5435db1e207e04b64a59a0b22214a807ac2e5abc3ec5"
+      }
+    }
+  },
+  {
+    "id": "06",
+    "name": "SQL 代码",
+    "crop": [
+      198,
+      19,
+      680
+    ],
+    "seed": 41,
+    "pixels": "0a8cdeb402cf56f6f7f76c5e3377713b5ce26d99e942601238a01fa6e9ed67da",
+    "figure_sha256": "1157e1862dfedc0c8aca46454f6d098b4cc54c969a8d394b0906297e67ab7de6",
+    "measures": {
+      "input": {
+        "change_mae255": 0.0,
+        "chroma_std": 14.77880859375,
+        "luma_step": 2.8771562576293945,
+        "output_sha256": "db4631667af658bdd48a04137855c59277421972f8d66e68b9672345467f0413"
+      },
+      "scaled": {
+        "change_mae255": 1.5700677633285522,
+        "chroma_std": 13.664141654968262,
+        "luma_step": 2.9100606441497803,
+        "output_sha256": "3d45289ac378af1b4d9430a257ca5a3578af4b6b5f0c43671b0e178043c45deb"
+      },
+      "rgb": {
+        "change_mae255": 2.8663394451141357,
+        "chroma_std": 12.088894844055176,
+        "luma_step": 1.9857271909713745,
+        "output_sha256": "aef0c296d74086e70fa4f298b9b730a16e5cb0be78fdaa6bebe2e085126b455e"
+      },
+      "native": {
+        "change_mae255": 2.957343578338623,
+        "chroma_std": 12.14404582977295,
+        "luma_step": 1.995636224746704,
+        "output_sha256": "cbb3223f0efe109ce852c61f0b43b1155b8355df50ecea86aa051b137ab54c0c"
+      }
+    }
+  },
+  {
+    "id": "07",
+    "name": "文件管理器",
+    "crop": [
+      1186,
+      449,
+      920
+    ],
+    "seed": 41,
+    "pixels": "5996d34d81d71abc659fda7761cd9e37785ec69a67b2ddb2b9bf96c3f1d3d8f3",
+    "figure_sha256": "74033096f7c63e1d64f8d0e1f8be40560ee4f127d309942b5de4e39439e4778b",
+    "measures": {
+      "input": {
+        "change_mae255": 0.0,
+        "chroma_std": 16.812726974487305,
+        "luma_step": 6.951467990875244,
+        "output_sha256": "d25f61a44e8eb8d6f502eb9ef932166898a6dec97f0add7c276f07aaf636643e"
+      },
+      "scaled": {
+        "change_mae255": 1.7556742429733276,
+        "chroma_std": 14.612945556640625,
+        "luma_step": 6.728771209716797,
+        "output_sha256": "dd9e7a74d12f930b9441738b5e2f8bf17e3f31932dcc58c4852be7409e3e4a09"
+      },
+      "rgb": {
+        "change_mae255": 7.04081916809082,
+        "chroma_std": 9.66440200805664,
+        "luma_step": 1.0863127708435059,
+        "output_sha256": "2b077c4be5acd0d43a03bb94e4656617e1b6146107506052b09dd1554737572e"
+      },
+      "native": {
+        "change_mae255": 7.624626636505127,
+        "chroma_std": 9.514578819274902,
+        "luma_step": 1.177939772605896,
+        "output_sha256": "18b083a46b7caacaa243832317c0d699855ebf7bbadfa26fce1db1f40799eb4a"
+      }
+    }
+  },
+  {
+    "id": "08",
+    "name": "笔记本屏幕",
+    "crop": [
+      376,
+      470,
+      630
+    ],
+    "seed": 41,
+    "pixels": "3e00e3aaf59432901f426b9c806fe14e65a36eb019a335b9fdbedcb99c224196",
+    "figure_sha256": "f7156cad93cba908c83285a5fb9253afa27a7c24736e2d552d88d8b1dcb26281",
+    "measures": {
+      "input": {
+        "change_mae255": 0.0,
+        "chroma_std": 5.073834419250488,
+        "luma_step": 4.568942546844482,
+        "output_sha256": "f21dbe4230fad864fcf04ae3bf27dd541085d6c3ddd4318837edb205c0d97072"
+      },
+      "scaled": {
+        "change_mae255": 0.9658764004707336,
+        "chroma_std": 4.915560245513916,
+        "luma_step": 4.593507766723633,
+        "output_sha256": "5cb83c917ac8f57cf5eba346ed47202f9e7af4182d414e1efac5e18ee59bb798"
+      },
+      "rgb": {
+        "change_mae255": 2.489589214324951,
+        "chroma_std": 4.223445415496826,
+        "luma_step": 3.25708270072937,
+        "output_sha256": "4a4ca65565dc47975b9fa9e6dab8af8047874a082746124b293a43ea945b8597"
+      },
+      "native": {
+        "change_mae255": 2.529507875442505,
+        "chroma_std": 4.191051959991455,
+        "luma_step": 3.250718593597412,
+        "output_sha256": "72ba95ea9615e3816263fcb6a7c8c6e3e5a0beba695aed0a7baf83927eb5a96c"
+      }
+    }
+  }
+]

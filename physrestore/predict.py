@@ -8,6 +8,11 @@ from .train import network
 
 
 def load_model(arm, device):
+    if arm in ("screen-native", "screen-rgb", "screen-guarded"):
+        from .screen.inference import checkpoint
+        model = checkpoint("rgb" if arm=="screen-rgb" else "native", 41, device)
+        model.screen_guard = arm == "screen-guarded"
+        return model
     net = network(arm)
     path = OUT / "weights" / (arm + ".pt")
     record = read(OUT / "results" / (arm + ".json"))
@@ -27,13 +32,17 @@ def forward(model, x, flicker, protect=True):
 
 
 def neural(model, image, flicker, protect=True):
-    """Bound GPU memory. Large images share a global prediction and overlapping local residuals."""
+    """Use overlapping tiles, plus a thumbnail residual only for the mixed-task networks."""
+    native = getattr(model, "screen_only", False)
+    if native and flicker:
+        raise ValueError("Screen-only model cannot estimate flicker")
     h, w = image.shape[:2]
     tile = 256
     if max(h, w) <= tile:
         return forward(model, image[None], [flicker], protect)[0]
-    small = cv2.resize(image, (128, 128), interpolation=cv2.INTER_AREA)
-    correction = forward(model, small[None], [flicker], protect)[0] - small
+    if not native:
+        small = cv2.resize(image, (128, 128), interpolation=cv2.INTER_AREA)
+        correction = forward(model, small[None], [flicker], protect)[0] - small
     result = np.zeros_like(image)
     weight = np.zeros((h, w, 1), np.float32)
     def offsets(length):
@@ -48,19 +57,30 @@ def neural(model, image, flicker, protect=True):
             result[crop] += window * residual
             weight[crop] += window
     result /= weight
-    result *= .5
-    result += .5 * cv2.resize(correction, (w, h), interpolation=cv2.INTER_LINEAR)
+    if not native:
+        result *= .5
+        result += .5 * cv2.resize(correction, (w, h), interpolation=cv2.INTER_LINEAR)
     if not flicker:
         result -= result.mean((0, 1), keepdims=True)
     return np.clip(image + result, 0, 1)
 
 
 def restore(model, image, mode, *, fit_periodic=False):
+    if getattr(model, "screen_only", False) and (mode != "screen" or fit_periodic):
+        raise ValueError("Screen specialists require --mode screen without --fit-periodic")
     if mode not in ("auto", "screen", "flicker", "periodic"):
         raise ValueError(mode)
     h, w = image.shape[:2]
     device = next(model.parameters()).device
     info = {"requested": mode, "periodic_components": 0}
+    if getattr(model, "screen_guard", False):
+        from .screen.guard import decision
+        use_screen, value = decision(image)
+        info["screen_score"] = value
+        info["abstained"] = not use_screen
+        if not use_screen:
+            info["selected"] = "identity"
+            return image.copy(), info
     if mode == "auto":
         from .router import choose
         use_flicker, info["flicker_score"] = choose(image)

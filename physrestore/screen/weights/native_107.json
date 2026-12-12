@@ -1,0 +1,61 @@
+{
+  "arm": "native",
+  "seed": 107,
+  "updates": 800,
+  "init_sha256": "40159cacf1208214afcaa7d0c16b020434396fc0202f259dc50b8a03bb0850b2",
+  "schedule_sha256": "fa034ebfe6b8d6872e8b68638e78038c5146de6bb98cd77cf9af8f66f140c235",
+  "protocol_sha256": "686f2502a58834b2777bd56de65e56711089b7c85724f47185a35c96a3997969",
+  "crops_sha256": "a0b572fe7032713f16fe8df86e9005ed1aac2b977356e11e060797869e1af283",
+  "parameters": 2066630,
+  "device": "cuda",
+  "history": [
+    {
+      "step": 1,
+      "mean_loss": 0.08041774481534958,
+      "n": 1
+    },
+    {
+      "step": 100,
+      "mean_loss": 0.05161691829562187,
+      "n": 99
+    },
+    {
+      "step": 200,
+      "mean_loss": 0.04841593652963638,
+      "n": 100
+    },
+    {
+      "step": 300,
+      "mean_loss": 0.0445711612701416,
+      "n": 100
+    },
+    {
+      "step": 400,
+      "mean_loss": 0.04229661077260971,
+      "n": 100
+    },
+    {
+      "step": 500,
+      "mean_loss": 0.04492426663637161,
+      "n": 100
+    },
+    {
+      "step": 600,
+      "mean_loss": 0.040518928319215775,
+      "n": 100
+    },
+    {
+      "step": 700,
+      "mean_loss": 0.04363037645816803,
+      "n": 100
+    },
+    {
+      "step": 800,
+      "mean_loss": 0.04309540614485741,
+      "n": 100
+    }
+  ],
+  "allocated_MiB": 1231.65576171875,
+  "seconds": 77.75548100000015,
+  "weight_sha256": "9bca72fb884a22db3d825fa7ae36b3ce0d85a41e71304a829601b74f961120cb"
+}

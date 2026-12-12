@@ -1,0 +1,1212 @@
+{
+  "confirmation": {
+    "rows": [
+      {
+        "id": "confirmation_0021",
+        "family": "0021",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0467",
+        "family": "0467",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0385",
+        "family": "0385",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0186",
+        "family": "0186",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0258",
+        "family": "0258",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0054",
+        "family": "0054",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0115",
+        "family": "0115",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0027",
+        "family": "0027",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0436",
+        "family": "0436",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0431",
+        "family": "0431",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0151",
+        "family": "0151",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0231",
+        "family": "0231",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0024",
+        "family": "0024",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0215",
+        "family": "0215",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0175",
+        "family": "0175",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0389",
+        "family": "0389",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0350",
+        "family": "0350",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0138",
+        "family": "0138",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0106",
+        "family": "0106",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0304",
+        "family": "0304",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0286",
+        "family": "0286",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0479",
+        "family": "0479",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0257",
+        "family": "0257",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0287",
+        "family": "0287",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0269",
+        "family": "0269",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0109",
+        "family": "0109",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0489",
+        "family": "0489",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0466",
+        "family": "0466",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0134",
+        "family": "0134",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0379",
+        "family": "0379",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0296",
+        "family": "0296",
+        "group": "confirmation"
+      },
+      {
+        "id": "confirmation_0229",
+        "family": "0229",
+        "group": "confirmation"
+      }
+    ],
+    "sha256": "ddd5b1f86c29f509ffe22959652bd0c42b5dafbb91fc91209a395d74a0453c39"
+  },
+  "transfer": {
+    "rows": [
+      {
+        "id": "uhdm_0074",
+        "family": "0074",
+        "group": "uhdm"
+      },
+      {
+        "id": "uhdm_0088",
+        "family": "0088",
+        "group": "uhdm"
+      },
+      {
+        "id": "uhdm_0095",
+        "family": "0095",
+        "group": "uhdm"
+      },
+      {
+        "id": "uhdm_0096",
+        "family": "0096",
+        "group": "uhdm"
+      },
+      {
+        "id": "uhdm_0100",
+        "family": "0100",
+        "group": "uhdm"
+      },
+      {
+        "id": "uhdm_0102",
+        "family": "0102",
+        "group": "uhdm"
+      },
+      {
+        "id": "uhdm_0127",
+        "family": "0127",
+        "group": "uhdm"
+      },
+      {
+        "id": "uhdm_0149",
+        "family": "0149",
+        "group": "uhdm"
+      },
+      {
+        "id": "uhdm_0199",
+        "family": "0199",
+        "group": "uhdm"
+      },
+      {
+        "id": "uhdm_0216",
+        "family": "0216",
+        "group": "uhdm"
+      },
+      {
+        "id": "uhdm_0220",
+        "family": "0220",
+        "group": "uhdm"
+      },
+      {
+        "id": "uhdm_0232",
+        "family": "0232",
+        "group": "uhdm"
+      },
+      {
+        "id": "uhdm_0239",
+        "family": "0239",
+        "group": "uhdm"
+      },
+      {
+        "id": "uhdm_0250",
+        "family": "0250",
+        "group": "uhdm"
+      },
+      {
+        "id": "uhdm_0295",
+        "family": "0295",
+        "group": "uhdm"
+      },
+      {
+        "id": "uhdm_0369",
+        "family": "0369",
+        "group": "uhdm"
+      },
+      {
+        "id": "uhdm_0414",
+        "family": "0414",
+        "group": "uhdm"
+      },
+      {
+        "id": "uhdm_0416",
+        "family": "0416",
+        "group": "uhdm"
+      },
+      {
+        "id": "uhdm_0437",
+        "family": "0437",
+        "group": "uhdm"
+      },
+      {
+        "id": "uhdm_0448",
+        "family": "0448",
+        "group": "uhdm"
+      },
+      {
+        "id": "vdmoire_iphone_v24008_00030",
+        "family": "v24008",
+        "group": "vdmoire"
+      },
+      {
+        "id": "vdmoire_tcl_v24008_00030",
+        "family": "v24008",
+        "group": "vdmoire"
+      },
+      {
+        "id": "vdmoire_iphone_v26008_00030",
+        "family": "v26008",
+        "group": "vdmoire"
+      },
+      {
+        "id": "vdmoire_tcl_v26008_00030",
+        "family": "v26008",
+        "group": "vdmoire"
+      },
+      {
+        "id": "vdmoire_iphone_v10007_00030",
+        "family": "v10007",
+        "group": "vdmoire"
+      },
+      {
+        "id": "vdmoire_tcl_v10007_00030",
+        "family": "v10007",
+        "group": "vdmoire"
+      },
+      {
+        "id": "vdmoire_iphone_v10001_00030",
+        "family": "v10001",
+        "group": "vdmoire"
+      },
+      {
+        "id": "vdmoire_tcl_v10001_00030",
+        "family": "v10001",
+        "group": "vdmoire"
+      },
+      {
+        "id": "vdmoire_iphone_v10009_00030",
+        "family": "v10009",
+        "group": "vdmoire"
+      },
+      {
+        "id": "vdmoire_tcl_v10009_00030",
+        "family": "v10009",
+        "group": "vdmoire"
+      },
+      {
+        "id": "vdmoire_iphone_v21016_00030",
+        "family": "v21016",
+        "group": "vdmoire"
+      },
+      {
+        "id": "vdmoire_tcl_v21016_00030",
+        "family": "v21016",
+        "group": "vdmoire"
+      },
+      {
+        "id": "vdmoire_iphone_v21024_00030",
+        "family": "v21024",
+        "group": "vdmoire"
+      },
+      {
+        "id": "vdmoire_tcl_v21024_00030",
+        "family": "v21024",
+        "group": "vdmoire"
+      },
+      {
+        "id": "vdmoire_iphone_v22024_00030",
+        "family": "v22024",
+        "group": "vdmoire"
+      },
+      {
+        "id": "vdmoire_tcl_v22024_00030",
+        "family": "v22024",
+        "group": "vdmoire"
+      },
+      {
+        "id": "vdmoire_iphone_v10006_00030",
+        "family": "v10006",
+        "group": "vdmoire"
+      },
+      {
+        "id": "vdmoire_tcl_v10006_00030",
+        "family": "v10006",
+        "group": "vdmoire"
+      },
+      {
+        "id": "vdmoire_iphone_v20010_00030",
+        "family": "v20010",
+        "group": "vdmoire"
+      },
+      {
+        "id": "vdmoire_tcl_v20010_00030",
+        "family": "v20010",
+        "group": "vdmoire"
+      },
+      {
+        "id": "dcid_iphone_1_0003",
+        "family": "iphone_1_0003",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_1_0035",
+        "family": "iphone_1_0035",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_1_0040",
+        "family": "iphone_1_0040",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_1_0043",
+        "family": "iphone_1_0043",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_1_0069",
+        "family": "iphone_1_0069",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_1_0107",
+        "family": "iphone_1_0107",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_1_0109",
+        "family": "iphone_1_0109",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_1_0116",
+        "family": "iphone_1_0116",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_1_0122",
+        "family": "iphone_1_0122",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_1_0136",
+        "family": "iphone_1_0136",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_1_0165",
+        "family": "iphone_1_0165",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_1_0173",
+        "family": "iphone_1_0173",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_2_0025",
+        "family": "iphone_2_0025",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_2_0033",
+        "family": "iphone_2_0033",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_2_0045",
+        "family": "iphone_2_0045",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_2_0080",
+        "family": "iphone_2_0080",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_2_0098",
+        "family": "iphone_2_0098",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_2_0104",
+        "family": "iphone_2_0104",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_2_0114",
+        "family": "iphone_2_0114",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_2_0134",
+        "family": "iphone_2_0134",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_2_0142",
+        "family": "iphone_2_0142",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_2_0161",
+        "family": "iphone_2_0161",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_2_0167",
+        "family": "iphone_2_0167",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_2_0181",
+        "family": "iphone_2_0181",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_3_0005",
+        "family": "iphone_3_0005",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_3_0015",
+        "family": "iphone_3_0015",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_3_0037",
+        "family": "iphone_3_0037",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_3_0038",
+        "family": "iphone_3_0038",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_3_0042",
+        "family": "iphone_3_0042",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_3_0055",
+        "family": "iphone_3_0055",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_3_0072",
+        "family": "iphone_3_0072",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_3_0076",
+        "family": "iphone_3_0076",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_3_0089",
+        "family": "iphone_3_0089",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_3_0127",
+        "family": "iphone_3_0127",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_3_0144",
+        "family": "iphone_3_0144",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_3_0149",
+        "family": "iphone_3_0149",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_3_0157",
+        "family": "iphone_3_0157",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_3_0169",
+        "family": "iphone_3_0169",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_3_0174",
+        "family": "iphone_3_0174",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_iphone_3_0186",
+        "family": "iphone_3_0186",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_1_0016",
+        "family": "p40_1_0016",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_1_0041",
+        "family": "p40_1_0041",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_1_0051",
+        "family": "p40_1_0051",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_1_0057",
+        "family": "p40_1_0057",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_1_0128",
+        "family": "p40_1_0128",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_1_0135",
+        "family": "p40_1_0135",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_1_0137",
+        "family": "p40_1_0137",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_1_0153",
+        "family": "p40_1_0153",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_1_0156",
+        "family": "p40_1_0156",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_1_0183",
+        "family": "p40_1_0183",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_1_0188",
+        "family": "p40_1_0188",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_1_0191",
+        "family": "p40_1_0191",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_2_0026",
+        "family": "p40_2_0026",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_2_0029",
+        "family": "p40_2_0029",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_2_0036",
+        "family": "p40_2_0036",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_2_0108",
+        "family": "p40_2_0108",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_2_0110",
+        "family": "p40_2_0110",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_2_0113",
+        "family": "p40_2_0113",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_2_0129",
+        "family": "p40_2_0129",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_2_0154",
+        "family": "p40_2_0154",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_2_0158",
+        "family": "p40_2_0158",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_2_0163",
+        "family": "p40_2_0163",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_2_0170",
+        "family": "p40_2_0170",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_2_0190",
+        "family": "p40_2_0190",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_3_0010",
+        "family": "p40_3_0010",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_3_0017",
+        "family": "p40_3_0017",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_3_0024",
+        "family": "p40_3_0024",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_3_0039",
+        "family": "p40_3_0039",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_3_0047",
+        "family": "p40_3_0047",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_3_0050",
+        "family": "p40_3_0050",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_3_0064",
+        "family": "p40_3_0064",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_3_0073",
+        "family": "p40_3_0073",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_3_0077",
+        "family": "p40_3_0077",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_3_0125",
+        "family": "p40_3_0125",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_3_0139",
+        "family": "p40_3_0139",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_3_0145",
+        "family": "p40_3_0145",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_3_0152",
+        "family": "p40_3_0152",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_3_0160",
+        "family": "p40_3_0160",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_3_0164",
+        "family": "p40_3_0164",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_p40_3_0197",
+        "family": "p40_3_0197",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_1_0056",
+        "family": "xiaomi_1_0056",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_1_0062",
+        "family": "xiaomi_1_0062",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_1_0081",
+        "family": "xiaomi_1_0081",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_1_0094",
+        "family": "xiaomi_1_0094",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_1_0099",
+        "family": "xiaomi_1_0099",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_1_0101",
+        "family": "xiaomi_1_0101",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_1_0119",
+        "family": "xiaomi_1_0119",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_1_0162",
+        "family": "xiaomi_1_0162",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_1_0189",
+        "family": "xiaomi_1_0189",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_1_0194",
+        "family": "xiaomi_1_0194",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_1_0195",
+        "family": "xiaomi_1_0195",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_2_0013",
+        "family": "xiaomi_2_0013",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_2_0020",
+        "family": "xiaomi_2_0020",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_2_0059",
+        "family": "xiaomi_2_0059",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_2_0060",
+        "family": "xiaomi_2_0060",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_2_0095",
+        "family": "xiaomi_2_0095",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_2_0131",
+        "family": "xiaomi_2_0131",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_2_0138",
+        "family": "xiaomi_2_0138",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_2_0147",
+        "family": "xiaomi_2_0147",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_2_0166",
+        "family": "xiaomi_2_0166",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_2_0171",
+        "family": "xiaomi_2_0171",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_2_0176",
+        "family": "xiaomi_2_0176",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_2_0179",
+        "family": "xiaomi_2_0179",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_3_0000",
+        "family": "xiaomi_3_0000",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_3_0031",
+        "family": "xiaomi_3_0031",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_3_0034",
+        "family": "xiaomi_3_0034",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_3_0044",
+        "family": "xiaomi_3_0044",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_3_0052",
+        "family": "xiaomi_3_0052",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_3_0054",
+        "family": "xiaomi_3_0054",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_3_0067",
+        "family": "xiaomi_3_0067",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_3_0070",
+        "family": "xiaomi_3_0070",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_3_0075",
+        "family": "xiaomi_3_0075",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_3_0085",
+        "family": "xiaomi_3_0085",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_3_0086",
+        "family": "xiaomi_3_0086",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_3_0141",
+        "family": "xiaomi_3_0141",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_3_0143",
+        "family": "xiaomi_3_0143",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_3_0146",
+        "family": "xiaomi_3_0146",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_3_0180",
+        "family": "xiaomi_3_0180",
+        "group": "dcid"
+      },
+      {
+        "id": "dcid_xiaomi_3_0200",
+        "family": "xiaomi_3_0200",
+        "group": "dcid"
+      }
+    ],
+    "sha256": "eb1a8f4cfcae9d91c70116d0b411346aabeed446f5f3f5f50d747ce464fdfdc4"
+  },
+  "clean": {
+    "rows": [
+      {
+        "id": "kodak_kodim19",
+        "family": "kodak_kodim19",
+        "group": "natural"
+      },
+      {
+        "id": "kodak_kodim20",
+        "family": "kodak_kodim20",
+        "group": "natural"
+      },
+      {
+        "id": "kodak_kodim22",
+        "family": "kodak_kodim22",
+        "group": "natural"
+      },
+      {
+        "id": "kodak_kodim24",
+        "family": "kodak_kodim24",
+        "group": "natural"
+      },
+      {
+        "id": "bsds_test_100039",
+        "family": "bsds_test_100039",
+        "group": "natural"
+      },
+      {
+        "id": "bsds_test_103029",
+        "family": "bsds_test_103029",
+        "group": "natural"
+      },
+      {
+        "id": "bsds_test_103078",
+        "family": "bsds_test_103078",
+        "group": "natural"
+      },
+      {
+        "id": "bsds_test_104055",
+        "family": "bsds_test_104055",
+        "group": "natural"
+      },
+      {
+        "id": "bsds_test_107072",
+        "family": "bsds_test_107072",
+        "group": "natural"
+      },
+      {
+        "id": "bsds_test_140088",
+        "family": "bsds_test_140088",
+        "group": "natural"
+      },
+      {
+        "id": "bsds_test_16004",
+        "family": "bsds_test_16004",
+        "group": "natural"
+      },
+      {
+        "id": "bsds_test_223004",
+        "family": "bsds_test_223004",
+        "group": "natural"
+      },
+      {
+        "id": "bsds_test_232076",
+        "family": "bsds_test_232076",
+        "group": "natural"
+      },
+      {
+        "id": "bsds_test_247003",
+        "family": "bsds_test_247003",
+        "group": "natural"
+      },
+      {
+        "id": "bsds_test_281017",
+        "family": "bsds_test_281017",
+        "group": "natural"
+      },
+      {
+        "id": "bsds_test_296058",
+        "family": "bsds_test_296058",
+        "group": "natural"
+      },
+      {
+        "id": "bsds_test_3063",
+        "family": "bsds_test_3063",
+        "group": "natural"
+      },
+      {
+        "id": "bsds_test_335094",
+        "family": "bsds_test_335094",
+        "group": "natural"
+      },
+      {
+        "id": "bsds_test_347031",
+        "family": "bsds_test_347031",
+        "group": "natural"
+      },
+      {
+        "id": "bsds_test_372019",
+        "family": "bsds_test_372019",
+        "group": "natural"
+      },
+      {
+        "id": "bsds_test_384022",
+        "family": "bsds_test_384022",
+        "group": "natural"
+      },
+      {
+        "id": "bsds_test_41006",
+        "family": "bsds_test_41006",
+        "group": "natural"
+      },
+      {
+        "id": "bsds_test_49024",
+        "family": "bsds_test_49024",
+        "group": "natural"
+      },
+      {
+        "id": "bsds_test_65084",
+        "family": "bsds_test_65084",
+        "group": "natural"
+      },
+      {
+        "id": "bsds_test_70011",
+        "family": "bsds_test_70011",
+        "group": "natural"
+      },
+      {
+        "id": "bsds_test_77062",
+        "family": "bsds_test_77062",
+        "group": "natural"
+      },
+      {
+        "id": "bsds_test_79073",
+        "family": "bsds_test_79073",
+        "group": "natural"
+      },
+      {
+        "id": "bsds_test_81095",
+        "family": "bsds_test_81095",
+        "group": "natural"
+      },
+      {
+        "id": "ruletex_brick",
+        "family": "ruletex_brick",
+        "group": "texture"
+      },
+      {
+        "id": "ruletex_text",
+        "family": "ruletex_text",
+        "group": "texture"
+      },
+      {
+        "id": "ruletex_page",
+        "family": "ruletex_page",
+        "group": "texture"
+      },
+      {
+        "id": "ruletex_urban_001",
+        "family": "ruletex_urban_001",
+        "group": "texture"
+      },
+      {
+        "id": "ruletex_urban_005",
+        "family": "ruletex_urban_005",
+        "group": "texture"
+      },
+      {
+        "id": "ruletex_urban_009",
+        "family": "ruletex_urban_009",
+        "group": "texture"
+      },
+      {
+        "id": "ruletex_urban_013",
+        "family": "ruletex_urban_013",
+        "group": "texture"
+      },
+      {
+        "id": "ruletex_urban_017",
+        "family": "ruletex_urban_017",
+        "group": "texture"
+      },
+      {
+        "id": "ruletex_urban_021",
+        "family": "ruletex_urban_021",
+        "group": "texture"
+      },
+      {
+        "id": "ruletex_urban_025",
+        "family": "ruletex_urban_025",
+        "group": "texture"
+      },
+      {
+        "id": "ruletex_urban_029",
+        "family": "ruletex_urban_029",
+        "group": "texture"
+      },
+      {
+        "id": "ruletex_urban_033",
+        "family": "ruletex_urban_033",
+        "group": "texture"
+      },
+      {
+        "id": "ruletex_urban_037",
+        "family": "ruletex_urban_037",
+        "group": "texture"
+      },
+      {
+        "id": "ruletex_urban_041",
+        "family": "ruletex_urban_041",
+        "group": "texture"
+      },
+      {
+        "id": "ruletex_urban_045",
+        "family": "ruletex_urban_045",
+        "group": "texture"
+      },
+      {
+        "id": "ruletex_urban_049",
+        "family": "ruletex_urban_049",
+        "group": "texture"
+      },
+      {
+        "id": "slats_8_0",
+        "family": "slats_8_0",
+        "group": "slats"
+      },
+      {
+        "id": "slats_8_0.16",
+        "family": "slats_8_0.16",
+        "group": "slats"
+      },
+      {
+        "id": "slats_17_0",
+        "family": "slats_17_0",
+        "group": "slats"
+      },
+      {
+        "id": "slats_17_0.16",
+        "family": "slats_17_0.16",
+        "group": "slats"
+      }
+    ],
+    "sha256": "488f6a9e0b70dd9be742d1eee2500009e141e87cb2e44ec337698b2e1b628a5e"
+  }
+}

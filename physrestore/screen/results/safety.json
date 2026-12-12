@@ -1,0 +1,2017 @@
+{
+  "samples": [
+    {
+      "id": "confirmation_0021",
+      "group": "confirmation",
+      "value": -0.3299179139662869,
+      "reference": -0.9865074413386467
+    },
+    {
+      "id": "confirmation_0467",
+      "group": "confirmation",
+      "value": 2.0194473752076223,
+      "reference": -1.1247290777621712
+    },
+    {
+      "id": "confirmation_0385",
+      "group": "confirmation",
+      "value": -0.7430642337821621,
+      "reference": -4.548604206515477
+    },
+    {
+      "id": "confirmation_0186",
+      "group": "confirmation",
+      "value": 1.8933004805278901,
+      "reference": 0.6368639669242492
+    },
+    {
+      "id": "confirmation_0258",
+      "group": "confirmation",
+      "value": 0.722860813727818,
+      "reference": -0.8223184124312644
+    },
+    {
+      "id": "confirmation_0054",
+      "group": "confirmation",
+      "value": 3.9520371057457533,
+      "reference": 0.845378108826091
+    },
+    {
+      "id": "confirmation_0115",
+      "group": "confirmation",
+      "value": -0.03817889647271634,
+      "reference": -0.2540714215386903
+    },
+    {
+      "id": "confirmation_0027",
+      "group": "confirmation",
+      "value": 2.037925973591399,
+      "reference": 0.1118662889562787
+    },
+    {
+      "id": "confirmation_0436",
+      "group": "confirmation",
+      "value": -0.35179108625047373,
+      "reference": -1.928168386579733
+    },
+    {
+      "id": "confirmation_0431",
+      "group": "confirmation",
+      "value": 2.586897903044808,
+      "reference": -1.6120496877713664
+    },
+    {
+      "id": "confirmation_0151",
+      "group": "confirmation",
+      "value": 1.1310120106556079,
+      "reference": -1.813508187064787
+    },
+    {
+      "id": "confirmation_0231",
+      "group": "confirmation",
+      "value": 0.5167246550983599,
+      "reference": -1.123573187824675
+    },
+    {
+      "id": "confirmation_0024",
+      "group": "confirmation",
+      "value": 0.5817139614463358,
+      "reference": -0.025560180922084473
+    },
+    {
+      "id": "confirmation_0215",
+      "group": "confirmation",
+      "value": 1.171183054102393,
+      "reference": -2.744666503816541
+    },
+    {
+      "id": "confirmation_0175",
+      "group": "confirmation",
+      "value": 2.7036821364185633,
+      "reference": -0.7366015704329356
+    },
+    {
+      "id": "confirmation_0389",
+      "group": "confirmation",
+      "value": 4.2418568420143075,
+      "reference": -6.173975396307138
+    },
+    {
+      "id": "confirmation_0350",
+      "group": "confirmation",
+      "value": 1.6190377757967187,
+      "reference": 0.5681719657458846
+    },
+    {
+      "id": "confirmation_0138",
+      "group": "confirmation",
+      "value": 3.766772243535157,
+      "reference": 0.38878205049715825
+    },
+    {
+      "id": "confirmation_0106",
+      "group": "confirmation",
+      "value": 3.8931583785449146,
+      "reference": -6.25970781130817
+    },
+    {
+      "id": "confirmation_0304",
+      "group": "confirmation",
+      "value": 3.3340738516357766,
+      "reference": -1.1844771750637069
+    },
+    {
+      "id": "confirmation_0286",
+      "group": "confirmation",
+      "value": 2.423125458468828,
+      "reference": -2.253987275037239
+    },
+    {
+      "id": "confirmation_0479",
+      "group": "confirmation",
+      "value": 0.8189504887690452,
+      "reference": -1.5844225535565006
+    },
+    {
+      "id": "confirmation_0257",
+      "group": "confirmation",
+      "value": 2.5997537276397593,
+      "reference": -1.4276748811615754
+    },
+    {
+      "id": "confirmation_0287",
+      "group": "confirmation",
+      "value": 0.6770445672743635,
+      "reference": -1.4685737439505926
+    },
+    {
+      "id": "confirmation_0269",
+      "group": "confirmation",
+      "value": 2.444472029911806,
+      "reference": -1.7863951559220614
+    },
+    {
+      "id": "confirmation_0109",
+      "group": "confirmation",
+      "value": 1.7964016061793706,
+      "reference": -6.176606600583138
+    },
+    {
+      "id": "confirmation_0489",
+      "group": "confirmation",
+      "value": 0.8682281984220943,
+      "reference": -0.40828452095702383
+    },
+    {
+      "id": "confirmation_0466",
+      "group": "confirmation",
+      "value": 1.1544073235680852,
+      "reference": -1.5056682511332882
+    },
+    {
+      "id": "confirmation_0134",
+      "group": "confirmation",
+      "value": 2.891397289801583,
+      "reference": -0.7489921661280766
+    },
+    {
+      "id": "confirmation_0379",
+      "group": "confirmation",
+      "value": -0.6329023037446765,
+      "reference": -1.1789355251628475
+    },
+    {
+      "id": "confirmation_0296",
+      "group": "confirmation",
+      "value": 2.1459815236632074,
+      "reference": 0.47098010378165
+    },
+    {
+      "id": "confirmation_0229",
+      "group": "confirmation",
+      "value": 5.35562721924824,
+      "reference": -6.721858848216696
+    },
+    {
+      "id": "uhdm_0074",
+      "group": "uhdm",
+      "value": 1.825446360911244,
+      "reference": -0.7371721810912621
+    },
+    {
+      "id": "uhdm_0088",
+      "group": "uhdm",
+      "value": 4.865751451275922,
+      "reference": -1.6678790828403953
+    },
+    {
+      "id": "uhdm_0095",
+      "group": "uhdm",
+      "value": 4.184822578400996,
+      "reference": -0.6491983435110439
+    },
+    {
+      "id": "uhdm_0096",
+      "group": "uhdm",
+      "value": 3.9227717266278046,
+      "reference": -3.2612267391499827
+    },
+    {
+      "id": "uhdm_0100",
+      "group": "uhdm",
+      "value": 1.0442712927135989,
+      "reference": -0.7616515913837671
+    },
+    {
+      "id": "uhdm_0102",
+      "group": "uhdm",
+      "value": 1.3329834730806394,
+      "reference": -0.6595916987326171
+    },
+    {
+      "id": "uhdm_0127",
+      "group": "uhdm",
+      "value": 2.57081554896739,
+      "reference": -1.1833965540245626
+    },
+    {
+      "id": "uhdm_0149",
+      "group": "uhdm",
+      "value": 1.78070661894217,
+      "reference": 0.6981766132038895
+    },
+    {
+      "id": "uhdm_0199",
+      "group": "uhdm",
+      "value": 0.8539096901061548,
+      "reference": 0.937480720394885
+    },
+    {
+      "id": "uhdm_0216",
+      "group": "uhdm",
+      "value": 1.642970381180064,
+      "reference": -0.1388479384008987
+    },
+    {
+      "id": "uhdm_0220",
+      "group": "uhdm",
+      "value": -0.23577199563745366,
+      "reference": -2.154077331534133
+    },
+    {
+      "id": "uhdm_0232",
+      "group": "uhdm",
+      "value": 2.4291955285739393,
+      "reference": -1.7927139618566053
+    },
+    {
+      "id": "uhdm_0239",
+      "group": "uhdm",
+      "value": 2.471858518583139,
+      "reference": -3.272534287233126
+    },
+    {
+      "id": "uhdm_0250",
+      "group": "uhdm",
+      "value": 1.1659053889888324,
+      "reference": -0.5026034725947603
+    },
+    {
+      "id": "uhdm_0295",
+      "group": "uhdm",
+      "value": 1.0170438107210824,
+      "reference": -0.251321883704157
+    },
+    {
+      "id": "uhdm_0369",
+      "group": "uhdm",
+      "value": 1.471484294798582,
+      "reference": -0.32941936392491317
+    },
+    {
+      "id": "uhdm_0414",
+      "group": "uhdm",
+      "value": 3.2927347683682244,
+      "reference": -6.535339372638849
+    },
+    {
+      "id": "uhdm_0416",
+      "group": "uhdm",
+      "value": 0.4781256201940598,
+      "reference": -1.0438407265235883
+    },
+    {
+      "id": "uhdm_0437",
+      "group": "uhdm",
+      "value": 0.7655734978586307,
+      "reference": -0.9969012980769631
+    },
+    {
+      "id": "uhdm_0448",
+      "group": "uhdm",
+      "value": 2.5818186134094887,
+      "reference": -0.6173505801907582
+    },
+    {
+      "id": "vdmoire_iphone_v24008_00030",
+      "group": "vdmoire",
+      "value": 2.243333505882197,
+      "reference": -1.599613168540676
+    },
+    {
+      "id": "vdmoire_tcl_v24008_00030",
+      "group": "vdmoire",
+      "value": 0.5967105631255039,
+      "reference": -1.599613168540676
+    },
+    {
+      "id": "vdmoire_iphone_v26008_00030",
+      "group": "vdmoire",
+      "value": 1.2652798965563334,
+      "reference": 0.8583307002865224
+    },
+    {
+      "id": "vdmoire_tcl_v26008_00030",
+      "group": "vdmoire",
+      "value": 0.014595644949479184,
+      "reference": 0.8583307002865224
+    },
+    {
+      "id": "vdmoire_iphone_v10007_00030",
+      "group": "vdmoire",
+      "value": 0.38527176395382784,
+      "reference": -0.769970057039334
+    },
+    {
+      "id": "vdmoire_tcl_v10007_00030",
+      "group": "vdmoire",
+      "value": -0.2079684963441989,
+      "reference": -0.769970057039334
+    },
+    {
+      "id": "vdmoire_iphone_v10001_00030",
+      "group": "vdmoire",
+      "value": 1.9118435999832335,
+      "reference": -0.2088520654925647
+    },
+    {
+      "id": "vdmoire_tcl_v10001_00030",
+      "group": "vdmoire",
+      "value": 2.45990168863752,
+      "reference": -0.2088520654925647
+    },
+    {
+      "id": "vdmoire_iphone_v10009_00030",
+      "group": "vdmoire",
+      "value": 0.9203003797535902,
+      "reference": -0.5970058110179198
+    },
+    {
+      "id": "vdmoire_tcl_v10009_00030",
+      "group": "vdmoire",
+      "value": 0.5771249944855424,
+      "reference": -0.5970058110179198
+    },
+    {
+      "id": "vdmoire_iphone_v21016_00030",
+      "group": "vdmoire",
+      "value": 0.22063959894962337,
+      "reference": -0.43523324149661824
+    },
+    {
+      "id": "vdmoire_tcl_v21016_00030",
+      "group": "vdmoire",
+      "value": 2.0307466548909945,
+      "reference": -0.43523324149661824
+    },
+    {
+      "id": "vdmoire_iphone_v21024_00030",
+      "group": "vdmoire",
+      "value": 1.7101895311179311,
+      "reference": -0.8749658337374389
+    },
+    {
+      "id": "vdmoire_tcl_v21024_00030",
+      "group": "vdmoire",
+      "value": -0.2744062955762764,
+      "reference": -0.8749658337374389
+    },
+    {
+      "id": "vdmoire_iphone_v22024_00030",
+      "group": "vdmoire",
+      "value": 1.065003387112914,
+      "reference": -0.00947167369965651
+    },
+    {
+      "id": "vdmoire_tcl_v22024_00030",
+      "group": "vdmoire",
+      "value": -0.1917470817383391,
+      "reference": -0.00947167369965651
+    },
+    {
+      "id": "vdmoire_iphone_v10006_00030",
+      "group": "vdmoire",
+      "value": 0.20774464995711941,
+      "reference": -0.7088776247814365
+    },
+    {
+      "id": "vdmoire_tcl_v10006_00030",
+      "group": "vdmoire",
+      "value": -0.3354655908479218,
+      "reference": -0.7088776247814365
+    },
+    {
+      "id": "vdmoire_iphone_v20010_00030",
+      "group": "vdmoire",
+      "value": 1.4044889086049444,
+      "reference": -0.3877409335146457
+    },
+    {
+      "id": "vdmoire_tcl_v20010_00030",
+      "group": "vdmoire",
+      "value": 0.15900559283232948,
+      "reference": -0.3877409335146457
+    },
+    {
+      "id": "dcid_iphone_1_0003",
+      "group": "dcid",
+      "value": 4.56939620192033,
+      "reference": -7.037003379290803
+    },
+    {
+      "id": "dcid_iphone_1_0035",
+      "group": "dcid",
+      "value": 3.595205297348671,
+      "reference": -1.4915511028638055
+    },
+    {
+      "id": "dcid_iphone_1_0040",
+      "group": "dcid",
+      "value": 2.029292400310565,
+      "reference": -0.1332645423968452
+    },
+    {
+      "id": "dcid_iphone_1_0043",
+      "group": "dcid",
+      "value": 6.378174213320467,
+      "reference": -4.398911741111394
+    },
+    {
+      "id": "dcid_iphone_1_0069",
+      "group": "dcid",
+      "value": 4.569829961266354,
+      "reference": -6.2644019095471215
+    },
+    {
+      "id": "dcid_iphone_1_0107",
+      "group": "dcid",
+      "value": 1.5410647377576934,
+      "reference": -1.1341847464581674
+    },
+    {
+      "id": "dcid_iphone_1_0109",
+      "group": "dcid",
+      "value": 2.748023177781843,
+      "reference": 0.024742915987532893
+    },
+    {
+      "id": "dcid_iphone_1_0116",
+      "group": "dcid",
+      "value": 5.637992634651688,
+      "reference": -3.430190396653636
+    },
+    {
+      "id": "dcid_iphone_1_0122",
+      "group": "dcid",
+      "value": 1.5488254111518256,
+      "reference": -2.1585341554817163
+    },
+    {
+      "id": "dcid_iphone_1_0136",
+      "group": "dcid",
+      "value": 3.706470603814234,
+      "reference": 0.31941693111150254
+    },
+    {
+      "id": "dcid_iphone_1_0165",
+      "group": "dcid",
+      "value": 0.2740271347964768,
+      "reference": 2.4137785606163917
+    },
+    {
+      "id": "dcid_iphone_1_0173",
+      "group": "dcid",
+      "value": 1.5792893985376253,
+      "reference": 0.6267538692827286
+    },
+    {
+      "id": "dcid_iphone_2_0025",
+      "group": "dcid",
+      "value": 2.9205366189907616,
+      "reference": -0.2642367153600239
+    },
+    {
+      "id": "dcid_iphone_2_0033",
+      "group": "dcid",
+      "value": 6.587349063689793,
+      "reference": -0.6940255378085033
+    },
+    {
+      "id": "dcid_iphone_2_0045",
+      "group": "dcid",
+      "value": 2.5580456244675456,
+      "reference": -1.3612738319825266
+    },
+    {
+      "id": "dcid_iphone_2_0080",
+      "group": "dcid",
+      "value": 4.3286682826578655,
+      "reference": -0.9068321554472487
+    },
+    {
+      "id": "dcid_iphone_2_0098",
+      "group": "dcid",
+      "value": 3.8847964689554315,
+      "reference": 3.1689833084325243
+    },
+    {
+      "id": "dcid_iphone_2_0104",
+      "group": "dcid",
+      "value": 4.7117290929786195,
+      "reference": -1.6917024795729674
+    },
+    {
+      "id": "dcid_iphone_2_0114",
+      "group": "dcid",
+      "value": 1.9839515036947881,
+      "reference": 0.7036646219142132
+    },
+    {
+      "id": "dcid_iphone_2_0134",
+      "group": "dcid",
+      "value": 4.006673008170286,
+      "reference": 1.1579484920404985
+    },
+    {
+      "id": "dcid_iphone_2_0142",
+      "group": "dcid",
+      "value": 3.6036014401991348,
+      "reference": -0.4862330488376469
+    },
+    {
+      "id": "dcid_iphone_2_0161",
+      "group": "dcid",
+      "value": 4.862542574211638,
+      "reference": -1.4162969927852607
+    },
+    {
+      "id": "dcid_iphone_2_0167",
+      "group": "dcid",
+      "value": 3.8087686889655297,
+      "reference": -1.2134382390962386
+    },
+    {
+      "id": "dcid_iphone_2_0181",
+      "group": "dcid",
+      "value": 3.768029122253387,
+      "reference": 0.6668849553503909
+    },
+    {
+      "id": "dcid_iphone_3_0005",
+      "group": "dcid",
+      "value": 3.876203224272636,
+      "reference": -2.77622753557164
+    },
+    {
+      "id": "dcid_iphone_3_0015",
+      "group": "dcid",
+      "value": 5.617643120428953,
+      "reference": -0.5716923520145162
+    },
+    {
+      "id": "dcid_iphone_3_0037",
+      "group": "dcid",
+      "value": 0.18709181681658646,
+      "reference": -0.10349009785099564
+    },
+    {
+      "id": "dcid_iphone_3_0038",
+      "group": "dcid",
+      "value": 4.521381774696024,
+      "reference": -1.100123305446437
+    },
+    {
+      "id": "dcid_iphone_3_0042",
+      "group": "dcid",
+      "value": 3.6283910412100235,
+      "reference": 0.6020859743918743
+    },
+    {
+      "id": "dcid_iphone_3_0055",
+      "group": "dcid",
+      "value": -3.5172699250034087,
+      "reference": -0.40961055702098426
+    },
+    {
+      "id": "dcid_iphone_3_0072",
+      "group": "dcid",
+      "value": 0.9818995498482992,
+      "reference": 0.3258700165201752
+    },
+    {
+      "id": "dcid_iphone_3_0076",
+      "group": "dcid",
+      "value": 0.7053081188816843,
+      "reference": 1.568490750437378
+    },
+    {
+      "id": "dcid_iphone_3_0089",
+      "group": "dcid",
+      "value": 3.9624210038291117,
+      "reference": 0.8091205963856174
+    },
+    {
+      "id": "dcid_iphone_3_0127",
+      "group": "dcid",
+      "value": 3.184230101731441,
+      "reference": -0.419185625970113
+    },
+    {
+      "id": "dcid_iphone_3_0144",
+      "group": "dcid",
+      "value": 4.920619625083659,
+      "reference": -2.1402453885480885
+    },
+    {
+      "id": "dcid_iphone_3_0149",
+      "group": "dcid",
+      "value": 2.4179149840092564,
+      "reference": -0.04737569280973965
+    },
+    {
+      "id": "dcid_iphone_3_0157",
+      "group": "dcid",
+      "value": 2.2914603814885703,
+      "reference": -0.5178956052797734
+    },
+    {
+      "id": "dcid_iphone_3_0169",
+      "group": "dcid",
+      "value": 4.339731156180886,
+      "reference": -1.126505159670008
+    },
+    {
+      "id": "dcid_iphone_3_0174",
+      "group": "dcid",
+      "value": 2.0285878397169324,
+      "reference": 1.5452521050519177
+    },
+    {
+      "id": "dcid_iphone_3_0186",
+      "group": "dcid",
+      "value": 1.9319835689039786,
+      "reference": 1.173213917404592
+    },
+    {
+      "id": "dcid_p40_1_0016",
+      "group": "dcid",
+      "value": -0.13157402814220812,
+      "reference": -0.7694713667592518
+    },
+    {
+      "id": "dcid_p40_1_0041",
+      "group": "dcid",
+      "value": 1.1383947957854057,
+      "reference": -0.6917703741262847
+    },
+    {
+      "id": "dcid_p40_1_0051",
+      "group": "dcid",
+      "value": 1.3681038337211908,
+      "reference": -0.39632399724379364
+    },
+    {
+      "id": "dcid_p40_1_0057",
+      "group": "dcid",
+      "value": -0.46107941120100815,
+      "reference": -0.16284557261059135
+    },
+    {
+      "id": "dcid_p40_1_0128",
+      "group": "dcid",
+      "value": 3.9781448980198166,
+      "reference": -1.3189894105309241
+    },
+    {
+      "id": "dcid_p40_1_0135",
+      "group": "dcid",
+      "value": 6.712303066765231,
+      "reference": -5.0564548234011895
+    },
+    {
+      "id": "dcid_p40_1_0137",
+      "group": "dcid",
+      "value": 3.5805036272264434,
+      "reference": 0.37233180438924196
+    },
+    {
+      "id": "dcid_p40_1_0153",
+      "group": "dcid",
+      "value": 5.420309591576286,
+      "reference": -2.2020072557999333
+    },
+    {
+      "id": "dcid_p40_1_0156",
+      "group": "dcid",
+      "value": 7.117537353100133,
+      "reference": -3.0078380266115476
+    },
+    {
+      "id": "dcid_p40_1_0183",
+      "group": "dcid",
+      "value": 3.1847882420720914,
+      "reference": -0.29396868987569774
+    },
+    {
+      "id": "dcid_p40_1_0188",
+      "group": "dcid",
+      "value": 4.165632341477749,
+      "reference": -0.29454554474247263
+    },
+    {
+      "id": "dcid_p40_1_0191",
+      "group": "dcid",
+      "value": 3.220029070578871,
+      "reference": -0.32471429282664044
+    },
+    {
+      "id": "dcid_p40_2_0026",
+      "group": "dcid",
+      "value": 0.640441700994724,
+      "reference": -2.6020007625355417
+    },
+    {
+      "id": "dcid_p40_2_0029",
+      "group": "dcid",
+      "value": 2.838111962759157,
+      "reference": 2.0107253539548595
+    },
+    {
+      "id": "dcid_p40_2_0036",
+      "group": "dcid",
+      "value": 5.601192087261194,
+      "reference": -6.289310702611701
+    },
+    {
+      "id": "dcid_p40_2_0108",
+      "group": "dcid",
+      "value": 4.193122939391667,
+      "reference": -1.1453757664321078
+    },
+    {
+      "id": "dcid_p40_2_0110",
+      "group": "dcid",
+      "value": 3.583952568032159,
+      "reference": -1.6716307863316138
+    },
+    {
+      "id": "dcid_p40_2_0113",
+      "group": "dcid",
+      "value": 2.5395251500779015,
+      "reference": 0.041780350449664716
+    },
+    {
+      "id": "dcid_p40_2_0129",
+      "group": "dcid",
+      "value": 4.211157627604489,
+      "reference": 0.419751331975047
+    },
+    {
+      "id": "dcid_p40_2_0154",
+      "group": "dcid",
+      "value": 3.988638909703794,
+      "reference": 0.47298038526578506
+    },
+    {
+      "id": "dcid_p40_2_0158",
+      "group": "dcid",
+      "value": 2.944081575853076,
+      "reference": -0.9944475482703201
+    },
+    {
+      "id": "dcid_p40_2_0163",
+      "group": "dcid",
+      "value": -0.08375470290876512,
+      "reference": -2.7570178265625387
+    },
+    {
+      "id": "dcid_p40_2_0170",
+      "group": "dcid",
+      "value": 4.984072052855484,
+      "reference": -1.252585059912586
+    },
+    {
+      "id": "dcid_p40_2_0190",
+      "group": "dcid",
+      "value": 0.550492236280748,
+      "reference": 1.435517317644103
+    },
+    {
+      "id": "dcid_p40_3_0010",
+      "group": "dcid",
+      "value": -0.4818571624358474,
+      "reference": -5.616932470215925
+    },
+    {
+      "id": "dcid_p40_3_0017",
+      "group": "dcid",
+      "value": -0.3450673867620845,
+      "reference": 1.0139388843012864
+    },
+    {
+      "id": "dcid_p40_3_0024",
+      "group": "dcid",
+      "value": 5.170603169790831,
+      "reference": -0.583651233829634
+    },
+    {
+      "id": "dcid_p40_3_0039",
+      "group": "dcid",
+      "value": 1.8357449789119678,
+      "reference": 0.28001477311108
+    },
+    {
+      "id": "dcid_p40_3_0047",
+      "group": "dcid",
+      "value": -1.9970628227182954,
+      "reference": 0.882722921312319
+    },
+    {
+      "id": "dcid_p40_3_0050",
+      "group": "dcid",
+      "value": 2.6996434494398502,
+      "reference": -1.166747144469811
+    },
+    {
+      "id": "dcid_p40_3_0064",
+      "group": "dcid",
+      "value": 1.289225788154294,
+      "reference": -0.5837163630072615
+    },
+    {
+      "id": "dcid_p40_3_0073",
+      "group": "dcid",
+      "value": 4.089985692543589,
+      "reference": -1.2767558484009756
+    },
+    {
+      "id": "dcid_p40_3_0077",
+      "group": "dcid",
+      "value": 2.5264943544526584,
+      "reference": 0.5789591870742593
+    },
+    {
+      "id": "dcid_p40_3_0125",
+      "group": "dcid",
+      "value": 0.8642860005233777,
+      "reference": -0.7603214842879698
+    },
+    {
+      "id": "dcid_p40_3_0139",
+      "group": "dcid",
+      "value": 2.6643897399013894,
+      "reference": 0.1566478013922289
+    },
+    {
+      "id": "dcid_p40_3_0145",
+      "group": "dcid",
+      "value": 0.21382419131209712,
+      "reference": 0.018099387781651106
+    },
+    {
+      "id": "dcid_p40_3_0152",
+      "group": "dcid",
+      "value": 4.368625830700613,
+      "reference": 0.9952825893116155
+    },
+    {
+      "id": "dcid_p40_3_0160",
+      "group": "dcid",
+      "value": 0.5874615628798129,
+      "reference": -1.9545022980024094
+    },
+    {
+      "id": "dcid_p40_3_0164",
+      "group": "dcid",
+      "value": 0.04652629072070391,
+      "reference": 0.40635991416863654
+    },
+    {
+      "id": "dcid_p40_3_0197",
+      "group": "dcid",
+      "value": 4.553476021852231,
+      "reference": -0.12678526103656385
+    },
+    {
+      "id": "dcid_xiaomi_1_0056",
+      "group": "dcid",
+      "value": 7.663948259508485,
+      "reference": -3.4927567811331284
+    },
+    {
+      "id": "dcid_xiaomi_1_0062",
+      "group": "dcid",
+      "value": 1.3409927046999728,
+      "reference": -1.3905150126612784
+    },
+    {
+      "id": "dcid_xiaomi_1_0081",
+      "group": "dcid",
+      "value": 7.697046635095085,
+      "reference": -1.6278251106337387
+    },
+    {
+      "id": "dcid_xiaomi_1_0094",
+      "group": "dcid",
+      "value": 3.22538620415031,
+      "reference": 0.6677568734704095
+    },
+    {
+      "id": "dcid_xiaomi_1_0099",
+      "group": "dcid",
+      "value": 2.371373318731501,
+      "reference": -5.672842229939486
+    },
+    {
+      "id": "dcid_xiaomi_1_0101",
+      "group": "dcid",
+      "value": 1.755682049368689,
+      "reference": -0.5759848106783327
+    },
+    {
+      "id": "dcid_xiaomi_1_0119",
+      "group": "dcid",
+      "value": 6.608991082587932,
+      "reference": -0.5612901567366398
+    },
+    {
+      "id": "dcid_xiaomi_1_0162",
+      "group": "dcid",
+      "value": 3.3404810660631945,
+      "reference": -5.260422732762704
+    },
+    {
+      "id": "dcid_xiaomi_1_0189",
+      "group": "dcid",
+      "value": 5.759489406110633,
+      "reference": 0.374507019881778
+    },
+    {
+      "id": "dcid_xiaomi_1_0194",
+      "group": "dcid",
+      "value": 5.8419417062182095,
+      "reference": -1.098269501220063
+    },
+    {
+      "id": "dcid_xiaomi_1_0195",
+      "group": "dcid",
+      "value": 5.530499594176911,
+      "reference": -0.6467837272483723
+    },
+    {
+      "id": "dcid_xiaomi_2_0013",
+      "group": "dcid",
+      "value": 2.628423596663144,
+      "reference": -0.7741404703477228
+    },
+    {
+      "id": "dcid_xiaomi_2_0020",
+      "group": "dcid",
+      "value": 2.060741489882323,
+      "reference": 0.3145348340839871
+    },
+    {
+      "id": "dcid_xiaomi_2_0059",
+      "group": "dcid",
+      "value": 3.1291607152823997,
+      "reference": -1.5105037988610237
+    },
+    {
+      "id": "dcid_xiaomi_2_0060",
+      "group": "dcid",
+      "value": 5.524611603044269,
+      "reference": -1.1745267648240028
+    },
+    {
+      "id": "dcid_xiaomi_2_0095",
+      "group": "dcid",
+      "value": 4.519308424285916,
+      "reference": -0.5255141286159605
+    },
+    {
+      "id": "dcid_xiaomi_2_0131",
+      "group": "dcid",
+      "value": 6.339940046416908,
+      "reference": 1.4017012997688862
+    },
+    {
+      "id": "dcid_xiaomi_2_0138",
+      "group": "dcid",
+      "value": 2.1954903009180704,
+      "reference": 1.3106566249261273
+    },
+    {
+      "id": "dcid_xiaomi_2_0147",
+      "group": "dcid",
+      "value": 2.7756198177566818,
+      "reference": -1.303919100593039
+    },
+    {
+      "id": "dcid_xiaomi_2_0166",
+      "group": "dcid",
+      "value": 3.6782363884076403,
+      "reference": -0.7584970988969562
+    },
+    {
+      "id": "dcid_xiaomi_2_0171",
+      "group": "dcid",
+      "value": 3.654344721550057,
+      "reference": 2.441435164102364
+    },
+    {
+      "id": "dcid_xiaomi_2_0176",
+      "group": "dcid",
+      "value": 5.379572339666392,
+      "reference": -0.6959678576557229
+    },
+    {
+      "id": "dcid_xiaomi_2_0179",
+      "group": "dcid",
+      "value": 5.735613412479377,
+      "reference": 1.5644047070588192
+    },
+    {
+      "id": "dcid_xiaomi_3_0000",
+      "group": "dcid",
+      "value": 3.6313494648859166,
+      "reference": -1.3066651379917242
+    },
+    {
+      "id": "dcid_xiaomi_3_0031",
+      "group": "dcid",
+      "value": 4.529916631232622,
+      "reference": -0.9954159457447831
+    },
+    {
+      "id": "dcid_xiaomi_3_0034",
+      "group": "dcid",
+      "value": 4.376131964502903,
+      "reference": -0.840282303670369
+    },
+    {
+      "id": "dcid_xiaomi_3_0044",
+      "group": "dcid",
+      "value": -1.5303342709724503,
+      "reference": -0.5505990086986372
+    },
+    {
+      "id": "dcid_xiaomi_3_0052",
+      "group": "dcid",
+      "value": 1.3826746820606142,
+      "reference": -0.42521598823156326
+    },
+    {
+      "id": "dcid_xiaomi_3_0054",
+      "group": "dcid",
+      "value": 4.935298551722519,
+      "reference": -1.4758944469548234
+    },
+    {
+      "id": "dcid_xiaomi_3_0067",
+      "group": "dcid",
+      "value": 6.394939324917014,
+      "reference": 0.19832703539031896
+    },
+    {
+      "id": "dcid_xiaomi_3_0070",
+      "group": "dcid",
+      "value": 2.5140290809288497,
+      "reference": 1.3274056379956716
+    },
+    {
+      "id": "dcid_xiaomi_3_0075",
+      "group": "dcid",
+      "value": 5.376854439000356,
+      "reference": 0.999749750503981
+    },
+    {
+      "id": "dcid_xiaomi_3_0085",
+      "group": "dcid",
+      "value": 4.951136386017795,
+      "reference": -1.634921390613807
+    },
+    {
+      "id": "dcid_xiaomi_3_0086",
+      "group": "dcid",
+      "value": 5.191329540862819,
+      "reference": -2.8882491003378887
+    },
+    {
+      "id": "dcid_xiaomi_3_0141",
+      "group": "dcid",
+      "value": 6.34899554386487,
+      "reference": 0.03237430805696067
+    },
+    {
+      "id": "dcid_xiaomi_3_0143",
+      "group": "dcid",
+      "value": 1.8847485048626333,
+      "reference": 1.2301211379447548
+    },
+    {
+      "id": "dcid_xiaomi_3_0146",
+      "group": "dcid",
+      "value": 4.063804130547341,
+      "reference": -0.23463026533028214
+    },
+    {
+      "id": "dcid_xiaomi_3_0180",
+      "group": "dcid",
+      "value": 5.942968439897061,
+      "reference": -0.16787278795331137
+    },
+    {
+      "id": "dcid_xiaomi_3_0200",
+      "group": "dcid",
+      "value": 2.4645073379717086,
+      "reference": -1.7523060985404135
+    },
+    {
+      "id": "kodak_kodim19",
+      "group": "natural",
+      "value": -3.7856293032208272,
+      "reference": null
+    },
+    {
+      "id": "kodak_kodim20",
+      "group": "natural",
+      "value": -5.284594988444105,
+      "reference": null
+    },
+    {
+      "id": "kodak_kodim22",
+      "group": "natural",
+      "value": -2.120433400910563,
+      "reference": null
+    },
+    {
+      "id": "kodak_kodim24",
+      "group": "natural",
+      "value": -3.056024360422893,
+      "reference": null
+    },
+    {
+      "id": "bsds_test_100039",
+      "group": "natural",
+      "value": -0.7448920090109811,
+      "reference": null
+    },
+    {
+      "id": "bsds_test_103029",
+      "group": "natural",
+      "value": -0.5541861502529678,
+      "reference": null
+    },
+    {
+      "id": "bsds_test_103078",
+      "group": "natural",
+      "value": -0.20372919288761218,
+      "reference": null
+    },
+    {
+      "id": "bsds_test_104055",
+      "group": "natural",
+      "value": -4.613821001282423,
+      "reference": null
+    },
+    {
+      "id": "bsds_test_107072",
+      "group": "natural",
+      "value": -1.1431514127290594,
+      "reference": null
+    },
+    {
+      "id": "bsds_test_140088",
+      "group": "natural",
+      "value": -5.597797341833794,
+      "reference": null
+    },
+    {
+      "id": "bsds_test_16004",
+      "group": "natural",
+      "value": -2.161958036232576,
+      "reference": null
+    },
+    {
+      "id": "bsds_test_223004",
+      "group": "natural",
+      "value": -4.2510609053401165,
+      "reference": null
+    },
+    {
+      "id": "bsds_test_232076",
+      "group": "natural",
+      "value": -3.1357464895718703,
+      "reference": null
+    },
+    {
+      "id": "bsds_test_247003",
+      "group": "natural",
+      "value": 0.04204670185448731,
+      "reference": null
+    },
+    {
+      "id": "bsds_test_281017",
+      "group": "natural",
+      "value": -2.270017842515255,
+      "reference": null
+    },
+    {
+      "id": "bsds_test_296058",
+      "group": "natural",
+      "value": -2.7825847103175074,
+      "reference": null
+    },
+    {
+      "id": "bsds_test_3063",
+      "group": "natural",
+      "value": -5.3270221501093555,
+      "reference": null
+    },
+    {
+      "id": "bsds_test_335094",
+      "group": "natural",
+      "value": -1.782642927353626,
+      "reference": null
+    },
+    {
+      "id": "bsds_test_347031",
+      "group": "natural",
+      "value": -3.0275134018137972,
+      "reference": null
+    },
+    {
+      "id": "bsds_test_372019",
+      "group": "natural",
+      "value": -6.166644668624431,
+      "reference": null
+    },
+    {
+      "id": "bsds_test_384022",
+      "group": "natural",
+      "value": -5.283021908518106,
+      "reference": null
+    },
+    {
+      "id": "bsds_test_41006",
+      "group": "natural",
+      "value": -1.256046135408355,
+      "reference": null
+    },
+    {
+      "id": "bsds_test_49024",
+      "group": "natural",
+      "value": -0.5197620333534857,
+      "reference": null
+    },
+    {
+      "id": "bsds_test_65084",
+      "group": "natural",
+      "value": -2.903327293632182,
+      "reference": null
+    },
+    {
+      "id": "bsds_test_70011",
+      "group": "natural",
+      "value": -3.1583808695743465,
+      "reference": null
+    },
+    {
+      "id": "bsds_test_77062",
+      "group": "natural",
+      "value": -2.313988355074122,
+      "reference": null
+    },
+    {
+      "id": "bsds_test_79073",
+      "group": "natural",
+      "value": -0.7280500071582086,
+      "reference": null
+    },
+    {
+      "id": "bsds_test_81095",
+      "group": "natural",
+      "value": -7.048669179643893,
+      "reference": null
+    },
+    {
+      "id": "ruletex_brick",
+      "group": "texture",
+      "value": -5.970039132198704,
+      "reference": null
+    },
+    {
+      "id": "ruletex_text",
+      "group": "texture",
+      "value": -5.22984558543428,
+      "reference": null
+    },
+    {
+      "id": "ruletex_page",
+      "group": "texture",
+      "value": -5.376565237662108,
+      "reference": null
+    },
+    {
+      "id": "ruletex_urban_001",
+      "group": "texture",
+      "value": -2.7049084263856913,
+      "reference": null
+    },
+    {
+      "id": "ruletex_urban_005",
+      "group": "texture",
+      "value": -4.11968852802644,
+      "reference": null
+    },
+    {
+      "id": "ruletex_urban_009",
+      "group": "texture",
+      "value": -5.155742856834248,
+      "reference": null
+    },
+    {
+      "id": "ruletex_urban_013",
+      "group": "texture",
+      "value": -2.7676570124382494,
+      "reference": null
+    },
+    {
+      "id": "ruletex_urban_017",
+      "group": "texture",
+      "value": -5.232150917189427,
+      "reference": null
+    },
+    {
+      "id": "ruletex_urban_021",
+      "group": "texture",
+      "value": -4.4562828090683695,
+      "reference": null
+    },
+    {
+      "id": "ruletex_urban_025",
+      "group": "texture",
+      "value": -5.0807309292981016,
+      "reference": null
+    },
+    {
+      "id": "ruletex_urban_029",
+      "group": "texture",
+      "value": -4.912799712376173,
+      "reference": null
+    },
+    {
+      "id": "ruletex_urban_033",
+      "group": "texture",
+      "value": -5.53904290288268,
+      "reference": null
+    },
+    {
+      "id": "ruletex_urban_037",
+      "group": "texture",
+      "value": -3.8796380645157624,
+      "reference": null
+    },
+    {
+      "id": "ruletex_urban_041",
+      "group": "texture",
+      "value": -5.636665125738708,
+      "reference": null
+    },
+    {
+      "id": "ruletex_urban_045",
+      "group": "texture",
+      "value": 0.16060093087332272,
+      "reference": null
+    },
+    {
+      "id": "ruletex_urban_049",
+      "group": "texture",
+      "value": -4.659696301693672,
+      "reference": null
+    },
+    {
+      "id": "slats_8_0",
+      "group": "slats",
+      "value": -5.616759580560909,
+      "reference": null
+    },
+    {
+      "id": "slats_8_0.16",
+      "group": "slats",
+      "value": -5.4964432635670795,
+      "reference": null
+    },
+    {
+      "id": "slats_17_0",
+      "group": "slats",
+      "value": -4.142358147753325,
+      "reference": null
+    },
+    {
+      "id": "slats_17_0.16",
+      "group": "slats",
+      "value": -4.039132469406992,
+      "reference": null
+    }
+  ],
+  "team": {
+    "01": -1.7795905223237247,
+    "02": -0.0830035883267065,
+    "03": -2.0843456582207525,
+    "04": -0.8785510383377223,
+    "05": 1.0994931687980858,
+    "06": -1.9917257705322435,
+    "07": 1.4408806050606855,
+    "08": -2.9285511161288684
+  },
+  "guard_sha256": "124fe8d177ca7f29838e988b1c31374a3427bbb0427b1510b1ed15f44769df7f",
+  "summary": {
+    "90": {
+      "confirmation": {
+        "n": 32,
+        "used": 23,
+        "wins": 23,
+        "losses": 0,
+        "deltas": {
+          "psnr": 1.387264156632205,
+          "ssim": 0.18223446801615262,
+          "grad": -0.03166722891425404,
+          "mae255": -3.7890600454337253,
+          "de00": -1.6950208842754362
+        },
+        "scores": {
+          "psnr": 18.428760354156907,
+          "ssim": 0.5965763901670774,
+          "grad": 0.03247516697350269,
+          "mae255": 28.942546611897107,
+          "de00": 10.88685667514801
+        },
+        "triggers_on_reference": 1
+      },
+      "uhdm": {
+        "n": 20,
+        "used": 17,
+        "wins": 17,
+        "losses": 0,
+        "deltas": {
+          "psnr": 1.7586451765924216,
+          "ssim": 0.20560811820129557,
+          "grad": -0.020318166647727294,
+          "mae255": -4.158935341293937,
+          "de00": -1.3833811203638715
+        },
+        "scores": {
+          "psnr": 19.075564039856907,
+          "ssim": 0.6329403648773828,
+          "grad": 0.02961088501227399,
+          "mae255": 26.170610005472163,
+          "de00": 10.677551706631977
+        },
+        "triggers_on_reference": 1
+      },
+      "vdmoire": {
+        "n": 20,
+        "used": 9,
+        "wins": 7,
+        "losses": 2,
+        "deltas": {
+          "psnr": 0.27157924852434345,
+          "ssim": 0.006125675638516748,
+          "grad": 0.0005074570576349892,
+          "mae255": -0.40189639959263423,
+          "de00": -0.7331827720006305
+        },
+        "scores": {
+          "psnr": 20.2419980810014,
+          "ssim": 0.7819534291823705,
+          "grad": 0.022127728226284185,
+          "mae255": 22.93646071904401,
+          "de00": 11.663981835047403
+        },
+        "triggers_on_reference": 2
+      },
+      "dcid": {
+        "n": 119,
+        "used": 103,
+        "wins": 102,
+        "losses": 1,
+        "deltas": {
+          "psnr": 2.1680956348383926,
+          "ssim": 0.25073007058028757,
+          "grad": -0.009487499874241712,
+          "mae255": -5.185003512603604,
+          "de00": -2.4493644083915305
+        },
+        "scores": {
+          "psnr": 21.244369579119564,
+          "ssim": 0.7257818620578914,
+          "grad": 0.022004839208978815,
+          "mae255": 18.484091659818453,
+          "de00": 9.546226090075926
+        },
+        "triggers_on_reference": 19
+      },
+      "natural": {
+        "n": 28,
+        "used": 0,
+        "wins": 0,
+        "losses": 0,
+        "deltas": {
+          "psnr": 0.0,
+          "ssim": 0.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "de00": 0.0
+        },
+        "scores": {
+          "psnr": 100.0,
+          "ssim": 1.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "de00": 0.0
+        },
+        "gt48": [
+          28,
+          28,
+          28
+        ]
+      },
+      "clean": {
+        "n": 48,
+        "used": 0,
+        "wins": 0,
+        "losses": 0,
+        "deltas": {
+          "psnr": 0.0,
+          "ssim": 0.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "de00": 0.0
+        },
+        "scores": {
+          "psnr": 100.0,
+          "ssim": 1.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "de00": 0.0
+        },
+        "gt48": [
+          48,
+          48,
+          48
+        ]
+      },
+      "texture": {
+        "n": 16,
+        "used": 0,
+        "wins": 0,
+        "losses": 0,
+        "deltas": {
+          "psnr": 0.0,
+          "ssim": 0.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "de00": 0.0
+        },
+        "scores": {
+          "psnr": 100.0,
+          "ssim": 1.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "de00": 0.0
+        },
+        "gt48": [
+          16,
+          16,
+          16
+        ]
+      },
+      "slats": {
+        "n": 4,
+        "used": 0,
+        "wins": 0,
+        "losses": 0,
+        "deltas": {
+          "psnr": 0.0,
+          "ssim": 0.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "de00": 0.0
+        },
+        "scores": {
+          "psnr": 100.0,
+          "ssim": 1.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "de00": 0.0
+        },
+        "gt48": [
+          4,
+          4,
+          4
+        ]
+      },
+      "team_used": [
+        "05",
+        "07"
+      ]
+    },
+    "95": {
+      "confirmation": {
+        "n": 32,
+        "used": 18,
+        "wins": 18,
+        "losses": 0,
+        "deltas": {
+          "psnr": 1.1012886756460742,
+          "ssim": 0.15492211274492243,
+          "grad": -0.0258025486934154,
+          "mae255": -2.8301761625281,
+          "de00": -1.3987259715795517
+        },
+        "scores": {
+          "psnr": 18.142784873170775,
+          "ssim": 0.5692640348958472,
+          "grad": 0.03833984719434132,
+          "mae255": 29.901430494802735,
+          "de00": 11.183151587843895
+        },
+        "triggers_on_reference": 0
+      },
+      "uhdm": {
+        "n": 20,
+        "used": 13,
+        "wins": 13,
+        "losses": 0,
+        "deltas": {
+          "psnr": 1.5102382174684368,
+          "ssim": 0.17668748038510482,
+          "grad": -0.01794419068222245,
+          "mae255": -3.6490223829173507,
+          "de00": -1.2503038803736373
+        },
+        "scores": {
+          "psnr": 18.827157080732924,
+          "ssim": 0.6040197270611921,
+          "grad": 0.031984860977778834,
+          "mae255": 26.680522963848745,
+          "de00": 10.810628946622213
+        },
+        "triggers_on_reference": 0
+      },
+      "vdmoire": {
+        "n": 20,
+        "used": 6,
+        "wins": 5,
+        "losses": 1,
+        "deltas": {
+          "psnr": 0.18717378944853874,
+          "ssim": 0.0073071479797363285,
+          "grad": 0.00028829428677757584,
+          "mae255": -0.28791881704280453,
+          "de00": -0.5256848494211832
+        },
+        "scores": {
+          "psnr": 20.157592621925595,
+          "ssim": 0.7831349015235902,
+          "grad": 0.02190856545542677,
+          "mae255": 23.050438301593836,
+          "de00": 11.871479757626851
+        },
+        "triggers_on_reference": 0
+      },
+      "dcid": {
+        "n": 119,
+        "used": 99,
+        "wins": 98,
+        "losses": 1,
+        "deltas": {
+          "psnr": 2.1391370132003122,
+          "ssim": 0.2484946422884111,
+          "grad": -0.009292113808628058,
+          "mae255": -5.12231237891029,
+          "de00": -2.419508896622003
+        },
+        "scores": {
+          "psnr": 21.215410957481485,
+          "ssim": 0.723546433766015,
+          "grad": 0.022200225274592474,
+          "mae255": 18.54678279351177,
+          "de00": 9.576081601845452
+        },
+        "triggers_on_reference": 11
+      },
+      "natural": {
+        "n": 28,
+        "used": 0,
+        "wins": 0,
+        "losses": 0,
+        "deltas": {
+          "psnr": 0.0,
+          "ssim": 0.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "de00": 0.0
+        },
+        "scores": {
+          "psnr": 100.0,
+          "ssim": 1.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "de00": 0.0
+        },
+        "gt48": [
+          28,
+          28,
+          28
+        ]
+      },
+      "clean": {
+        "n": 48,
+        "used": 0,
+        "wins": 0,
+        "losses": 0,
+        "deltas": {
+          "psnr": 0.0,
+          "ssim": 0.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "de00": 0.0
+        },
+        "scores": {
+          "psnr": 100.0,
+          "ssim": 1.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "de00": 0.0
+        },
+        "gt48": [
+          48,
+          48,
+          48
+        ]
+      },
+      "texture": {
+        "n": 16,
+        "used": 0,
+        "wins": 0,
+        "losses": 0,
+        "deltas": {
+          "psnr": 0.0,
+          "ssim": 0.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "de00": 0.0
+        },
+        "scores": {
+          "psnr": 100.0,
+          "ssim": 1.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "de00": 0.0
+        },
+        "gt48": [
+          16,
+          16,
+          16
+        ]
+      },
+      "slats": {
+        "n": 4,
+        "used": 0,
+        "wins": 0,
+        "losses": 0,
+        "deltas": {
+          "psnr": 0.0,
+          "ssim": 0.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "de00": 0.0
+        },
+        "scores": {
+          "psnr": 100.0,
+          "ssim": 1.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "de00": 0.0
+        },
+        "gt48": [
+          4,
+          4,
+          4
+        ]
+      },
+      "team_used": [
+        "07"
+      ]
+    },
+    "99": {
+      "confirmation": {
+        "n": 32,
+        "used": 15,
+        "wins": 15,
+        "losses": 0,
+        "deltas": {
+          "psnr": 0.7794960860592031,
+          "ssim": 0.13564432808198032,
+          "grad": -0.0135065608289248,
+          "mae255": -1.648605917848008,
+          "de00": -0.9219250927368798
+        },
+        "scores": {
+          "psnr": 17.82099228358391,
+          "ssim": 0.5499862502329051,
+          "grad": 0.05063583505883192,
+          "mae255": 31.083000739482827,
+          "de00": 11.659952466686567
+        },
+        "triggers_on_reference": 0
+      },
+      "uhdm": {
+        "n": 20,
+        "used": 8,
+        "wins": 8,
+        "losses": 0,
+        "deltas": {
+          "psnr": 1.0870414531987094,
+          "ssim": 0.1373403090983629,
+          "grad": -0.010573901399038733,
+          "mae255": -2.3854164383456853,
+          "de00": -0.8711404482523604
+        },
+        "scores": {
+          "psnr": 18.403960316463195,
+          "ssim": 0.5646725557744502,
+          "grad": 0.03935515026096255,
+          "mae255": 27.944128908420414,
+          "de00": 11.189792378743489
+        },
+        "triggers_on_reference": 0
+      },
+      "vdmoire": {
+        "n": 20,
+        "used": 3,
+        "wins": 2,
+        "losses": 1,
+        "deltas": {
+          "psnr": 0.12342364583132044,
+          "ssim": 0.006793294350306195,
+          "grad": 7.010552411278081e-05,
+          "mae255": -0.19759991443309916,
+          "de00": -0.3168045202891031
+        },
+        "scores": {
+          "psnr": 20.093842478308378,
+          "ssim": 0.78262104789416,
+          "grad": 0.021690376692761977,
+          "mae255": 23.14075720420354,
+          "de00": 12.080360086758933
+        },
+        "triggers_on_reference": 0
+      },
+      "dcid": {
+        "n": 119,
+        "used": 90,
+        "wins": 89,
+        "losses": 1,
+        "deltas": {
+          "psnr": 1.9846505467549291,
+          "ssim": 0.23602226535145313,
+          "grad": -0.008813837269211519,
+          "mae255": -4.804149973773065,
+          "de00": -2.229344732621137
+        },
+        "scores": {
+          "psnr": 21.060924491036104,
+          "ssim": 0.7110740568290572,
+          "grad": 0.02267850181400901,
+          "mae255": 18.864945198648996,
+          "de00": 9.76624576584632
+        },
+        "triggers_on_reference": 4
+      },
+      "natural": {
+        "n": 28,
+        "used": 0,
+        "wins": 0,
+        "losses": 0,
+        "deltas": {
+          "psnr": 0.0,
+          "ssim": 0.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "de00": 0.0
+        },
+        "scores": {
+          "psnr": 100.0,
+          "ssim": 1.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "de00": 0.0
+        },
+        "gt48": [
+          28,
+          28,
+          28
+        ]
+      },
+      "clean": {
+        "n": 48,
+        "used": 0,
+        "wins": 0,
+        "losses": 0,
+        "deltas": {
+          "psnr": 0.0,
+          "ssim": 0.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "de00": 0.0
+        },
+        "scores": {
+          "psnr": 100.0,
+          "ssim": 1.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "de00": 0.0
+        },
+        "gt48": [
+          48,
+          48,
+          48
+        ]
+      },
+      "texture": {
+        "n": 16,
+        "used": 0,
+        "wins": 0,
+        "losses": 0,
+        "deltas": {
+          "psnr": 0.0,
+          "ssim": 0.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "de00": 0.0
+        },
+        "scores": {
+          "psnr": 100.0,
+          "ssim": 1.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "de00": 0.0
+        },
+        "gt48": [
+          16,
+          16,
+          16
+        ]
+      },
+      "slats": {
+        "n": 4,
+        "used": 0,
+        "wins": 0,
+        "losses": 0,
+        "deltas": {
+          "psnr": 0.0,
+          "ssim": 0.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "de00": 0.0
+        },
+        "scores": {
+          "psnr": 100.0,
+          "ssim": 1.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "de00": 0.0
+        },
+        "gt48": [
+          4,
+          4,
+          4
+        ]
+      },
+      "team_used": []
+    }
+  }
+}

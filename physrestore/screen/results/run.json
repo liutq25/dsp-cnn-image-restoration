@@ -1,0 +1,22 @@
+{
+  "device": "cuda",
+  "torch": "2.5.1+cu121",
+  "sets": [
+    "confirmation",
+    "transfer",
+    "clean"
+  ],
+  "protocol": "686f2502a58834b2777bd56de65e56711089b7c85724f47185a35c96a3997969",
+  "scores": "157060203b56fa7910435f987a49f2a1f81a6b5fd233b08142203cb8fb0e69a4",
+  "weights": {
+    "scaled_41": "e910ec4a7f556b39e8165ed8be88f6379078b05af4d54dfcf4237348f4099274",
+    "native_41": "addcd9e167051089192a3981e234216930d47faf039c2b7b0a1d5ec082e50923",
+    "rgb_41": "d4c7a0fc9d5f9eec3eb953a91dec61c7418cf9d2df290c0d19ac19d0f579c7d6",
+    "scaled_73": "d00eb1bf3a42a6631e580efef45a4f55fd2d521075814cf58403f3b2a9e3be6c",
+    "native_73": "fb89758ddcf0a620c5755f2275f460a3aaf2f612122c922df712d2b816f570de",
+    "rgb_73": "cb7a5a8f04043cd96810bc42ebbd0cbc918b25005a184e1aa9402f68131cbb98",
+    "scaled_107": "0aa73f1b4f70c8b5f080c4166bc219a1f66379d6de3834469cea33579d722575",
+    "native_107": "9bca72fb884a22db3d825fa7ae36b3ce0d85a41e71304a829601b74f961120cb",
+    "rgb_107": "e64d1a69a0f1f45e49dcb3e341283fb19ae48708ed83181858df94ff11ce1aff"
+  }
+}

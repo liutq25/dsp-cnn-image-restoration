@@ -1,0 +1,455 @@
+{
+  "directory_sha256": {
+    "uhdm": "61b78e2b8f826629cbd4058f68c3eedf25265237af3e9f3a02abfa33f4e3e0f1"
+  },
+  "rows": [
+    {
+      "id": "confirmation_0021",
+      "group": "confirmation",
+      "family": "0021",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "eaa8cfbce50d200883b149c08a623480df1efe9326a6c351924b3277eea48722",
+      "input": "test/test/0021_moire.jpg",
+      "target_sha256": "982ec7bfec701da92e2b2afdd257a2d202a0ffc9aaefc5470a4e6100d75874ac",
+      "target": "test/test/0021_gt.jpg"
+    },
+    {
+      "id": "confirmation_0467",
+      "group": "confirmation",
+      "family": "0467",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "0bea545fcb0de8ef86a62f197030d60a33f30c6f90af332f5bd6847655e0272c",
+      "input": "test/test/0467_moire.jpg",
+      "target_sha256": "60f7050a14b3186ff61c8a0f0f8b08dada9ed55be291e5c32b1603757a2f8351",
+      "target": "test/test/0467_gt.jpg"
+    },
+    {
+      "id": "confirmation_0385",
+      "group": "confirmation",
+      "family": "0385",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "6f18551f61fe2cd613b45f8b96ad09af904ccbe50303acd45f8bbd6d1cd2a275",
+      "input": "test/test/0385_moire.jpg",
+      "target_sha256": "c0e2f479399ae7440fbd69b3fa5cda04bd1db6d31695ad424d84f01a81eb7f08",
+      "target": "test/test/0385_gt.jpg"
+    },
+    {
+      "id": "confirmation_0186",
+      "group": "confirmation",
+      "family": "0186",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "3e090343abe9dda9c806dead2083f1ca79545971134e3b2d8d62be85fa5576a7",
+      "input": "test/test/0186_moire.jpg",
+      "target_sha256": "a09b376415b5ec13ea6ade96d078dbc54c89fc6d7cb7e4dde736ddf4d93fbfed",
+      "target": "test/test/0186_gt.jpg"
+    },
+    {
+      "id": "confirmation_0258",
+      "group": "confirmation",
+      "family": "0258",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "a8b9f906f019bcaa437334dfff4042c4eb65604f56396362322fe761235cb7c4",
+      "input": "test/test/0258_moire.jpg",
+      "target_sha256": "ead047593cb3b7a51e8796a0f2eefd56bbec5c42bd7a8ae7e28332553ce0f2c8",
+      "target": "test/test/0258_gt.jpg"
+    },
+    {
+      "id": "confirmation_0054",
+      "group": "confirmation",
+      "family": "0054",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "245b823e23168988bc7341d80fc76bb44655e304ffb64a0c2f49c738712ba3e3",
+      "input": "test/test/0054_moire.jpg",
+      "target_sha256": "581ba664cb0730dde7933b6d912265aac8c580d7e8bf16941831d052d3b76178",
+      "target": "test/test/0054_gt.jpg"
+    },
+    {
+      "id": "confirmation_0115",
+      "group": "confirmation",
+      "family": "0115",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "b39551de2ee4c5e1b727639f8f49f8afd4629a55f536c3b50e4cb33af3750445",
+      "input": "test/test/0115_moire.jpg",
+      "target_sha256": "0c7577f0f186c75e14eba682d87d268ca26bb7ab8cbbfe80c53a606bd86780c3",
+      "target": "test/test/0115_gt.jpg"
+    },
+    {
+      "id": "confirmation_0027",
+      "group": "confirmation",
+      "family": "0027",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "1144d7c579b917a7ad92ab8ba47d9d13643509ea7dfc25a1a05034179ac6736b",
+      "input": "test/test/0027_moire.jpg",
+      "target_sha256": "8a4f1d6187f54caff1eeb2d650a4892eac5d4df22d02e0a2797da23d43f9393a",
+      "target": "test/test/0027_gt.jpg"
+    },
+    {
+      "id": "confirmation_0436",
+      "group": "confirmation",
+      "family": "0436",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "c9516fea6384f5c54d633baa68707abf23f10622f9101edab9cbe54444d2936b",
+      "input": "test/test/0436_moire.jpg",
+      "target_sha256": "2ea7515b5c00c015fe1e0a5738836bd68ea1d47564957422e9ba594b87b00dd3",
+      "target": "test/test/0436_gt.jpg"
+    },
+    {
+      "id": "confirmation_0431",
+      "group": "confirmation",
+      "family": "0431",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "c560ed4b74e4ed7956cbc52ab77e369f3fb39d1ef2e198e713ef2bd3f912ccdd",
+      "input": "test/test/0431_moire.jpg",
+      "target_sha256": "420071dab2fb9db47690345f51f6f087ba720b6983c74e70a8e5f25d76102da9",
+      "target": "test/test/0431_gt.jpg"
+    },
+    {
+      "id": "confirmation_0151",
+      "group": "confirmation",
+      "family": "0151",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "e06286676e6f91898cf185cec270623af3cd70c152cc5419d85e87dc2c801c6a",
+      "input": "test/test/0151_moire.jpg",
+      "target_sha256": "55527ec54c67c681d6f505bb94ed55684ed487807db4a6609c7a1b684f423926",
+      "target": "test/test/0151_gt.jpg"
+    },
+    {
+      "id": "confirmation_0231",
+      "group": "confirmation",
+      "family": "0231",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "fc757098b2f6866622fdb6acd51c054cce40663e1dbd6bd1b8777bd687ec057e",
+      "input": "test/test/0231_moire.jpg",
+      "target_sha256": "de79557ce1eda02f8dbaa64ea151d094d302d34b147d232f3c9ad16b5029cf36",
+      "target": "test/test/0231_gt.jpg"
+    },
+    {
+      "id": "confirmation_0024",
+      "group": "confirmation",
+      "family": "0024",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "b14a7703829c17150b5522450bccbebf59b6478b56a947ed8aa98c67d80c65f3",
+      "input": "test/test/0024_moire.jpg",
+      "target_sha256": "29dc08f01ac50ee0b1845352f3e3a1a5770bb76301f79b860cb701b7b91e1a7d",
+      "target": "test/test/0024_gt.jpg"
+    },
+    {
+      "id": "confirmation_0215",
+      "group": "confirmation",
+      "family": "0215",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "83053d520dacd63d4ae43dcde4af1829420c191c922663f45245ccaa753f41a2",
+      "input": "test/test/0215_moire.jpg",
+      "target_sha256": "88f9899d89a0c56c193ff3e2fc3655ebe31913651a79b8bc3ef257df68c4777e",
+      "target": "test/test/0215_gt.jpg"
+    },
+    {
+      "id": "confirmation_0175",
+      "group": "confirmation",
+      "family": "0175",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "707aa7126a0cf23ac817a74d19ae35bcb9e2f95b2e892a80d0053eb0c82f1f4c",
+      "input": "test/test/0175_moire.jpg",
+      "target_sha256": "93e3cc86edb0a22af77bd2b7fe8bf5c5947d396eca8251aefa5a56791889368f",
+      "target": "test/test/0175_gt.jpg"
+    },
+    {
+      "id": "confirmation_0389",
+      "group": "confirmation",
+      "family": "0389",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "b07d1e37d37f77ac19b5264d9a8a51d39470e3f70a709e8c04fa708506cada57",
+      "input": "test/test/0389_moire.jpg",
+      "target_sha256": "41a6fdaccc443e2081b74f74f8ede6f0f60a89a2516def7d9fb83cdbc68ce8a3",
+      "target": "test/test/0389_gt.jpg"
+    },
+    {
+      "id": "confirmation_0350",
+      "group": "confirmation",
+      "family": "0350",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "d5ac26610b361ba5ae8ea2a3a4835721882869e344c04a3118e09bbdfcce8f5a",
+      "input": "test/test/0350_moire.jpg",
+      "target_sha256": "8d2b7c17b202976299173d4abd877674dd1826d5bee3bbd8d62dcff9de9b89a4",
+      "target": "test/test/0350_gt.jpg"
+    },
+    {
+      "id": "confirmation_0138",
+      "group": "confirmation",
+      "family": "0138",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "1ecbb54c718067d89495546a0e17be61101a1bcd34c738caed370bd9e4017739",
+      "input": "test/test/0138_moire.jpg",
+      "target_sha256": "d777ec04bb5a1bb3e344f4af99ebf50afc027b556a6d38ccbd8013ea733155ba",
+      "target": "test/test/0138_gt.jpg"
+    },
+    {
+      "id": "confirmation_0106",
+      "group": "confirmation",
+      "family": "0106",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "f52fefce304835ba05008b8edcefffe821fa08476488bc91531ec7d1dd4fcbd4",
+      "input": "test/test/0106_moire.jpg",
+      "target_sha256": "7f8b355ba820950648977156ca9a647965524971d59df4db17b822f762d02c00",
+      "target": "test/test/0106_gt.jpg"
+    },
+    {
+      "id": "confirmation_0304",
+      "group": "confirmation",
+      "family": "0304",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "912c5ba1828eb29336d8de7eac9db72af839141fa4300fbaa59cdcd8a450906f",
+      "input": "test/test/0304_moire.jpg",
+      "target_sha256": "780ad869faec60f915f8fd9d476db84f1387aa228eda017397a3a7aca6823628",
+      "target": "test/test/0304_gt.jpg"
+    },
+    {
+      "id": "confirmation_0286",
+      "group": "confirmation",
+      "family": "0286",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "49ce86bb149272cb534107bbbba113561c19ce127c09f0af6dca2a70ae069704",
+      "input": "test/test/0286_moire.jpg",
+      "target_sha256": "dc1ac8d18cfcb3e768325421b4b4daea6f9775156882c7ffdd41eaf1de4d92c5",
+      "target": "test/test/0286_gt.jpg"
+    },
+    {
+      "id": "confirmation_0479",
+      "group": "confirmation",
+      "family": "0479",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "f04b9082c632dfe531c02904672547ab1cb661ff9e07273660770399baabe416",
+      "input": "test/test/0479_moire.jpg",
+      "target_sha256": "064e3cbd281602151cfe3a7ddd85806773cf64cceb7c5f9a1d660f511fad9d72",
+      "target": "test/test/0479_gt.jpg"
+    },
+    {
+      "id": "confirmation_0257",
+      "group": "confirmation",
+      "family": "0257",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "c7b482623ac8d88b9315aef62fc3f87f723c9b9b6c582e6b7f007124f3bfbde7",
+      "input": "test/test/0257_moire.jpg",
+      "target_sha256": "4710d0f0ce888f546187a4f83a3eafb49710a66dcd0c70c7333c8cbfee478ab3",
+      "target": "test/test/0257_gt.jpg"
+    },
+    {
+      "id": "confirmation_0287",
+      "group": "confirmation",
+      "family": "0287",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "7798201a2b7d5016b9a2b61e224d7e16de4b2af40570a6674ea65963d64011e6",
+      "input": "test/test/0287_moire.jpg",
+      "target_sha256": "f7b872955ba59bd1e77b3a41adee507f248e7a23731835bb6ca5af6a14edc2f1",
+      "target": "test/test/0287_gt.jpg"
+    },
+    {
+      "id": "confirmation_0269",
+      "group": "confirmation",
+      "family": "0269",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "6232311dcc3e9b242914b8ab09ad02a04f03a20ce7eaaf8b55a653a87773d658",
+      "input": "test/test/0269_moire.jpg",
+      "target_sha256": "ccaf436348ba8d8a4b97126f2f0ac4f30f052992afcf0622a8fd149141d2f67c",
+      "target": "test/test/0269_gt.jpg"
+    },
+    {
+      "id": "confirmation_0109",
+      "group": "confirmation",
+      "family": "0109",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "31c7c1b2d0291187e5ab1b6479ccb94f184cef0580e31b57a1f20d438260a9c4",
+      "input": "test/test/0109_moire.jpg",
+      "target_sha256": "81187681f2f90adb7570b23458290ef4151af76a3d09039c4f80cb1c7c178aee",
+      "target": "test/test/0109_gt.jpg"
+    },
+    {
+      "id": "confirmation_0489",
+      "group": "confirmation",
+      "family": "0489",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "73f3e0df4b29187a8aa6dad0f2d0190a874a51be5e15c09fc83629cb12aaee11",
+      "input": "test/test/0489_moire.jpg",
+      "target_sha256": "08c624135e5a6ae12b45d52fb14f14af99d53786d72db6fa30b46df1f4db3d35",
+      "target": "test/test/0489_gt.jpg"
+    },
+    {
+      "id": "confirmation_0466",
+      "group": "confirmation",
+      "family": "0466",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "5752eb71226169a2eb01fb02e5f392e56efcc86dd57d4f60dac71d091b141f98",
+      "input": "test/test/0466_moire.jpg",
+      "target_sha256": "309439c33197d7cc4869c7ff7ef0fe97e24ed828a7db22e4f6ea9ae6961c249c",
+      "target": "test/test/0466_gt.jpg"
+    },
+    {
+      "id": "confirmation_0134",
+      "group": "confirmation",
+      "family": "0134",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "77b3bce5a41b81b147794846389b50346f93fcb17183d67079eb4be472b7aad2",
+      "input": "test/test/0134_moire.jpg",
+      "target_sha256": "296fd5260a44233c704b203c3cc00b38176e5af207f34c0c641ae8df67c919fd",
+      "target": "test/test/0134_gt.jpg"
+    },
+    {
+      "id": "confirmation_0379",
+      "group": "confirmation",
+      "family": "0379",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "c6aa01d34c90dc953fb25d5f471c58d895f953ce26524f4c0f106faeb7d4223e",
+      "input": "test/test/0379_moire.jpg",
+      "target_sha256": "9237f68b90811159e7731296db5e557e87047cf9030fa5075db2547bca91133c",
+      "target": "test/test/0379_gt.jpg"
+    },
+    {
+      "id": "confirmation_0296",
+      "group": "confirmation",
+      "family": "0296",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "365e5b263a347d8c3ae90c8e1ae9dc33061bea584171421fb2f37bf4ab6bc383",
+      "input": "test/test/0296_moire.jpg",
+      "target_sha256": "b98f1fc7bacc4e662187696dae763ed33b7bb4bd8a3f9034ddd24810e79d52c1",
+      "target": "test/test/0296_gt.jpg"
+    },
+    {
+      "id": "confirmation_0229",
+      "group": "confirmation",
+      "family": "0229",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "cd78d82389467d924a47777616fc7e029394002a9ecf1854c2457a2d1b025043",
+      "input": "test/test/0229_moire.jpg",
+      "target_sha256": "67c67b25fc80705866b4bb31e34beba591fdf27c13654b525f2d7838d27acbf4",
+      "target": "test/test/0229_gt.jpg"
+    }
+  ]
+}

@@ -16,7 +16,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("input", type=Path)
     parser.add_argument("output", type=Path)
-    parser.add_argument("--backend", choices=ARMS, default="phys-restormer")
+    parser.add_argument("--backend", choices=(*ARMS, "screen-native", "screen-rgb", "screen-guarded"),
+                        default="phys-restormer")
     parser.add_argument("--mode", choices=("auto", "screen", "flicker", "periodic"), default="screen")
     parser.add_argument("--fit-periodic", action="store_true", help="Fit colour stripes before the chosen head")
     parser.add_argument("--device", choices=("cuda", "cpu"), default="cuda" if torch.cuda.is_available() else "cpu")

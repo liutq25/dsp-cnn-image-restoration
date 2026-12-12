@@ -1,0 +1,567 @@
+{
+  "directory_sha256": {
+    "uhdm": "61b78e2b8f826629cbd4058f68c3eedf25265237af3e9f3a02abfa33f4e3e0f1"
+  },
+  "rows": [
+    {
+      "id": "audit_0494",
+      "group": "audit",
+      "family": "0494",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "ca5b0307613256880d6edc1856d26e0a6655ccec2ed33e1b63dc9aafacc4752c",
+      "input": "test/test/0494_moire.jpg",
+      "target_sha256": "82ef37540a09396505ba210560ad1759583f30b13e368c3a95df875a9042ae2c",
+      "target": "test/test/0494_gt.jpg"
+    },
+    {
+      "id": "audit_0458",
+      "group": "audit",
+      "family": "0458",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "7066f8e5f724af1065f0450a72d31aa39c8430e8a1b42d616ca60919832ee97f",
+      "input": "test/test/0458_moire.jpg",
+      "target_sha256": "25c45c4b4786cbd432f8762be9f8032e13b7b229686798309db879f7de2633ad",
+      "target": "test/test/0458_gt.jpg"
+    },
+    {
+      "id": "audit_0279",
+      "group": "audit",
+      "family": "0279",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "6459bc0ceb1656674d8a65f8144733aac99f4e77365ca79a0ec87b432806b87a",
+      "input": "test/test/0279_moire.jpg",
+      "target_sha256": "fbe6138a7526c3f9d17d74c0f75a79b6fda9d17672dd6653194ff225498e4c24",
+      "target": "test/test/0279_gt.jpg"
+    },
+    {
+      "id": "audit_0328",
+      "group": "audit",
+      "family": "0328",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "736c5069deb80d6b2a63206d16c898d4a249b6ff38235f8616d8f8bd01f2bef7",
+      "input": "test/test/0328_moire.jpg",
+      "target_sha256": "20d4d86a1ac535eac0009b1caa12d0ede9de0abbdf757910f893aa681eb8f7db",
+      "target": "test/test/0328_gt.jpg"
+    },
+    {
+      "id": "audit_0442",
+      "group": "audit",
+      "family": "0442",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "f02c1bbf9fff5920beaeb3201a8e7958aea69cd23e611d921172aa2170b0a40d",
+      "input": "test/test/0442_moire.jpg",
+      "target_sha256": "5d267a121c8b56aafdaff7af180b58823396ab88a64fdc1768fa0152496dd9a5",
+      "target": "test/test/0442_gt.jpg"
+    },
+    {
+      "id": "audit_0393",
+      "group": "audit",
+      "family": "0393",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "19530722876d426edc916462e38f53ed76dc262a24564e886c1e70fa97dd6d85",
+      "input": "test/test/0393_moire.jpg",
+      "target_sha256": "65775ccd036eee1ed246087903cf2b3fbc58dd31b401978e492d7129a2a69a81",
+      "target": "test/test/0393_gt.jpg"
+    },
+    {
+      "id": "audit_0272",
+      "group": "audit",
+      "family": "0272",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "0cc7465c192afe18287378fcf17c0849b5cceef864f9502a927640d0ee299e28",
+      "input": "test/test/0272_moire.jpg",
+      "target_sha256": "e0fd0180cce366e43e0d6c43983507c80f8b84f70d5c2f9f912030d24465d978",
+      "target": "test/test/0272_gt.jpg"
+    },
+    {
+      "id": "audit_0477",
+      "group": "audit",
+      "family": "0477",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "a39b2ea1a1edd40cc68f2f52b6a775ace9f76ee429aa2dc9f48255b632ad4937",
+      "input": "test/test/0477_moire.jpg",
+      "target_sha256": "7310bf8675fe03be0955014afc4c6de0d8373fa8c24fea55c5fa1b2c391d598b",
+      "target": "test/test/0477_gt.jpg"
+    },
+    {
+      "id": "audit_0068",
+      "group": "audit",
+      "family": "0068",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "c2ff1b4bb39861ba92f4009a50a655f1e6c89d237b3642d52b6fe7473c8be08f",
+      "input": "test/test/0068_moire.jpg",
+      "target_sha256": "a50084f449b57547ae16d94f0c466cdd8dea1c551b06b306319f2becdba15c88",
+      "target": "test/test/0068_gt.jpg"
+    },
+    {
+      "id": "audit_0185",
+      "group": "audit",
+      "family": "0185",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "11a29df4ef3ea29296b2c23c9aa4a039ebe93e3a5e7e453b01deadec144116fe",
+      "input": "test/test/0185_moire.jpg",
+      "target_sha256": "1c3a7e3d86dc7f68519838e0bcd1d92101d8208b3410f977c9e9a73abdc2a5c1",
+      "target": "test/test/0185_gt.jpg"
+    },
+    {
+      "id": "audit_0179",
+      "group": "audit",
+      "family": "0179",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "45ee528f73d4eadad73ba027c43792deb7836dc45316b5a3a18014caeab6c60d",
+      "input": "test/test/0179_moire.jpg",
+      "target_sha256": "50afcc68dee8d46c1860c55d5b2f7b685964283e5cb4edb8efac9388ba9da705",
+      "target": "test/test/0179_gt.jpg"
+    },
+    {
+      "id": "audit_0067",
+      "group": "audit",
+      "family": "0067",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "11a0dbe264c11c9e2c83639f12614acaaf67b4552f9c50944cd733379c91d569",
+      "input": "test/test/0067_moire.jpg",
+      "target_sha256": "897df769cea237fab6aabbf09ffc00b524f58dc41a0d232df6f63279cd39d292",
+      "target": "test/test/0067_gt.jpg"
+    },
+    {
+      "id": "audit_0282",
+      "group": "audit",
+      "family": "0282",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "cee7b2bce74c4d38101feba1ba69335f5b785bbcd113b02221fe8d0b92047cc7",
+      "input": "test/test/0282_moire.jpg",
+      "target_sha256": "7d92497b9c583dcfa08d1bf7a40f6070d80bca93563f9ef4c4ed135a8ef40e5e",
+      "target": "test/test/0282_gt.jpg"
+    },
+    {
+      "id": "audit_0260",
+      "group": "audit",
+      "family": "0260",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "aadaf90a36efc0849f7b10da9190862c623f851165fee86be69507f7ade066f6",
+      "input": "test/test/0260_moire.jpg",
+      "target_sha256": "1d0882ca66a22ca8d211a239e48711df5112ba43dbd92604b6611d91b186a4ee",
+      "target": "test/test/0260_gt.jpg"
+    },
+    {
+      "id": "audit_0194",
+      "group": "audit",
+      "family": "0194",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "3cf14396e608d649f5ce44f1b519e49602bf834f58504e0f0a22dc429c7e08be",
+      "input": "test/test/0194_moire.jpg",
+      "target_sha256": "051364ed98b01449aeca738a3f7133d7858c72c02243d08cd530fe4e5e948aa4",
+      "target": "test/test/0194_gt.jpg"
+    },
+    {
+      "id": "audit_0145",
+      "group": "audit",
+      "family": "0145",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "e92011486a7e705d9a168bdc11dcbba3a3b6dd59487e60a3073d2bf3cda0798b",
+      "input": "test/test/0145_moire.jpg",
+      "target_sha256": "331ca2c8c1974b624213842771e109cd027334d56ddbb7ab8dde1d2b580c6e9b",
+      "target": "test/test/0145_gt.jpg"
+    },
+    {
+      "id": "audit_0266",
+      "group": "audit",
+      "family": "0266",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "65b31786c8641dfa342f1000ddafc7b320458d4ad35a9b14fe636b440c08e191",
+      "input": "test/test/0266_moire.jpg",
+      "target_sha256": "eb7276e108ed7f4b50a17c637ccdb92dd2367e5a12de9b697efd425c06061185",
+      "target": "test/test/0266_gt.jpg"
+    },
+    {
+      "id": "audit_0241",
+      "group": "audit",
+      "family": "0241",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "816f30aedec4b0e8c434af943bd07e613aee4385fb9deb82bfd80859ffa1dc24",
+      "input": "test/test/0241_moire.jpg",
+      "target_sha256": "4c3130080b9b993901615773674ef28a096a181c3234cd090703d5744bcf9247",
+      "target": "test/test/0241_gt.jpg"
+    },
+    {
+      "id": "audit_0345",
+      "group": "audit",
+      "family": "0345",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "16f313785db76be8e86b37e79f2c58d44b3ccd3b93f392540870308451a2fa65",
+      "input": "test/test/0345_moire.jpg",
+      "target_sha256": "2e154fd5ccd12ed3cdd287b73e46ebaf120bd9ec28abc85de508e9d862163c1f",
+      "target": "test/test/0345_gt.jpg"
+    },
+    {
+      "id": "audit_0390",
+      "group": "audit",
+      "family": "0390",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "af372796ec6de41ab6e292ec3796c10a9067f52c4d9dc66200cdf9315530e8da",
+      "input": "test/test/0390_moire.jpg",
+      "target_sha256": "c766b9a35d7b538d64f9d5dcbd1c0defef2271b5b63d7356354fa6d86c859820",
+      "target": "test/test/0390_gt.jpg"
+    },
+    {
+      "id": "audit_0048",
+      "group": "audit",
+      "family": "0048",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "c30613d4a58d5f66501ff8703da4507fa2e7cbf977da766c4a041241708a2c54",
+      "input": "test/test/0048_moire.jpg",
+      "target_sha256": "028e789a6c4eb09057568892038ba68eddea55021e558b67baada71f78393536",
+      "target": "test/test/0048_gt.jpg"
+    },
+    {
+      "id": "audit_0370",
+      "group": "audit",
+      "family": "0370",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "9543502514f96e7f86e4aa38a470e55ca06553c006e3bcc501fe296631e82f6e",
+      "input": "test/test/0370_moire.jpg",
+      "target_sha256": "6089344b7cd4f992d40372f7e4bbbbc0121a859e8530c227df3efce987ac230f",
+      "target": "test/test/0370_gt.jpg"
+    },
+    {
+      "id": "audit_0374",
+      "group": "audit",
+      "family": "0374",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "14b354ec84a5fd15c7618b2ea80ec514f3e4b061f4f4974444043e596642a388",
+      "input": "test/test/0374_moire.jpg",
+      "target_sha256": "f6d76814475dba7471204bd2b6e841438e9d7f4b39e7e4ca3ba3b5f42d99aea7",
+      "target": "test/test/0374_gt.jpg"
+    },
+    {
+      "id": "audit_0132",
+      "group": "audit",
+      "family": "0132",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "b5d6359173b84b3080841d75bddf832dd5a56816b0d10d59e431372eadab1ff0",
+      "input": "test/test/0132_moire.jpg",
+      "target_sha256": "bdb29440753e74bba8617aa758c6314791d6695db0be28ddf797a4bdcc82f9f4",
+      "target": "test/test/0132_gt.jpg"
+    },
+    {
+      "id": "audit_0112",
+      "group": "audit",
+      "family": "0112",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "6b1aaf05b7296cad37bd8223faaeb59db5508cf7928730166e99a662466b09c5",
+      "input": "test/test/0112_moire.jpg",
+      "target_sha256": "70127d111eb87c2174c183664b7defdf1ce296f4af42e307d1305e1225eca878",
+      "target": "test/test/0112_gt.jpg"
+    },
+    {
+      "id": "audit_0469",
+      "group": "audit",
+      "family": "0469",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "f9ca79cfaf98175d4f2fef5c67254821b06e7acfeb5fb4ce402d1cde3424322a",
+      "input": "test/test/0469_moire.jpg",
+      "target_sha256": "a5dd17549c8f9246f0828d724a53fe0b6b6876ff484680e64d4eca7709ace813",
+      "target": "test/test/0469_gt.jpg"
+    },
+    {
+      "id": "audit_0493",
+      "group": "audit",
+      "family": "0493",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "251f68dff792432faa3751fe70636b677484c4da20834aa5c5aaea0317980f88",
+      "input": "test/test/0493_moire.jpg",
+      "target_sha256": "41ef8b05c4a711b9c0d2d1a96f569fba8d9d5692bb896c84177a61c15ce53ed6",
+      "target": "test/test/0493_gt.jpg"
+    },
+    {
+      "id": "audit_0183",
+      "group": "audit",
+      "family": "0183",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "c64746a57aef089d8416a86d81207b63e1cc440f0be549fd13ef5df771c7ebff",
+      "input": "test/test/0183_moire.jpg",
+      "target_sha256": "e05ee1589ae59cfce8f622571afda74e00f4dad84a9a7b8479ff7f0c5095f1fa",
+      "target": "test/test/0183_gt.jpg"
+    },
+    {
+      "id": "audit_0275",
+      "group": "audit",
+      "family": "0275",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "e06190eee9b6adec49e62e4d626ffd82ccf530d06f045e54aaeaea0450637fc9",
+      "input": "test/test/0275_moire.jpg",
+      "target_sha256": "acadfe631a978e7c928e5ebcede5c4fc9284530f49c879f0d76965fc0b2c642a",
+      "target": "test/test/0275_gt.jpg"
+    },
+    {
+      "id": "audit_0419",
+      "group": "audit",
+      "family": "0419",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "9c6598eb04f286b1a7a4146791222c1dab311100336bc6c51d8703e8bdca1074",
+      "input": "test/test/0419_moire.jpg",
+      "target_sha256": "e37ac50704aebd52d37846c8cc0618e073f5863d0b6e7aef4e366e217a9934bc",
+      "target": "test/test/0419_gt.jpg"
+    },
+    {
+      "id": "audit_0476",
+      "group": "audit",
+      "family": "0476",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "855f0a2602328ba1f17242c7da318e280580a37d3c6543772e5142df46a04d59",
+      "input": "test/test/0476_moire.jpg",
+      "target_sha256": "87bb35290132bc7465674d0aac550a6d6040f08e80d49a7d1d7d21bca70ef470",
+      "target": "test/test/0476_gt.jpg"
+    },
+    {
+      "id": "audit_0487",
+      "group": "audit",
+      "family": "0487",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "70724fa0fa8566f519cdc0eed8a31aad78323118a63ab853a0fe236722841780",
+      "input": "test/test/0487_moire.jpg",
+      "target_sha256": "4736cc133540415030f08e88a3065ad166d46897f12b7e9d979db44a6f99e286",
+      "target": "test/test/0487_gt.jpg"
+    },
+    {
+      "id": "audit_0454",
+      "group": "audit",
+      "family": "0454",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "07999e4cc42d857c33212709bd93f2b081774dd93ad756575717aa81a9fc9d33",
+      "input": "test/test/0454_moire.jpg",
+      "target_sha256": "7042e2a4cd8d705247cabc16ea2d1e4ded778374b4b0fd86281d58c5a3c1e818",
+      "target": "test/test/0454_gt.jpg"
+    },
+    {
+      "id": "audit_0483",
+      "group": "audit",
+      "family": "0483",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "d51339ad3a21a8a9fca845bfce0048736347710b44394c06517ec6007662d23d",
+      "input": "test/test/0483_moire.jpg",
+      "target_sha256": "5b85f021a559b010781372ac84b63b33dc1138272cdfa31a2a85790217d7f91a",
+      "target": "test/test/0483_gt.jpg"
+    },
+    {
+      "id": "audit_0124",
+      "group": "audit",
+      "family": "0124",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "ed4df405a8d56714af6a3f315dbce4c95b7f4d76dde58f2d81aa7c2ed5752fb2",
+      "input": "test/test/0124_moire.jpg",
+      "target_sha256": "b50244a174048c916ff2509c4f28d0355adf633f544645982b014c3381d1a252",
+      "target": "test/test/0124_gt.jpg"
+    },
+    {
+      "id": "audit_0153",
+      "group": "audit",
+      "family": "0153",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "5ec0a9d748b0917eac54a7639a9aba95bcfe57c28cda9526502561db31376273",
+      "input": "test/test/0153_moire.jpg",
+      "target_sha256": "75cae0c190fbf3f1649d54d49a2d79294134ee091929c581d42620fc7596f96b",
+      "target": "test/test/0153_gt.jpg"
+    },
+    {
+      "id": "audit_0177",
+      "group": "audit",
+      "family": "0177",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "d16c65a10dd91d6b51c7acc68eccf41d67ec8678b2727c97f324e0f609d5b43c",
+      "input": "test/test/0177_moire.jpg",
+      "target_sha256": "93b5f4f4bfc16c8c052fb26a28c814d658c1c2e8a742699968b6977dbe5e625b",
+      "target": "test/test/0177_gt.jpg"
+    },
+    {
+      "id": "audit_0406",
+      "group": "audit",
+      "family": "0406",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "6cfd32187a62f61e4dbb860eaa1b8022bf222ddeb59a18cf9250e9944b703af8",
+      "input": "test/test/0406_moire.jpg",
+      "target_sha256": "2c6be48d468010bb9f6786d2c5be48eaf7b8cb197dcd688096ed180db236a5fa",
+      "target": "test/test/0406_gt.jpg"
+    },
+    {
+      "id": "audit_0461",
+      "group": "audit",
+      "family": "0461",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "eee7bd015f556952b6a7e46c3b5f7915fd0a84b83986fe11be60e81c553daf99",
+      "input": "test/test/0461_moire.jpg",
+      "target_sha256": "ee34c1322781e51b4f751d9472aa6ef99ad39b194317d59fd62f9532b2c57025",
+      "target": "test/test/0461_gt.jpg"
+    },
+    {
+      "id": "audit_0148",
+      "group": "audit",
+      "family": "0148",
+      "archive": "uhdm",
+      "size": [
+        3840,
+        2160
+      ],
+      "input_sha256": "331cf3b62e294fbcea772d8a6e8273c8b353871498cea281d6b4157fd304e5de",
+      "input": "test/test/0148_moire.jpg",
+      "target_sha256": "41c86e3b27c767a856d904bc792bccf92e52a903505366473c8182bac6a2c62a",
+      "target": "test/test/0148_gt.jpg"
+    }
+  ]
+}
