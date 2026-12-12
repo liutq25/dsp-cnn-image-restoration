@@ -378,7 +378,8 @@ def main():
     r3.font.bold = True
     r3.font.color.rgb = RGBColor(0xA7, 0xF3, 0xD0)
 
-    out_pptx = ROOT / "答辩汇报_数字信号处理与CNN图像去条纹与去莫尔纹.pptx"
+    out_pptx = ROOT / "results/my_archive_docs/defense.pptx"
+    out_pptx.parent.mkdir(exist_ok=True, parents=True)
     prs.save(out_pptx)
     print(f"Saved PPTX: {out_pptx.name} ({len(prs.slides)} slides, {out_pptx.stat().st_size/1e6:.2f} MB)", flush=True)
 

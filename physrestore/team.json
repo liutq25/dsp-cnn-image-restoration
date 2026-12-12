@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "mode": "screen",
+    "roi": [
+      0.47,
+      0.55,
+      380
+    ],
+    "sha256": "cd0c333623f6422f8391c40dfb40d960a4f43a6c1671f1bde9fcad0358833575",
+    "source": "photo"
+  },
+  {
+    "id": 2,
+    "mode": "screen",
+    "roi": [
+      0.48,
+      0.49,
+      418
+    ],
+    "sha256": "1343371a1768c32f22b94084481c4eaf0f77862a09c900aaa7e179627072f309",
+    "source": "photo"
+  },
+  {
+    "id": 3,
+    "mode": "screen",
+    "roi": [
+      0.2,
+      0.39,
+      320
+    ],
+    "sha256": "420415feb771b0e5cb9d4de7751274ca04ff3fd3eadfe394772f09add0271660",
+    "source": "photo"
+  },
+  {
+    "id": 4,
+    "mode": "screen",
+    "roi": [
+      0.19,
+      0.72,
+      280
+    ],
+    "sha256": "91588b9e0cdc982d7c36421210df069a2f957ca595c99f5dec424d348ebb9b2a",
+    "source": "photo"
+  },
+  {
+    "id": 5,
+    "mode": "screen",
+    "roi": [
+      0.52,
+      0.52,
+      386
+    ],
+    "sha256": "3a3922e0e32175ae9bff7a73b7c2602c8b555b045b4faa7c3d2bb08b16b78def",
+    "source": "photo"
+  },
+  {
+    "id": 6,
+    "mode": "screen",
+    "roi": [
+      0.3,
+      0.35,
+      680
+    ],
+    "sha256": "08c8551bb43e0e4ec562d08175618116be16e66f0d879aaae668d08b78c129b5",
+    "source": "photo"
+  },
+  {
+    "id": 7,
+    "mode": "screen",
+    "roi": [
+      0.4,
+      0.4,
+      920
+    ],
+    "sha256": "91cd0c22a05797407a77ed6a9d6e689f1ce01cd21967bb2204b1e1748365c345",
+    "source": "photo"
+  },
+  {
+    "id": 8,
+    "mode": "screen",
+    "roi": [
+      0.54,
+      0.46,
+      630
+    ],
+    "sha256": "5f620b2df920f9f753a2618b67da78672d6d8c42f60b2f13c5efd79911a8e77a",
+    "source": "photo"
+  },
+  {
+    "id": 9,
+    "mode": "flicker",
+    "roi": [
+      0.46,
+      0.42,
+      1040
+    ],
+    "sha256": "7f65cd3a4dc40c7d3c2ef430c4845f2ba06af7ad09a58617ee03c2640d94810e",
+    "source": "photo"
+  },
+  {
+    "id": 10,
+    "mode": "flicker",
+    "roi": [
+      0.43,
+      0.43,
+      556
+    ],
+    "sha256": "c21e30f7e8a6a028a799030e5a1bc249f7ce97fc6b16c462bd26d781a2e0de73",
+    "source": "processed"
+  }
+]

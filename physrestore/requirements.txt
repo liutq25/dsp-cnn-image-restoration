@@ -1,0 +1,10 @@
+# Single-image inference, offline checks and plotting on Windows (Python 3.11-3.13)
+torch>=2.6
+numpy>=2.1
+opencv-python>=4.10
+scipy>=1.15
+scikit-image>=0.25
+matplotlib>=3.10
+pillow>=11
+requests>=2.32
+threadpoolctl>=3.5

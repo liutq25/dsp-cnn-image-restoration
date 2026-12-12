@@ -1,5 +1,6 @@
 # Tested on Python 3.13.5 (Windows 11 x64 CPU)
 torch>=2.6
+torchvision>=0.21
 numpy>=2.1
 opencv-python>=4.10
 scipy>=1.15

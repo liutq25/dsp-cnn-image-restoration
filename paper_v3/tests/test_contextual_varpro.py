@@ -1,3 +1,5 @@
+from hashlib import sha256
+import json
 import unittest
 
 from PIL import Image  # Load Pillow before torch on the native Windows CUDA runtime.
@@ -7,7 +9,7 @@ import torch
 from paper_v3.src.contextual_varpro import (
     ContextConfig, background_spread, estimate_contextual_varpro, fit_context, subtract_context,
 )
-from paper_v3.experiments.exp5_real import esd_predictions, scene_pairs
+from paper_v3.experiments.exp5_real import ROOT, esd_predictions, scene_pairs
 
 
 class ContextualVarproTest(unittest.TestCase):
@@ -56,7 +58,19 @@ class ContextualVarproTest(unittest.TestCase):
         predictions, _ = esd_predictions(Identity(), obs)
         for restored in predictions.values():
             np.testing.assert_allclose(restored, obs, atol=1e-6, rtol=0)
-        _, splits = scene_pairs()
+        # A source ZIP contains the manifests but not the licensed UHDM photos.
+        # Check the IDs against the archived protocol even without reading pixels.
+        protocol = ROOT / "paper_v3/results/exp5/real_calibration_protocol.json"
+        splits = json.loads(protocol.read_bytes())["ids"]
+        manifest = ROOT / "data/paired_moire/uhdm/manifest.json"
+        ids = json.loads(manifest.read_bytes())["pairs"]
+        ordered = sorted(ids, key=lambda k: sha256(f"exp5-real-v1/{k}".encode()).digest())
+        self.assertEqual(ordered[:12], splits["validation"])
+        self.assertEqual(ordered[12:] + ["0000", "0001", "0002"], splits["confirmation"])
+        folder = ROOT / "data/uhdm_screen_test"
+        if all((folder / f"{k}_{role}.jpg").is_file()
+               for k in ("0000", "0001", "0002") for role in ("moire", "gt")):
+            self.assertEqual(scene_pairs()[1], splits)
         self.assertFalse(set(splits["validation"]).intersection(splits["confirmation"]))
         self.assertEqual((len(splits["validation"]), len(splits["confirmation"])), (12,21))
 

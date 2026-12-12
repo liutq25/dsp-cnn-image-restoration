@@ -1,0 +1,5430 @@
+{
+  "decisions": [
+    {
+      "index": 0,
+      "id": "rifle_Banding41_1_y0861_x0876_1",
+      "group": "rifle",
+      "old_detector": false,
+      "score": 0.414769137265267,
+      "auto_flicker": false
+    },
+    {
+      "index": 1,
+      "id": "rifle_Banding75_1_y0616_x0118_3",
+      "group": "rifle",
+      "old_detector": false,
+      "score": 0.6084762053518322,
+      "auto_flicker": true
+    },
+    {
+      "index": 2,
+      "id": "rifle_Banding70_1_y1011_x0699_3",
+      "group": "rifle",
+      "old_detector": false,
+      "score": 0.8503226009334592,
+      "auto_flicker": true
+    },
+    {
+      "index": 3,
+      "id": "rifle_Banding67_1_y0960_x0075_3",
+      "group": "rifle",
+      "old_detector": false,
+      "score": 0.5763003971202387,
+      "auto_flicker": true
+    },
+    {
+      "index": 4,
+      "id": "rifle_Banding79_1_y0471_x1293_0",
+      "group": "rifle",
+      "old_detector": false,
+      "score": 0.9483508460427147,
+      "auto_flicker": true
+    },
+    {
+      "index": 5,
+      "id": "rifle_Banding72_1_y0621_x0691_3",
+      "group": "rifle",
+      "old_detector": false,
+      "score": 0.5850939856692992,
+      "auto_flicker": true
+    },
+    {
+      "index": 6,
+      "id": "rifle_Banding38_1_y0311_x1166_0",
+      "group": "rifle",
+      "old_detector": false,
+      "score": 0.7350610245013017,
+      "auto_flicker": true
+    },
+    {
+      "index": 7,
+      "id": "rifle_Banding87_1_y0872_x0049_2",
+      "group": "rifle",
+      "old_detector": false,
+      "score": 0.755843862496877,
+      "auto_flicker": true
+    },
+    {
+      "index": 8,
+      "id": "rifle_Banding23_1_y0300_x0490_3",
+      "group": "rifle",
+      "old_detector": false,
+      "score": 0.37745903156177574,
+      "auto_flicker": false
+    },
+    {
+      "index": 9,
+      "id": "rifle_Banding78_1_y0729_x1528_0",
+      "group": "rifle",
+      "old_detector": false,
+      "score": 0.9446069293096317,
+      "auto_flicker": true
+    },
+    {
+      "index": 10,
+      "id": "rifle_Banding71_1_y0667_x0035_1",
+      "group": "rifle",
+      "old_detector": false,
+      "score": 0.558832161669515,
+      "auto_flicker": true
+    },
+    {
+      "index": 11,
+      "id": "rifle_Banding22_1_y0119_x0678_0",
+      "group": "rifle",
+      "old_detector": false,
+      "score": 0.8690238056294961,
+      "auto_flicker": true
+    },
+    {
+      "index": 12,
+      "id": "bricker_000002_UI",
+      "group": "bricker",
+      "old_detector": false,
+      "score": 0.5070769562447058,
+      "auto_flicker": true
+    },
+    {
+      "index": 13,
+      "id": "bricker_000003_anime",
+      "group": "bricker",
+      "old_detector": false,
+      "score": 0.321485655363686,
+      "auto_flicker": false
+    },
+    {
+      "index": 14,
+      "id": "bricker_000006_UI",
+      "group": "bricker",
+      "old_detector": false,
+      "score": 0.2638898942159265,
+      "auto_flicker": false
+    },
+    {
+      "index": 15,
+      "id": "bricker_000010_anime",
+      "group": "bricker",
+      "old_detector": false,
+      "score": 0.6025097776122573,
+      "auto_flicker": true
+    },
+    {
+      "index": 16,
+      "id": "bricker_000011_UI",
+      "group": "bricker",
+      "old_detector": false,
+      "score": 0.6894501339068535,
+      "auto_flicker": true
+    },
+    {
+      "index": 17,
+      "id": "bricker_000014_doc2",
+      "group": "bricker",
+      "old_detector": false,
+      "score": 0.6465801965589821,
+      "auto_flicker": true
+    },
+    {
+      "index": 18,
+      "id": "bricker_000015_anime",
+      "group": "bricker",
+      "old_detector": false,
+      "score": 0.33546188441711505,
+      "auto_flicker": false
+    },
+    {
+      "index": 19,
+      "id": "bricker_000016_doc2",
+      "group": "bricker",
+      "old_detector": false,
+      "score": 0.8255200287510434,
+      "auto_flicker": true
+    },
+    {
+      "index": 20,
+      "id": "bricker_000019_anime",
+      "group": "bricker",
+      "old_detector": false,
+      "score": 0.27786205652884227,
+      "auto_flicker": false
+    },
+    {
+      "index": 21,
+      "id": "bricker_000020_UI",
+      "group": "bricker",
+      "old_detector": false,
+      "score": 0.6501523405137164,
+      "auto_flicker": true
+    },
+    {
+      "index": 22,
+      "id": "bricker_000027_UI",
+      "group": "bricker",
+      "old_detector": false,
+      "score": 0.3674603509498087,
+      "auto_flicker": false
+    },
+    {
+      "index": 23,
+      "id": "bricker_000031_anime",
+      "group": "bricker",
+      "old_detector": false,
+      "score": 0.31675381781500705,
+      "auto_flicker": false
+    },
+    {
+      "index": 24,
+      "id": "bricker_000035_doc2",
+      "group": "bricker",
+      "old_detector": false,
+      "score": 0.3673096700428171,
+      "auto_flicker": false
+    },
+    {
+      "index": 25,
+      "id": "bricker_000038_doc2",
+      "group": "bricker",
+      "old_detector": false,
+      "score": 0.7887751928101304,
+      "auto_flicker": true
+    },
+    {
+      "index": 26,
+      "id": "uhdm_0074",
+      "group": "uhdm",
+      "old_detector": false,
+      "score": 0.415238900778089,
+      "auto_flicker": false
+    },
+    {
+      "index": 27,
+      "id": "uhdm_0088",
+      "group": "uhdm",
+      "old_detector": false,
+      "score": 0.14125845499864206,
+      "auto_flicker": false
+    },
+    {
+      "index": 28,
+      "id": "uhdm_0095",
+      "group": "uhdm",
+      "old_detector": false,
+      "score": 0.47946439340164876,
+      "auto_flicker": false
+    },
+    {
+      "index": 29,
+      "id": "uhdm_0096",
+      "group": "uhdm",
+      "old_detector": false,
+      "score": 0.29148818826873685,
+      "auto_flicker": false
+    },
+    {
+      "index": 30,
+      "id": "uhdm_0100",
+      "group": "uhdm",
+      "old_detector": false,
+      "score": 0.4154060715474084,
+      "auto_flicker": false
+    },
+    {
+      "index": 31,
+      "id": "uhdm_0102",
+      "group": "uhdm",
+      "old_detector": false,
+      "score": 0.40136653074222667,
+      "auto_flicker": false
+    },
+    {
+      "index": 32,
+      "id": "uhdm_0127",
+      "group": "uhdm",
+      "old_detector": false,
+      "score": 0.1825146109804307,
+      "auto_flicker": false
+    },
+    {
+      "index": 33,
+      "id": "uhdm_0149",
+      "group": "uhdm",
+      "old_detector": false,
+      "score": 0.19949150538001978,
+      "auto_flicker": false
+    },
+    {
+      "index": 34,
+      "id": "uhdm_0199",
+      "group": "uhdm",
+      "old_detector": false,
+      "score": 0.6147563284204318,
+      "auto_flicker": true
+    },
+    {
+      "index": 35,
+      "id": "uhdm_0216",
+      "group": "uhdm",
+      "old_detector": false,
+      "score": 0.18492060269689947,
+      "auto_flicker": false
+    },
+    {
+      "index": 36,
+      "id": "uhdm_0220",
+      "group": "uhdm",
+      "old_detector": false,
+      "score": 0.14393610847050942,
+      "auto_flicker": false
+    },
+    {
+      "index": 37,
+      "id": "uhdm_0232",
+      "group": "uhdm",
+      "old_detector": false,
+      "score": 0.26699303014013115,
+      "auto_flicker": false
+    },
+    {
+      "index": 38,
+      "id": "uhdm_0239",
+      "group": "uhdm",
+      "old_detector": false,
+      "score": 0.06219325627339237,
+      "auto_flicker": false
+    },
+    {
+      "index": 39,
+      "id": "uhdm_0250",
+      "group": "uhdm",
+      "old_detector": false,
+      "score": 0.901916734521743,
+      "auto_flicker": true
+    },
+    {
+      "index": 40,
+      "id": "uhdm_0295",
+      "group": "uhdm",
+      "old_detector": false,
+      "score": 0.06054268833757712,
+      "auto_flicker": false
+    },
+    {
+      "index": 41,
+      "id": "uhdm_0369",
+      "group": "uhdm",
+      "old_detector": false,
+      "score": 0.11542348667845154,
+      "auto_flicker": false
+    },
+    {
+      "index": 42,
+      "id": "uhdm_0414",
+      "group": "uhdm",
+      "old_detector": false,
+      "score": 0.9134649303421881,
+      "auto_flicker": true
+    },
+    {
+      "index": 43,
+      "id": "uhdm_0416",
+      "group": "uhdm",
+      "old_detector": false,
+      "score": 0.08668365501267457,
+      "auto_flicker": false
+    },
+    {
+      "index": 44,
+      "id": "uhdm_0437",
+      "group": "uhdm",
+      "old_detector": false,
+      "score": 0.6034274771291807,
+      "auto_flicker": true
+    },
+    {
+      "index": 45,
+      "id": "uhdm_0448",
+      "group": "uhdm",
+      "old_detector": false,
+      "score": 0.0702645530085531,
+      "auto_flicker": false
+    },
+    {
+      "index": 46,
+      "id": "vdmoire_iphone_v24008_00030",
+      "group": "vdmoire",
+      "old_detector": false,
+      "score": 0.2084336529114921,
+      "auto_flicker": false
+    },
+    {
+      "index": 47,
+      "id": "vdmoire_tcl_v24008_00030",
+      "group": "vdmoire",
+      "old_detector": false,
+      "score": 0.20014228995507755,
+      "auto_flicker": false
+    },
+    {
+      "index": 48,
+      "id": "vdmoire_iphone_v26008_00030",
+      "group": "vdmoire",
+      "old_detector": false,
+      "score": 0.31705995536868475,
+      "auto_flicker": false
+    },
+    {
+      "index": 49,
+      "id": "vdmoire_tcl_v26008_00030",
+      "group": "vdmoire",
+      "old_detector": false,
+      "score": 0.4090927690691303,
+      "auto_flicker": false
+    },
+    {
+      "index": 50,
+      "id": "vdmoire_iphone_v10007_00030",
+      "group": "vdmoire",
+      "old_detector": false,
+      "score": 0.21295672831695758,
+      "auto_flicker": false
+    },
+    {
+      "index": 51,
+      "id": "vdmoire_tcl_v10007_00030",
+      "group": "vdmoire",
+      "old_detector": false,
+      "score": 0.13165829197818119,
+      "auto_flicker": false
+    },
+    {
+      "index": 52,
+      "id": "vdmoire_iphone_v10001_00030",
+      "group": "vdmoire",
+      "old_detector": false,
+      "score": 0.11864679731889242,
+      "auto_flicker": false
+    },
+    {
+      "index": 53,
+      "id": "vdmoire_tcl_v10001_00030",
+      "group": "vdmoire",
+      "old_detector": false,
+      "score": 0.10353898087602607,
+      "auto_flicker": false
+    },
+    {
+      "index": 54,
+      "id": "vdmoire_iphone_v10009_00030",
+      "group": "vdmoire",
+      "old_detector": false,
+      "score": 0.24687120809724888,
+      "auto_flicker": false
+    },
+    {
+      "index": 55,
+      "id": "vdmoire_tcl_v10009_00030",
+      "group": "vdmoire",
+      "old_detector": false,
+      "score": 0.22882929296140925,
+      "auto_flicker": false
+    },
+    {
+      "index": 56,
+      "id": "vdmoire_iphone_v21016_00030",
+      "group": "vdmoire",
+      "old_detector": false,
+      "score": 0.37139938154433055,
+      "auto_flicker": false
+    },
+    {
+      "index": 57,
+      "id": "vdmoire_tcl_v21016_00030",
+      "group": "vdmoire",
+      "old_detector": false,
+      "score": 0.2821906087879621,
+      "auto_flicker": false
+    },
+    {
+      "index": 58,
+      "id": "vdmoire_iphone_v21024_00030",
+      "group": "vdmoire",
+      "old_detector": false,
+      "score": 0.25568018532609593,
+      "auto_flicker": false
+    },
+    {
+      "index": 59,
+      "id": "vdmoire_tcl_v21024_00030",
+      "group": "vdmoire",
+      "old_detector": false,
+      "score": 0.11173608902380713,
+      "auto_flicker": false
+    },
+    {
+      "index": 60,
+      "id": "vdmoire_iphone_v22024_00030",
+      "group": "vdmoire",
+      "old_detector": false,
+      "score": 0.458178267798326,
+      "auto_flicker": false
+    },
+    {
+      "index": 61,
+      "id": "vdmoire_tcl_v22024_00030",
+      "group": "vdmoire",
+      "old_detector": false,
+      "score": 0.33909210988316957,
+      "auto_flicker": false
+    },
+    {
+      "index": 62,
+      "id": "vdmoire_iphone_v10006_00030",
+      "group": "vdmoire",
+      "old_detector": false,
+      "score": 0.16915583690795044,
+      "auto_flicker": false
+    },
+    {
+      "index": 63,
+      "id": "vdmoire_tcl_v10006_00030",
+      "group": "vdmoire",
+      "old_detector": false,
+      "score": 0.05873455505074407,
+      "auto_flicker": false
+    },
+    {
+      "index": 64,
+      "id": "vdmoire_iphone_v20010_00030",
+      "group": "vdmoire",
+      "old_detector": false,
+      "score": 0.1664255964963484,
+      "auto_flicker": false
+    },
+    {
+      "index": 65,
+      "id": "vdmoire_tcl_v20010_00030",
+      "group": "vdmoire",
+      "old_detector": false,
+      "score": 0.35422408243155346,
+      "auto_flicker": false
+    },
+    {
+      "index": 66,
+      "id": "dcid_iphone_1_0003",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.30069489026264246,
+      "auto_flicker": false
+    },
+    {
+      "index": 67,
+      "id": "dcid_iphone_1_0035",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.38111142689551447,
+      "auto_flicker": false
+    },
+    {
+      "index": 68,
+      "id": "dcid_iphone_1_0040",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.07731390652241715,
+      "auto_flicker": false
+    },
+    {
+      "index": 69,
+      "id": "dcid_iphone_1_0043",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.9220360370868846,
+      "auto_flicker": true
+    },
+    {
+      "index": 70,
+      "id": "dcid_iphone_1_0069",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.2463948707949549,
+      "auto_flicker": false
+    },
+    {
+      "index": 71,
+      "id": "dcid_iphone_1_0107",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.5488306358741478,
+      "auto_flicker": true
+    },
+    {
+      "index": 72,
+      "id": "dcid_iphone_1_0109",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.4158949883201218,
+      "auto_flicker": false
+    },
+    {
+      "index": 73,
+      "id": "dcid_iphone_1_0116",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.8795008312666203,
+      "auto_flicker": true
+    },
+    {
+      "index": 74,
+      "id": "dcid_iphone_1_0122",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.5519901812969153,
+      "auto_flicker": true
+    },
+    {
+      "index": 75,
+      "id": "dcid_iphone_1_0136",
+      "group": "dcid",
+      "old_detector": true,
+      "score": 0.528874685654653,
+      "auto_flicker": true
+    },
+    {
+      "index": 76,
+      "id": "dcid_iphone_1_0165",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.27553361740488747,
+      "auto_flicker": false
+    },
+    {
+      "index": 77,
+      "id": "dcid_iphone_1_0173",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.5786062245660195,
+      "auto_flicker": true
+    },
+    {
+      "index": 78,
+      "id": "dcid_iphone_2_0025",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.6201657292479676,
+      "auto_flicker": true
+    },
+    {
+      "index": 79,
+      "id": "dcid_iphone_2_0033",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.7916503837779905,
+      "auto_flicker": true
+    },
+    {
+      "index": 80,
+      "id": "dcid_iphone_2_0045",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.45749092176111283,
+      "auto_flicker": false
+    },
+    {
+      "index": 81,
+      "id": "dcid_iphone_2_0080",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.18705658946109616,
+      "auto_flicker": false
+    },
+    {
+      "index": 82,
+      "id": "dcid_iphone_2_0098",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.11820246739258278,
+      "auto_flicker": false
+    },
+    {
+      "index": 83,
+      "id": "dcid_iphone_2_0104",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.4536015044482036,
+      "auto_flicker": false
+    },
+    {
+      "index": 84,
+      "id": "dcid_iphone_2_0114",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.4343315546484469,
+      "auto_flicker": false
+    },
+    {
+      "index": 85,
+      "id": "dcid_iphone_2_0134",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.30532088972311333,
+      "auto_flicker": false
+    },
+    {
+      "index": 86,
+      "id": "dcid_iphone_2_0142",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.251464492536489,
+      "auto_flicker": false
+    },
+    {
+      "index": 87,
+      "id": "dcid_iphone_2_0161",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.6451609417611586,
+      "auto_flicker": true
+    },
+    {
+      "index": 88,
+      "id": "dcid_iphone_2_0167",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.21712758576282226,
+      "auto_flicker": false
+    },
+    {
+      "index": 89,
+      "id": "dcid_iphone_2_0181",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.7717005711916877,
+      "auto_flicker": true
+    },
+    {
+      "index": 90,
+      "id": "dcid_iphone_3_0005",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.7829836709696788,
+      "auto_flicker": true
+    },
+    {
+      "index": 91,
+      "id": "dcid_iphone_3_0015",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.07496810752389037,
+      "auto_flicker": false
+    },
+    {
+      "index": 92,
+      "id": "dcid_iphone_3_0037",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.3890215822634314,
+      "auto_flicker": false
+    },
+    {
+      "index": 93,
+      "id": "dcid_iphone_3_0038",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.5397402594380377,
+      "auto_flicker": true
+    },
+    {
+      "index": 94,
+      "id": "dcid_iphone_3_0042",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.030308796892097117,
+      "auto_flicker": false
+    },
+    {
+      "index": 95,
+      "id": "dcid_iphone_3_0055",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.27388044061585953,
+      "auto_flicker": false
+    },
+    {
+      "index": 96,
+      "id": "dcid_iphone_3_0072",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.06864865267511405,
+      "auto_flicker": false
+    },
+    {
+      "index": 97,
+      "id": "dcid_iphone_3_0076",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.12773634475665357,
+      "auto_flicker": false
+    },
+    {
+      "index": 98,
+      "id": "dcid_iphone_3_0089",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.08506848982798354,
+      "auto_flicker": false
+    },
+    {
+      "index": 99,
+      "id": "dcid_iphone_3_0127",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.1770117458598123,
+      "auto_flicker": false
+    },
+    {
+      "index": 100,
+      "id": "dcid_iphone_3_0144",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.4452699828512364,
+      "auto_flicker": false
+    },
+    {
+      "index": 101,
+      "id": "dcid_iphone_3_0149",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.20951941151970008,
+      "auto_flicker": false
+    },
+    {
+      "index": 102,
+      "id": "dcid_iphone_3_0157",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.0945044602463297,
+      "auto_flicker": false
+    },
+    {
+      "index": 103,
+      "id": "dcid_iphone_3_0169",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.36075638836187107,
+      "auto_flicker": false
+    },
+    {
+      "index": 104,
+      "id": "dcid_iphone_3_0174",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.15549318965347347,
+      "auto_flicker": false
+    },
+    {
+      "index": 105,
+      "id": "dcid_iphone_3_0186",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.03233263309276496,
+      "auto_flicker": false
+    },
+    {
+      "index": 106,
+      "id": "dcid_p40_1_0016",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.15246913029909834,
+      "auto_flicker": false
+    },
+    {
+      "index": 107,
+      "id": "dcid_p40_1_0041",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.05378301435069962,
+      "auto_flicker": false
+    },
+    {
+      "index": 108,
+      "id": "dcid_p40_1_0051",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.559994790125983,
+      "auto_flicker": true
+    },
+    {
+      "index": 109,
+      "id": "dcid_p40_1_0057",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.16775552572772737,
+      "auto_flicker": false
+    },
+    {
+      "index": 110,
+      "id": "dcid_p40_1_0128",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.7431076256908721,
+      "auto_flicker": true
+    },
+    {
+      "index": 111,
+      "id": "dcid_p40_1_0135",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.6601085869319318,
+      "auto_flicker": true
+    },
+    {
+      "index": 112,
+      "id": "dcid_p40_1_0137",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.6892441591032953,
+      "auto_flicker": true
+    },
+    {
+      "index": 113,
+      "id": "dcid_p40_1_0153",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.7042711499640901,
+      "auto_flicker": true
+    },
+    {
+      "index": 114,
+      "id": "dcid_p40_1_0156",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.7025214041165058,
+      "auto_flicker": true
+    },
+    {
+      "index": 115,
+      "id": "dcid_p40_1_0183",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.46302847825259075,
+      "auto_flicker": false
+    },
+    {
+      "index": 116,
+      "id": "dcid_p40_1_0188",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.12982177185511914,
+      "auto_flicker": false
+    },
+    {
+      "index": 117,
+      "id": "dcid_p40_1_0191",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.07257068218548743,
+      "auto_flicker": false
+    },
+    {
+      "index": 118,
+      "id": "dcid_p40_2_0026",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.472891585532689,
+      "auto_flicker": false
+    },
+    {
+      "index": 119,
+      "id": "dcid_p40_2_0029",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.7363530212704452,
+      "auto_flicker": true
+    },
+    {
+      "index": 120,
+      "id": "dcid_p40_2_0036",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.6319607675636337,
+      "auto_flicker": true
+    },
+    {
+      "index": 121,
+      "id": "dcid_p40_2_0108",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.09305939364468638,
+      "auto_flicker": false
+    },
+    {
+      "index": 122,
+      "id": "dcid_p40_2_0110",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.2968515397401669,
+      "auto_flicker": false
+    },
+    {
+      "index": 123,
+      "id": "dcid_p40_2_0113",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.13237903665206222,
+      "auto_flicker": false
+    },
+    {
+      "index": 124,
+      "id": "dcid_p40_2_0129",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.2026595070720331,
+      "auto_flicker": false
+    },
+    {
+      "index": 125,
+      "id": "dcid_p40_2_0154",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.3163934260809653,
+      "auto_flicker": false
+    },
+    {
+      "index": 126,
+      "id": "dcid_p40_2_0158",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.8666510602674451,
+      "auto_flicker": true
+    },
+    {
+      "index": 127,
+      "id": "dcid_p40_2_0163",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.28939677156920535,
+      "auto_flicker": false
+    },
+    {
+      "index": 128,
+      "id": "dcid_p40_2_0170",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.3687138929271142,
+      "auto_flicker": false
+    },
+    {
+      "index": 129,
+      "id": "dcid_p40_2_0190",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.8762936209323693,
+      "auto_flicker": true
+    },
+    {
+      "index": 130,
+      "id": "dcid_p40_3_0010",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.007582415192126731,
+      "auto_flicker": false
+    },
+    {
+      "index": 131,
+      "id": "dcid_p40_3_0017",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.7240949437864029,
+      "auto_flicker": true
+    },
+    {
+      "index": 132,
+      "id": "dcid_p40_3_0024",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.8676624748580468,
+      "auto_flicker": true
+    },
+    {
+      "index": 133,
+      "id": "dcid_p40_3_0039",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.18823411738248053,
+      "auto_flicker": false
+    },
+    {
+      "index": 134,
+      "id": "dcid_p40_3_0047",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.8182454487365426,
+      "auto_flicker": true
+    },
+    {
+      "index": 135,
+      "id": "dcid_p40_3_0050",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.10767830525386518,
+      "auto_flicker": false
+    },
+    {
+      "index": 136,
+      "id": "dcid_p40_3_0064",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.09019671136485312,
+      "auto_flicker": false
+    },
+    {
+      "index": 137,
+      "id": "dcid_p40_3_0073",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.46582164455567343,
+      "auto_flicker": false
+    },
+    {
+      "index": 138,
+      "id": "dcid_p40_3_0077",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.1653095177369851,
+      "auto_flicker": false
+    },
+    {
+      "index": 139,
+      "id": "dcid_p40_3_0125",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.2545157719026359,
+      "auto_flicker": false
+    },
+    {
+      "index": 140,
+      "id": "dcid_p40_3_0139",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.33077968998153867,
+      "auto_flicker": false
+    },
+    {
+      "index": 141,
+      "id": "dcid_p40_3_0145",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.192544089462481,
+      "auto_flicker": false
+    },
+    {
+      "index": 142,
+      "id": "dcid_p40_3_0152",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.4240319513349205,
+      "auto_flicker": false
+    },
+    {
+      "index": 143,
+      "id": "dcid_p40_3_0160",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.4989821870726694,
+      "auto_flicker": false
+    },
+    {
+      "index": 144,
+      "id": "dcid_p40_3_0164",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.17351483469728685,
+      "auto_flicker": false
+    },
+    {
+      "index": 145,
+      "id": "dcid_p40_3_0197",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.21597911524428395,
+      "auto_flicker": false
+    },
+    {
+      "index": 146,
+      "id": "dcid_xiaomi_1_0056",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.9144174794625751,
+      "auto_flicker": true
+    },
+    {
+      "index": 147,
+      "id": "dcid_xiaomi_1_0062",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.09557245056037827,
+      "auto_flicker": false
+    },
+    {
+      "index": 148,
+      "id": "dcid_xiaomi_1_0081",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.0395129488439937,
+      "auto_flicker": false
+    },
+    {
+      "index": 149,
+      "id": "dcid_xiaomi_1_0094",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.19296762536646464,
+      "auto_flicker": false
+    },
+    {
+      "index": 150,
+      "id": "dcid_xiaomi_1_0099",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.7750833470747927,
+      "auto_flicker": true
+    },
+    {
+      "index": 151,
+      "id": "dcid_xiaomi_1_0101",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.680463135798865,
+      "auto_flicker": true
+    },
+    {
+      "index": 152,
+      "id": "dcid_xiaomi_1_0119",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.7316444491622616,
+      "auto_flicker": true
+    },
+    {
+      "index": 153,
+      "id": "dcid_xiaomi_1_0162",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.280200777468638,
+      "auto_flicker": false
+    },
+    {
+      "index": 154,
+      "id": "dcid_xiaomi_1_0189",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.6075433997047213,
+      "auto_flicker": true
+    },
+    {
+      "index": 155,
+      "id": "dcid_xiaomi_1_0194",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.4706745090756594,
+      "auto_flicker": false
+    },
+    {
+      "index": 156,
+      "id": "dcid_xiaomi_1_0195",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.35696379513696563,
+      "auto_flicker": false
+    },
+    {
+      "index": 157,
+      "id": "dcid_xiaomi_2_0013",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.46626164184565394,
+      "auto_flicker": false
+    },
+    {
+      "index": 158,
+      "id": "dcid_xiaomi_2_0020",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.2709197734887385,
+      "auto_flicker": false
+    },
+    {
+      "index": 159,
+      "id": "dcid_xiaomi_2_0059",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.20097476874891537,
+      "auto_flicker": false
+    },
+    {
+      "index": 160,
+      "id": "dcid_xiaomi_2_0060",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.11190333533746978,
+      "auto_flicker": false
+    },
+    {
+      "index": 161,
+      "id": "dcid_xiaomi_2_0095",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.6422441366422852,
+      "auto_flicker": true
+    },
+    {
+      "index": 162,
+      "id": "dcid_xiaomi_2_0131",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.20475200706265517,
+      "auto_flicker": false
+    },
+    {
+      "index": 163,
+      "id": "dcid_xiaomi_2_0138",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.5285264154290694,
+      "auto_flicker": true
+    },
+    {
+      "index": 164,
+      "id": "dcid_xiaomi_2_0147",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.3396222761637546,
+      "auto_flicker": false
+    },
+    {
+      "index": 165,
+      "id": "dcid_xiaomi_2_0166",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.22498324437974393,
+      "auto_flicker": false
+    },
+    {
+      "index": 166,
+      "id": "dcid_xiaomi_2_0171",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.5531402876925896,
+      "auto_flicker": true
+    },
+    {
+      "index": 167,
+      "id": "dcid_xiaomi_2_0176",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.387855538594089,
+      "auto_flicker": false
+    },
+    {
+      "index": 168,
+      "id": "dcid_xiaomi_2_0179",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.8492577032992106,
+      "auto_flicker": true
+    },
+    {
+      "index": 169,
+      "id": "dcid_xiaomi_3_0000",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.04930951233414997,
+      "auto_flicker": false
+    },
+    {
+      "index": 170,
+      "id": "dcid_xiaomi_3_0031",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.02244474686339561,
+      "auto_flicker": false
+    },
+    {
+      "index": 171,
+      "id": "dcid_xiaomi_3_0034",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.16538366875160862,
+      "auto_flicker": false
+    },
+    {
+      "index": 172,
+      "id": "dcid_xiaomi_3_0044",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.8853256577539439,
+      "auto_flicker": true
+    },
+    {
+      "index": 173,
+      "id": "dcid_xiaomi_3_0052",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.011114724291047673,
+      "auto_flicker": false
+    },
+    {
+      "index": 174,
+      "id": "dcid_xiaomi_3_0054",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.6065336140094914,
+      "auto_flicker": true
+    },
+    {
+      "index": 175,
+      "id": "dcid_xiaomi_3_0067",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.3705983846021364,
+      "auto_flicker": false
+    },
+    {
+      "index": 176,
+      "id": "dcid_xiaomi_3_0070",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.47108137428334285,
+      "auto_flicker": false
+    },
+    {
+      "index": 177,
+      "id": "dcid_xiaomi_3_0075",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.11603149975203506,
+      "auto_flicker": false
+    },
+    {
+      "index": 178,
+      "id": "dcid_xiaomi_3_0085",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.3563051010756922,
+      "auto_flicker": false
+    },
+    {
+      "index": 179,
+      "id": "dcid_xiaomi_3_0086",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.21492857007387306,
+      "auto_flicker": false
+    },
+    {
+      "index": 180,
+      "id": "dcid_xiaomi_3_0141",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.2550637180033946,
+      "auto_flicker": false
+    },
+    {
+      "index": 181,
+      "id": "dcid_xiaomi_3_0143",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.1267425740414147,
+      "auto_flicker": false
+    },
+    {
+      "index": 182,
+      "id": "dcid_xiaomi_3_0146",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.40335697958231626,
+      "auto_flicker": false
+    },
+    {
+      "index": 183,
+      "id": "dcid_xiaomi_3_0180",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.518209966685551,
+      "auto_flicker": true
+    },
+    {
+      "index": 184,
+      "id": "dcid_xiaomi_3_0200",
+      "group": "dcid",
+      "old_detector": false,
+      "score": 0.21888163192757662,
+      "auto_flicker": false
+    },
+    {
+      "index": 185,
+      "id": "kodak_kodim19",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.1636988217264294,
+      "auto_flicker": false
+    },
+    {
+      "index": 186,
+      "id": "kodak_kodim20",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.06571191100604906,
+      "auto_flicker": false
+    },
+    {
+      "index": 187,
+      "id": "kodak_kodim22",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.26541660952468044,
+      "auto_flicker": false
+    },
+    {
+      "index": 188,
+      "id": "kodak_kodim24",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.11058570645221168,
+      "auto_flicker": false
+    },
+    {
+      "index": 189,
+      "id": "bsds_test_100039",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.08573375226045227,
+      "auto_flicker": false
+    },
+    {
+      "index": 190,
+      "id": "bsds_test_103029",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.3619930027863515,
+      "auto_flicker": false
+    },
+    {
+      "index": 191,
+      "id": "bsds_test_103078",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.3245641576664828,
+      "auto_flicker": false
+    },
+    {
+      "index": 192,
+      "id": "bsds_test_104055",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.562750480690145,
+      "auto_flicker": true
+    },
+    {
+      "index": 193,
+      "id": "bsds_test_107072",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.2931172662968023,
+      "auto_flicker": false
+    },
+    {
+      "index": 194,
+      "id": "bsds_test_140088",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.062312271776394694,
+      "auto_flicker": false
+    },
+    {
+      "index": 195,
+      "id": "bsds_test_16004",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.18807640551226637,
+      "auto_flicker": false
+    },
+    {
+      "index": 196,
+      "id": "bsds_test_223004",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.16691087908124042,
+      "auto_flicker": false
+    },
+    {
+      "index": 197,
+      "id": "bsds_test_232076",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.15951120156715046,
+      "auto_flicker": false
+    },
+    {
+      "index": 198,
+      "id": "bsds_test_247003",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.24390526467862822,
+      "auto_flicker": false
+    },
+    {
+      "index": 199,
+      "id": "bsds_test_281017",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.3655497184960963,
+      "auto_flicker": false
+    },
+    {
+      "index": 200,
+      "id": "bsds_test_296058",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.1532405921245361,
+      "auto_flicker": false
+    },
+    {
+      "index": 201,
+      "id": "bsds_test_3063",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.4120617071034372,
+      "auto_flicker": false
+    },
+    {
+      "index": 202,
+      "id": "bsds_test_335094",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.015706322785377543,
+      "auto_flicker": false
+    },
+    {
+      "index": 203,
+      "id": "bsds_test_347031",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.2862438960972179,
+      "auto_flicker": false
+    },
+    {
+      "index": 204,
+      "id": "bsds_test_372019",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.04238067492370631,
+      "auto_flicker": false
+    },
+    {
+      "index": 205,
+      "id": "bsds_test_384022",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.554918209457345,
+      "auto_flicker": true
+    },
+    {
+      "index": 206,
+      "id": "bsds_test_41006",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.4707385876172644,
+      "auto_flicker": false
+    },
+    {
+      "index": 207,
+      "id": "bsds_test_49024",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.5402396593109945,
+      "auto_flicker": true
+    },
+    {
+      "index": 208,
+      "id": "bsds_test_65084",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.3630404931911772,
+      "auto_flicker": false
+    },
+    {
+      "index": 209,
+      "id": "bsds_test_70011",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.5722718633796171,
+      "auto_flicker": true
+    },
+    {
+      "index": 210,
+      "id": "bsds_test_77062",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.06439392202824569,
+      "auto_flicker": false
+    },
+    {
+      "index": 211,
+      "id": "bsds_test_79073",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.11631666285570258,
+      "auto_flicker": false
+    },
+    {
+      "index": 212,
+      "id": "bsds_test_81095",
+      "group": "natural",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.596108920918183,
+      "auto_flicker": true
+    },
+    {
+      "index": 213,
+      "id": "ruletex_brick",
+      "group": "texture",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.05134840630571641,
+      "auto_flicker": false
+    },
+    {
+      "index": 214,
+      "id": "ruletex_text",
+      "group": "texture",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.4855997600099956,
+      "auto_flicker": false
+    },
+    {
+      "index": 215,
+      "id": "ruletex_page",
+      "group": "texture",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.11952281600560778,
+      "auto_flicker": false
+    },
+    {
+      "index": 216,
+      "id": "ruletex_urban_001",
+      "group": "texture",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.019522576818238997,
+      "auto_flicker": false
+    },
+    {
+      "index": 217,
+      "id": "ruletex_urban_005",
+      "group": "texture",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.011392811849076428,
+      "auto_flicker": false
+    },
+    {
+      "index": 218,
+      "id": "ruletex_urban_009",
+      "group": "texture",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.4264516297004935,
+      "auto_flicker": false
+    },
+    {
+      "index": 219,
+      "id": "ruletex_urban_013",
+      "group": "texture",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.46795609622518775,
+      "auto_flicker": false
+    },
+    {
+      "index": 220,
+      "id": "ruletex_urban_017",
+      "group": "texture",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.13485544883801895,
+      "auto_flicker": false
+    },
+    {
+      "index": 221,
+      "id": "ruletex_urban_021",
+      "group": "texture",
+      "components": 0,
+      "old_detector": true,
+      "score": 0.8893403996645426,
+      "auto_flicker": true
+    },
+    {
+      "index": 222,
+      "id": "ruletex_urban_025",
+      "group": "texture",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.06262891220307841,
+      "auto_flicker": false
+    },
+    {
+      "index": 223,
+      "id": "ruletex_urban_029",
+      "group": "texture",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.11165120335701136,
+      "auto_flicker": false
+    },
+    {
+      "index": 224,
+      "id": "ruletex_urban_033",
+      "group": "texture",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.16722374109297308,
+      "auto_flicker": false
+    },
+    {
+      "index": 225,
+      "id": "ruletex_urban_037",
+      "group": "texture",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.39672600732154056,
+      "auto_flicker": false
+    },
+    {
+      "index": 226,
+      "id": "ruletex_urban_041",
+      "group": "texture",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.00028917881159776915,
+      "auto_flicker": false
+    },
+    {
+      "index": 227,
+      "id": "ruletex_urban_045",
+      "group": "texture",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.0003335184504954174,
+      "auto_flicker": false
+    },
+    {
+      "index": 228,
+      "id": "ruletex_urban_049",
+      "group": "texture",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.018679853479942984,
+      "auto_flicker": false
+    },
+    {
+      "index": 229,
+      "id": "compound_kodak_kodim19",
+      "group": "compound",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.32415875694568846,
+      "auto_flicker": false
+    },
+    {
+      "index": 230,
+      "id": "compound_kodak_kodim20",
+      "group": "compound",
+      "components": 1,
+      "old_detector": false,
+      "score": 0.8535371092928469,
+      "auto_flicker": true
+    },
+    {
+      "index": 231,
+      "id": "compound_kodak_kodim22",
+      "group": "compound",
+      "components": 1,
+      "old_detector": false,
+      "score": 0.5019588252601088,
+      "auto_flicker": true
+    },
+    {
+      "index": 232,
+      "id": "compound_kodak_kodim24",
+      "group": "compound",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.45316799252798134,
+      "auto_flicker": false
+    },
+    {
+      "index": 233,
+      "id": "compound_bsds_test_100039",
+      "group": "compound",
+      "components": 1,
+      "old_detector": false,
+      "score": 0.45103336274843064,
+      "auto_flicker": false
+    },
+    {
+      "index": 234,
+      "id": "compound_bsds_test_103029",
+      "group": "compound",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.38881359655965353,
+      "auto_flicker": false
+    },
+    {
+      "index": 235,
+      "id": "compound_bsds_test_103078",
+      "group": "compound",
+      "components": 2,
+      "old_detector": false,
+      "score": 0.5649318034310827,
+      "auto_flicker": true
+    },
+    {
+      "index": 236,
+      "id": "compound_bsds_test_104055",
+      "group": "compound",
+      "components": 1,
+      "old_detector": false,
+      "score": 0.7703124993242229,
+      "auto_flicker": true
+    },
+    {
+      "index": 237,
+      "id": "compound_bsds_test_107072",
+      "group": "compound",
+      "components": 2,
+      "old_detector": true,
+      "score": 0.8524796123894615,
+      "auto_flicker": true
+    },
+    {
+      "index": 238,
+      "id": "compound_bsds_test_140088",
+      "group": "compound",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.05016770187491914,
+      "auto_flicker": false
+    },
+    {
+      "index": 239,
+      "id": "compound_bsds_test_16004",
+      "group": "compound",
+      "components": 1,
+      "old_detector": false,
+      "score": 0.5620973675622573,
+      "auto_flicker": true
+    },
+    {
+      "index": 240,
+      "id": "compound_bsds_test_223004",
+      "group": "compound",
+      "components": 1,
+      "old_detector": false,
+      "score": 0.9093670482250675,
+      "auto_flicker": true
+    },
+    {
+      "index": 241,
+      "id": "compound_bsds_test_232076",
+      "group": "compound",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.41628390461992293,
+      "auto_flicker": false
+    },
+    {
+      "index": 242,
+      "id": "compound_bsds_test_247003",
+      "group": "compound",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.40347168849469933,
+      "auto_flicker": false
+    },
+    {
+      "index": 243,
+      "id": "compound_bsds_test_281017",
+      "group": "compound",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.8126945867785282,
+      "auto_flicker": true
+    },
+    {
+      "index": 244,
+      "id": "compound_bsds_test_296058",
+      "group": "compound",
+      "components": 1,
+      "old_detector": false,
+      "score": 0.5176686282139609,
+      "auto_flicker": true
+    },
+    {
+      "index": 245,
+      "id": "compound_bsds_test_3063",
+      "group": "compound",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.6709742632148556,
+      "auto_flicker": true
+    },
+    {
+      "index": 246,
+      "id": "compound_bsds_test_335094",
+      "group": "compound",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.2930870972858684,
+      "auto_flicker": false
+    },
+    {
+      "index": 247,
+      "id": "compound_bsds_test_347031",
+      "group": "compound",
+      "components": 1,
+      "old_detector": false,
+      "score": 0.7215587065485419,
+      "auto_flicker": true
+    },
+    {
+      "index": 248,
+      "id": "compound_bsds_test_372019",
+      "group": "compound",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.04881451204582273,
+      "auto_flicker": false
+    },
+    {
+      "index": 249,
+      "id": "compound_bsds_test_384022",
+      "group": "compound",
+      "components": 1,
+      "old_detector": false,
+      "score": 0.6936852088621136,
+      "auto_flicker": true
+    },
+    {
+      "index": 250,
+      "id": "compound_bsds_test_41006",
+      "group": "compound",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.46212379850321544,
+      "auto_flicker": false
+    },
+    {
+      "index": 251,
+      "id": "compound_bsds_test_49024",
+      "group": "compound",
+      "components": 1,
+      "old_detector": false,
+      "score": 0.5635374460008181,
+      "auto_flicker": true
+    },
+    {
+      "index": 252,
+      "id": "compound_bsds_test_65084",
+      "group": "compound",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.603602769049214,
+      "auto_flicker": true
+    },
+    {
+      "index": 253,
+      "id": "compound_bsds_test_70011",
+      "group": "compound",
+      "components": 1,
+      "old_detector": true,
+      "score": 0.9210463339084933,
+      "auto_flicker": true
+    },
+    {
+      "index": 254,
+      "id": "compound_bsds_test_77062",
+      "group": "compound",
+      "components": 1,
+      "old_detector": false,
+      "score": 0.2186437089833291,
+      "auto_flicker": false
+    },
+    {
+      "index": 255,
+      "id": "compound_bsds_test_79073",
+      "group": "compound",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.23117061757450194,
+      "auto_flicker": false
+    },
+    {
+      "index": 256,
+      "id": "compound_bsds_test_81095",
+      "group": "compound",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.9979877272957318,
+      "auto_flicker": true
+    },
+    {
+      "index": 257,
+      "id": "slats_8_0",
+      "group": "slats",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.9321198398948188,
+      "auto_flicker": true
+    },
+    {
+      "index": 258,
+      "id": "slats_8_0.16",
+      "group": "slats",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.256634743861602,
+      "auto_flicker": false
+    },
+    {
+      "index": 259,
+      "id": "slats_17_0",
+      "group": "slats",
+      "components": 0,
+      "old_detector": true,
+      "score": 0.19374243739120045,
+      "auto_flicker": false
+    },
+    {
+      "index": 260,
+      "id": "slats_17_0.16",
+      "group": "slats",
+      "components": 0,
+      "old_detector": false,
+      "score": 0.06379940307052182,
+      "auto_flicker": false
+    }
+  ],
+  "results": {
+    "nafnet": {
+      "standard": {
+        "rifle": {
+          "psnr": 21.511123727064344,
+          "ssim": 0.7041944041848183,
+          "grad": 0.03248934649551908,
+          "mae255": 17.632845880807235,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "bricker": {
+          "psnr": 23.5352045809519,
+          "ssim": 0.6770183912345341,
+          "grad": 0.027474726816373213,
+          "mae255": 13.943063825947622,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "uhdm": {
+          "psnr": 19.990819894834974,
+          "ssim": 0.8374675184488296,
+          "grad": 0.02049382566474378,
+          "mae255": 23.571050420641193,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "vdmoire": {
+          "psnr": 19.461962181216276,
+          "ssim": 0.8530238837003707,
+          "grad": 0.016493033338338136,
+          "mae255": 24.187137529850567,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "dcid": {
+          "psnr": 24.92669147575725,
+          "ssim": 0.8480285686605117,
+          "grad": 0.016206339983848714,
+          "mae255": 11.618701906865255,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "natural": {
+          "psnr": 68.38862050662638,
+          "ssim": 0.9994025166545596,
+          "grad": 0.00046384274173760787,
+          "mae255": 0.43581391959336574,
+          "gt48": 21,
+          "gt52": 20
+        },
+        "clean": {
+          "psnr": 76.36725781059022,
+          "ssim": 0.9996449438234171,
+          "grad": 0.0003198403888215277,
+          "mae255": 0.2796999307020743,
+          "gt48": 41,
+          "gt52": 39
+        },
+        "texture": {
+          "psnr": 84.42168754517448,
+          "ssim": 0.9999804273247719,
+          "grad": 0.0001477963684237693,
+          "mae255": 0.07642543281783294,
+          "gt48": 16,
+          "gt52": 15
+        },
+        "compound": {
+          "psnr": 21.74992512105016,
+          "ssim": 0.6702670827507973,
+          "grad": 0.03505068165915353,
+          "mae255": 17.208139809980214,
+          "wave": 0.3901097730660875,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "slats": {
+          "psnr": 100.0,
+          "ssim": 1.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "gt48": 4,
+          "gt52": 4
+        }
+      },
+      "auto": {
+        "rifle": {
+          "psnr": 22.619244162349545,
+          "ssim": 0.7038615768154463,
+          "grad": 0.03151255543343723,
+          "mae255": 15.888830468194909,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "bricker": {
+          "psnr": 20.337827866079916,
+          "ssim": 0.6692632266453334,
+          "grad": 0.02593972028366157,
+          "mae255": 25.360187375884607,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "uhdm": {
+          "psnr": 20.10485646029978,
+          "ssim": 0.8276302874088287,
+          "grad": 0.021759817888960243,
+          "mae255": 23.445649984141575,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "vdmoire": {
+          "psnr": 19.461962181216276,
+          "ssim": 0.8530238837003707,
+          "grad": 0.016493033338338136,
+          "mae255": 24.187137529850567,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "dcid": {
+          "psnr": 23.40826085481589,
+          "ssim": 0.8380335829838985,
+          "grad": 0.017216564097418254,
+          "mae255": 14.771330746384999,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "natural": {
+          "psnr": 60.181036867669945,
+          "ssim": 0.9912578740290233,
+          "grad": 0.001730351872018738,
+          "mae255": 3.766064312855124,
+          "gt48": 17,
+          "gt52": 16
+        },
+        "clean": {
+          "psnr": 69.03170707550798,
+          "ssim": 0.9919121600687504,
+          "grad": 0.0019307211146421348,
+          "mae255": 3.419172267741066,
+          "gt48": 35,
+          "gt52": 33
+        },
+        "texture": {
+          "psnr": 81.86348016975364,
+          "ssim": 0.9948853887617588,
+          "grad": 0.0012512965846553925,
+          "mae255": 1.9128402042699346,
+          "gt48": 15,
+          "gt52": 14
+        },
+        "compound": {
+          "psnr": 20.610439363226288,
+          "ssim": 0.6622638244714055,
+          "grad": 0.03500284826649087,
+          "mae255": 20.17186141219685,
+          "wave": 0.40275616545945053,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "slats": {
+          "psnr": 79.65930615339153,
+          "ssim": 0.9845992475748062,
+          "grad": 0.006051003932952881,
+          "mae255": 7.016256205827176,
+          "gt48": 3,
+          "gt52": 3
+        }
+      },
+      "without_gate": {
+        "natural": {
+          "psnr": 41.76925713521653,
+          "ssim": 0.9959398529359272,
+          "grad": 0.0018469461896789394,
+          "mae255": 1.4709746168359215,
+          "gt48": 1,
+          "gt52": 0
+        },
+        "clean": {
+          "psnr": 43.81517525867576,
+          "ssim": 0.9972166468699774,
+          "grad": 0.001896859170907798,
+          "mae255": 1.2157358019929276,
+          "gt48": 10,
+          "gt52": 3
+        },
+        "texture": {
+          "psnr": 45.38592207993038,
+          "ssim": 0.9988054148852825,
+          "grad": 0.0020988550313632004,
+          "mae255": 0.9632090471658472,
+          "gt48": 5,
+          "gt52": 1
+        },
+        "slats": {
+          "psnr": 51.853614837871895,
+          "ssim": 0.9997991323471069,
+          "grad": 0.001438266597688198,
+          "mae255": 0.43917111740029213,
+          "gt48": 4,
+          "gt52": 2
+        }
+      },
+      "explicit": {
+        "natural": {
+          "psnr": 68.38862050662638,
+          "ssim": 0.9994025166545596,
+          "grad": 0.00046384274173760787,
+          "mae255": 0.43581391959336574,
+          "gt48": 21,
+          "gt52": 20
+        },
+        "clean": {
+          "psnr": 76.36725781059022,
+          "ssim": 0.9996449438234171,
+          "grad": 0.0003198403888215277,
+          "mae255": 0.2796999307020743,
+          "gt48": 41,
+          "gt52": 39
+        },
+        "texture": {
+          "psnr": 84.42168754517448,
+          "ssim": 0.9999804273247719,
+          "grad": 0.0001477963684237693,
+          "mae255": 0.07642543281783294,
+          "gt48": 16,
+          "gt52": 15
+        },
+        "compound": {
+          "psnr": 21.909987414477417,
+          "ssim": 0.6909730061888695,
+          "grad": 0.0324681286833116,
+          "mae255": 16.900950067791378,
+          "wave": 0.3124405247016668,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "slats": {
+          "psnr": 100.0,
+          "ssim": 1.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "gt48": 4,
+          "gt52": 4
+        }
+      }
+    },
+    "phys-nafnet": {
+      "standard": {
+        "rifle": {
+          "psnr": 20.65532581884999,
+          "ssim": 0.6948141058286031,
+          "grad": 0.03272580107053121,
+          "mae255": 19.359769276299588,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "bricker": {
+          "psnr": 23.456668188972806,
+          "ssim": 0.6756590498345239,
+          "grad": 0.027029903306226646,
+          "mae255": 14.497191662009225,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "uhdm": {
+          "psnr": 19.990335172601142,
+          "ssim": 0.8389491528272629,
+          "grad": 0.02053340128622949,
+          "mae255": 23.56406838383789,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "vdmoire": {
+          "psnr": 19.442458670481397,
+          "ssim": 0.8512405335903168,
+          "grad": 0.016498742625117302,
+          "mae255": 24.218597481830198,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "dcid": {
+          "psnr": 24.83076779593106,
+          "ssim": 0.8458022104591882,
+          "grad": 0.016130615835774596,
+          "mae255": 11.762749076291072,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "natural": {
+          "psnr": 71.05657546254288,
+          "ssim": 0.9997656345367432,
+          "grad": 0.00031007551134670005,
+          "mae255": 0.3762973257523737,
+          "gt48": 21,
+          "gt52": 19
+        },
+        "clean": {
+          "psnr": 80.36989171844755,
+          "ssim": 0.9998507127165794,
+          "grad": 0.00021401786280724386,
+          "mae255": 0.2423789864224234,
+          "gt48": 40,
+          "gt52": 38
+        },
+        "texture": {
+          "psnr": 91.76066809589261,
+          "ssim": 0.9999622777104378,
+          "grad": 9.942144356500648e-05,
+          "mae255": 0.06861663920061623,
+          "gt48": 15,
+          "gt52": 15
+        },
+        "compound": {
+          "psnr": 21.356894954005526,
+          "ssim": 0.6589152312704495,
+          "grad": 0.03393370817814555,
+          "mae255": 17.76786591646481,
+          "wave": 0.5694805668116549,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "slats": {
+          "psnr": 100.0,
+          "ssim": 1.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "gt48": 4,
+          "gt52": 4
+        }
+      },
+      "auto": {
+        "rifle": {
+          "psnr": 21.981253955598717,
+          "ssim": 0.699010486404101,
+          "grad": 0.0316722197458148,
+          "mae255": 17.072106572416626,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "bricker": {
+          "psnr": 20.26485560691521,
+          "ssim": 0.6689445844718388,
+          "grad": 0.025935774702312692,
+          "mae255": 25.74096725943289,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "uhdm": {
+          "psnr": 20.086434545909587,
+          "ssim": 0.8263117149472237,
+          "grad": 0.0219743846450001,
+          "mae255": 23.616309839744865,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "vdmoire": {
+          "psnr": 19.442458670481397,
+          "ssim": 0.8512405335903168,
+          "grad": 0.016498742625117302,
+          "mae255": 24.218597481830198,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "dcid": {
+          "psnr": 23.00242680071103,
+          "ssim": 0.8299757021815837,
+          "grad": 0.017632815881217477,
+          "mae255": 15.716561746939945,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "natural": {
+          "psnr": 62.66156317143549,
+          "ssim": 0.9867624172142574,
+          "grad": 0.0018537673283520104,
+          "mae255": 4.415723329284567,
+          "gt48": 18,
+          "gt52": 16
+        },
+        "clean": {
+          "psnr": 72.02967385229833,
+          "ssim": 0.9876360471049944,
+          "grad": 0.002332643950012425,
+          "mae255": 3.9272300344105453,
+          "gt48": 35,
+          "gt52": 33
+        },
+        "texture": {
+          "psnr": 86.65387839328672,
+          "ssim": 0.9942414648830891,
+          "grad": 0.0013174595890177443,
+          "mae255": 1.850013356769409,
+          "gt48": 14,
+          "gt52": 14
+        },
+        "compound": {
+          "psnr": 20.37855369495224,
+          "ssim": 0.6499014720320702,
+          "grad": 0.034415132964828184,
+          "mae255": 20.412100310745068,
+          "wave": 0.5663771171196437,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "slats": {
+          "psnr": 79.10963045438453,
+          "ssim": 0.9673297852277756,
+          "grad": 0.009745517745614052,
+          "mae255": 8.816643680856942,
+          "gt48": 3,
+          "gt52": 3
+        }
+      },
+      "without_gate": {
+        "natural": {
+          "psnr": 42.726635811928574,
+          "ssim": 0.9980084449052811,
+          "grad": 0.0013520102636123607,
+          "mae255": 1.3709606776167302,
+          "gt48": 6,
+          "gt52": 0
+        },
+        "clean": {
+          "psnr": 45.13603682833031,
+          "ssim": 0.9985526663561662,
+          "grad": 0.001461834251434387,
+          "mae255": 1.1012502012805954,
+          "gt48": 17,
+          "gt52": 5
+        },
+        "texture": {
+          "psnr": 47.55009307001821,
+          "ssim": 0.9991874136030674,
+          "grad": 0.0016734081182221416,
+          "mae255": 0.7986275991089631,
+          "gt48": 7,
+          "gt52": 3
+        },
+        "slats": {
+          "psnr": 52.34561897639101,
+          "ssim": 0.9998232275247574,
+          "grad": 0.0013843066990375519,
+          "mae255": 0.4237672756141819,
+          "gt48": 4,
+          "gt52": 2
+        }
+      },
+      "explicit": {
+        "natural": {
+          "psnr": 71.05657546254288,
+          "ssim": 0.9997656345367432,
+          "grad": 0.00031007551134670005,
+          "mae255": 0.3762973257523737,
+          "gt48": 21,
+          "gt52": 19
+        },
+        "clean": {
+          "psnr": 80.36989171844755,
+          "ssim": 0.9998507127165794,
+          "grad": 0.00021401786280724386,
+          "mae255": 0.2423789864224234,
+          "gt48": 40,
+          "gt52": 38
+        },
+        "texture": {
+          "psnr": 91.76066809589261,
+          "ssim": 0.9999622777104378,
+          "grad": 9.942144356500648e-05,
+          "mae255": 0.06861663920061623,
+          "gt48": 15,
+          "gt52": 15
+        },
+        "compound": {
+          "psnr": 21.55254560925219,
+          "ssim": 0.6827283863510404,
+          "grad": 0.03132896571020995,
+          "mae255": 17.364408555273958,
+          "wave": 0.48111471701511244,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "slats": {
+          "psnr": 100.0,
+          "ssim": 1.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "gt48": 4,
+          "gt52": 4
+        }
+      }
+    },
+    "restormer": {
+      "standard": {
+        "rifle": {
+          "psnr": 22.53134778138812,
+          "ssim": 0.7211393093069395,
+          "grad": 0.03060662482554714,
+          "mae255": 15.460541696400133,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "bricker": {
+          "psnr": 23.6255108546157,
+          "ssim": 0.6752319250788007,
+          "grad": 0.027541588260126964,
+          "mae255": 13.594731491940369,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "uhdm": {
+          "psnr": 20.004182985106375,
+          "ssim": 0.838235256075859,
+          "grad": 0.02052756412886083,
+          "mae255": 23.5121928008411,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "vdmoire": {
+          "psnr": 19.436619702305663,
+          "ssim": 0.851112323999405,
+          "grad": 0.01650584083981812,
+          "mae255": 24.22961600667195,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "dcid": {
+          "psnr": 24.887930690452475,
+          "ssim": 0.8456414236741907,
+          "grad": 0.016183352500920286,
+          "mae255": 11.666763519409566,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "natural": {
+          "psnr": 95.12440823933902,
+          "ssim": 0.9999701508453914,
+          "grad": 5.7502078042099516e-05,
+          "mae255": 0.047698703499099514,
+          "gt48": 27,
+          "gt52": 27
+        },
+        "clean": {
+          "psnr": 95.62903710538592,
+          "ssim": 0.9999816901981831,
+          "grad": 4.313786363733622e-05,
+          "mae255": 0.03306365668619916,
+          "gt48": 47,
+          "gt52": 47
+        },
+        "texture": {
+          "psnr": 95.41939689731446,
+          "ssim": 0.9999973066151142,
+          "grad": 2.87849543383345e-05,
+          "mae255": 0.015718238935173316,
+          "gt48": 16,
+          "gt52": 16
+        },
+        "compound": {
+          "psnr": 22.219364403531404,
+          "ssim": 0.6790459358266422,
+          "grad": 0.03448946913704276,
+          "mae255": 16.356829485097318,
+          "wave": 0.33554686009765783,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "slats": {
+          "psnr": 100.0,
+          "ssim": 1.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "gt48": 4,
+          "gt52": 4
+        }
+      },
+      "auto": {
+        "rifle": {
+          "psnr": 23.076063686245064,
+          "ssim": 0.7221975202361742,
+          "grad": 0.029719250587125618,
+          "mae255": 14.751577973203757,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "bricker": {
+          "psnr": 20.417404097633693,
+          "ssim": 0.6676945069006511,
+          "grad": 0.02618759996922953,
+          "mae255": 25.226350993177498,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "uhdm": {
+          "psnr": 20.063504245876718,
+          "ssim": 0.8237037777900695,
+          "grad": 0.022099284315481783,
+          "mae255": 23.588859400165767,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "vdmoire": {
+          "psnr": 19.436619702305663,
+          "ssim": 0.851112323999405,
+          "grad": 0.01650584083981812,
+          "mae255": 24.22961600667195,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "dcid": {
+          "psnr": 23.59294140223395,
+          "ssim": 0.8345376653831547,
+          "grad": 0.017548537143983512,
+          "mae255": 14.365437200146868,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "natural": {
+          "psnr": 82.18576811055699,
+          "ssim": 0.9874692048345294,
+          "grad": 0.0017477951727674476,
+          "mae255": 3.984627963800953,
+          "gt48": 22,
+          "gt52": 22
+        },
+        "clean": {
+          "psnr": 84.7069015136428,
+          "ssim": 0.9893427391846975,
+          "grad": 0.0020273855867950865,
+          "mae255": 3.431181101999662,
+          "gt48": 40,
+          "gt52": 40
+        },
+        "texture": {
+          "psnr": 90.35677903063426,
+          "ssim": 0.9950185902416706,
+          "grad": 0.001131248995079659,
+          "mae255": 1.6988540065143292,
+          "gt48": 15,
+          "gt52": 15
+        },
+        "compound": {
+          "psnr": 20.91263596077562,
+          "ssim": 0.6680950575641224,
+          "grad": 0.03460642761949982,
+          "mae255": 19.574316304944073,
+          "wave": 0.34436136221453767,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "slats": {
+          "psnr": 79.75532526727767,
+          "ssim": 0.9797540754079819,
+          "grad": 0.007569064851850271,
+          "mae255": 6.486361451331959,
+          "gt48": 3,
+          "gt52": 3
+        }
+      },
+      "without_gate": {
+        "natural": {
+          "psnr": 47.23213163924311,
+          "ssim": 0.9983226997511727,
+          "grad": 0.0013512733567040414,
+          "mae255": 0.7441518717712471,
+          "gt48": 15,
+          "gt52": 2
+        },
+        "clean": {
+          "psnr": 47.5282352032523,
+          "ssim": 0.9986549653112888,
+          "grad": 0.0015034278233846028,
+          "mae255": 0.7192158266501089,
+          "gt48": 25,
+          "gt52": 4
+        },
+        "texture": {
+          "psnr": 47.54988063380682,
+          "ssim": 0.9990105852484703,
+          "grad": 0.0017642153543420136,
+          "mae255": 0.7093244680542155,
+          "gt48": 7,
+          "gt52": 2
+        },
+        "slats": {
+          "psnr": 49.51437842909863,
+          "ssim": 0.9995583444833755,
+          "grad": 0.0015253589663188905,
+          "mae255": 0.5842289451857141,
+          "gt48": 3,
+          "gt52": 0
+        }
+      },
+      "explicit": {
+        "natural": {
+          "psnr": 95.12440823933902,
+          "ssim": 0.9999701508453914,
+          "grad": 5.7502078042099516e-05,
+          "mae255": 0.047698703499099514,
+          "gt48": 27,
+          "gt52": 27
+        },
+        "clean": {
+          "psnr": 95.62903710538592,
+          "ssim": 0.9999816901981831,
+          "grad": 4.313786363733622e-05,
+          "mae255": 0.03306365668619916,
+          "gt48": 47,
+          "gt52": 47
+        },
+        "texture": {
+          "psnr": 95.41939689731446,
+          "ssim": 0.9999973066151142,
+          "grad": 2.87849543383345e-05,
+          "mae255": 0.015718238935173316,
+          "gt48": 16,
+          "gt52": 16
+        },
+        "compound": {
+          "psnr": 22.406316506618886,
+          "ssim": 0.6999770424195698,
+          "grad": 0.03190890433532851,
+          "mae255": 16.016452051620625,
+          "wave": 0.25528207127107766,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "slats": {
+          "psnr": 100.0,
+          "ssim": 1.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "gt48": 4,
+          "gt52": 4
+        }
+      }
+    },
+    "phys-restormer": {
+      "standard": {
+        "rifle": {
+          "psnr": 22.13906794573359,
+          "ssim": 0.7101301352183024,
+          "grad": 0.0308218599917988,
+          "mae255": 16.267319032993807,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "bricker": {
+          "psnr": 23.885181685626968,
+          "ssim": 0.6801875127213342,
+          "grad": 0.02696239505894482,
+          "mae255": 13.372617695190456,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "uhdm": {
+          "psnr": 20.00772067875254,
+          "ssim": 0.8390086889266968,
+          "grad": 0.0205544148106128,
+          "mae255": 23.503901465394677,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "vdmoire": {
+          "psnr": 19.419294920893826,
+          "ssim": 0.8506231963634491,
+          "grad": 0.01650860751979053,
+          "mae255": 24.257380473955998,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "dcid": {
+          "psnr": 24.86104543009839,
+          "ssim": 0.8450188015689369,
+          "grad": 0.016154789917577964,
+          "mae255": 11.708380797661206,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "natural": {
+          "psnr": 90.45458144743398,
+          "ssim": 0.9998764033828463,
+          "grad": 0.00010873669907596195,
+          "mae255": 0.11479178721854079,
+          "gt48": 26,
+          "gt52": 24
+        },
+        "clean": {
+          "psnr": 92.46913668234298,
+          "ssim": 0.9999225661158562,
+          "grad": 8.548719226079508e-05,
+          "mae255": 0.08280785689704918,
+          "gt48": 46,
+          "gt52": 43
+        },
+        "texture": {
+          "psnr": 94.11189251401943,
+          "ssim": 0.9999839924275875,
+          "grad": 6.617235339945182e-05,
+          "mae255": 0.047537943058701154,
+          "gt48": 16,
+          "gt52": 15
+        },
+        "compound": {
+          "psnr": 22.26167277884835,
+          "ssim": 0.6842764264770916,
+          "grad": 0.03312848388616528,
+          "mae255": 16.064822631590904,
+          "wave": 0.38598764829544174,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "slats": {
+          "psnr": 100.0,
+          "ssim": 1.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "gt48": 4,
+          "gt52": 4
+        }
+      },
+      "auto": {
+        "rifle": {
+          "psnr": 22.893935227345946,
+          "ssim": 0.7121569315592448,
+          "grad": 0.029965716879814863,
+          "mae255": 15.209485212597293,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "bricker": {
+          "psnr": 20.52296123442655,
+          "ssim": 0.6736988169806344,
+          "grad": 0.025619379144960215,
+          "mae255": 25.187562578302757,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "uhdm": {
+          "psnr": 20.15443478102497,
+          "ssim": 0.8239806160330773,
+          "grad": 0.022003320371732117,
+          "mae255": 23.583405989604,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "vdmoire": {
+          "psnr": 19.419294920893826,
+          "ssim": 0.8506231963634491,
+          "grad": 0.01650860751979053,
+          "mae255": 24.257380473955998,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "dcid": {
+          "psnr": 23.265802055003753,
+          "ssim": 0.8309238412800957,
+          "grad": 0.01757636960173229,
+          "mae255": 15.166063460084485,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "natural": {
+          "psnr": 75.91638164815201,
+          "ssim": 0.9854855111667088,
+          "grad": 0.0016957321192551586,
+          "mae255": 5.300186143279419,
+          "gt48": 21,
+          "gt52": 19
+        },
+        "clean": {
+          "psnr": 80.56356830913103,
+          "ssim": 0.9871078108747801,
+          "grad": 0.002219948885416064,
+          "mae255": 4.380013587679792,
+          "gt48": 39,
+          "gt52": 36
+        },
+        "texture": {
+          "psnr": 89.05297303795578,
+          "ssim": 0.9943320564925671,
+          "grad": 0.0012961416723555885,
+          "mae255": 1.6755228277160064,
+          "gt48": 15,
+          "gt52": 14
+        },
+        "compound": {
+          "psnr": 21.051186706907284,
+          "ssim": 0.6725101971200534,
+          "grad": 0.0338225068657526,
+          "mae255": 19.124247460770217,
+          "wave": 0.3931733187094739,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "slats": {
+          "psnr": 79.13625602068514,
+          "ssim": 0.9695669263601303,
+          "grad": 0.009584695100784302,
+          "mae255": 8.756768738337541,
+          "gt48": 3,
+          "gt52": 3
+        }
+      },
+      "without_gate": {
+        "natural": {
+          "psnr": 46.62006802978932,
+          "ssim": 0.9981609008141926,
+          "grad": 0.0011700704323759834,
+          "mae255": 0.8496924722346678,
+          "gt48": 13,
+          "gt52": 2
+        },
+        "clean": {
+          "psnr": 47.7661287169621,
+          "ssim": 0.9986209111909071,
+          "grad": 0.0012604820343161312,
+          "mae255": 0.755767262656691,
+          "gt48": 25,
+          "gt52": 9
+        },
+        "texture": {
+          "psnr": 48.73334686653595,
+          "ssim": 0.9991463609039783,
+          "grad": 0.0014375304999703076,
+          "mae255": 0.6726014904441779,
+          "gt48": 8,
+          "gt52": 5
+        },
+        "slats": {
+          "psnr": 51.91968092887615,
+          "ssim": 0.9997391849756241,
+          "grad": 0.0011851693852804601,
+          "mae255": 0.4309538844609051,
+          "gt48": 4,
+          "gt52": 2
+        }
+      },
+      "explicit": {
+        "natural": {
+          "psnr": 90.45458144743398,
+          "ssim": 0.9998764033828463,
+          "grad": 0.00010873669907596195,
+          "mae255": 0.11479178721854079,
+          "gt48": 26,
+          "gt52": 24
+        },
+        "clean": {
+          "psnr": 92.46913668234298,
+          "ssim": 0.9999225661158562,
+          "grad": 8.548719226079508e-05,
+          "mae255": 0.08280785689704918,
+          "gt48": 46,
+          "gt52": 43
+        },
+        "texture": {
+          "psnr": 94.11189251401943,
+          "ssim": 0.9999839924275875,
+          "grad": 6.617235339945182e-05,
+          "mae255": 0.047537943058701154,
+          "gt48": 16,
+          "gt52": 15
+        },
+        "compound": {
+          "psnr": 22.492116772994475,
+          "ssim": 0.7087337012801852,
+          "grad": 0.030484443996101618,
+          "mae255": 15.636137080105183,
+          "wave": 0.3014399630888976,
+          "gt48": 0,
+          "gt52": 0
+        },
+        "slats": {
+          "psnr": 100.0,
+          "ssim": 1.0,
+          "grad": 0.0,
+          "mae255": 0.0,
+          "gt48": 4,
+          "gt52": 4
+        }
+      }
+    }
+  },
+  "mixed": [
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_kodak_kodim19",
+      "psnr": 21.33772328882597,
+      "ssim": 0.6994310021400452,
+      "grad": 0.03014584444463253,
+      "mae255": 16.23990148814528,
+      "wave": 0.3094434055541434
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_kodak_kodim20",
+      "psnr": 16.258601314431903,
+      "ssim": 0.45244988799095154,
+      "grad": 0.04684550687670708,
+      "mae255": 32.43480741408149,
+      "wave": 0.38713373733772505
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_kodak_kodim22",
+      "psnr": 19.52761494369475,
+      "ssim": 0.5708896517753601,
+      "grad": 0.025766443461179733,
+      "mae255": 21.715333793133595,
+      "wave": 0.4487533651351117
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_kodak_kodim24",
+      "psnr": 24.170869753907873,
+      "ssim": 0.7805278897285461,
+      "grad": 0.034031644463539124,
+      "mae255": 11.568778244204623,
+      "wave": 0.23161638112084837
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_100039",
+      "psnr": 21.670125805614603,
+      "ssim": 0.7525452971458435,
+      "grad": 0.03221992775797844,
+      "mae255": 16.359888584299824,
+      "wave": 0.4062202691506383
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_103029",
+      "psnr": 24.17584819682522,
+      "ssim": 0.7665641903877258,
+      "grad": 0.01997329853475094,
+      "mae255": 12.655633732296394,
+      "wave": 0.38002497427767096
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_103078",
+      "psnr": 20.26919714533758,
+      "ssim": 0.6946805119514465,
+      "grad": 0.03400908038020134,
+      "mae255": 19.040332217444416,
+      "wave": 0.5194945910167802
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_104055",
+      "psnr": 22.607498551672577,
+      "ssim": 0.5227683782577515,
+      "grad": 0.050077907741069794,
+      "mae255": 14.431293028629284,
+      "wave": 0.39219781140838195
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_107072",
+      "psnr": 15.798290856229753,
+      "ssim": 0.5338480472564697,
+      "grad": 0.04727824032306671,
+      "mae255": 34.416462228234366,
+      "wave": 0.42213155293179255
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_140088",
+      "psnr": 21.501840183610724,
+      "ssim": 0.6173190474510193,
+      "grad": 0.031826719641685486,
+      "mae255": 15.68104397730238,
+      "wave": 0.36165759406825226
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_16004",
+      "psnr": 20.88844377998361,
+      "ssim": 0.7395927906036377,
+      "grad": 0.04697445034980774,
+      "mae255": 16.777894901756554,
+      "wave": 0.39561508724969735
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_223004",
+      "psnr": 21.26722994583021,
+      "ssim": 0.6886811256408691,
+      "grad": 0.035966016352176666,
+      "mae255": 17.027689549402396,
+      "wave": 0.3781449413176306
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_232076",
+      "psnr": 23.724661686927163,
+      "ssim": 0.6335036158561707,
+      "grad": 0.041123032569885254,
+      "mae255": 12.552964755871727,
+      "wave": 0.3776129048608297
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_247003",
+      "psnr": 25.577880119622797,
+      "ssim": 0.8443632125854492,
+      "grad": 0.021973971277475357,
+      "mae255": 10.579188195621896,
+      "wave": 0.35793881849097436
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_281017",
+      "psnr": 23.266485393302023,
+      "ssim": 0.6265170574188232,
+      "grad": 0.03491602838039398,
+      "mae255": 13.7214405764513,
+      "wave": 0.23412956128821896
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_296058",
+      "psnr": 19.121053488919188,
+      "ssim": 0.6169064044952393,
+      "grad": 0.04728449881076813,
+      "mae255": 22.580500131848282,
+      "wave": 0.4789458840016992
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_3063",
+      "psnr": 25.115153161821723,
+      "ssim": 0.7077455520629883,
+      "grad": 0.02603432908654213,
+      "mae255": 11.389846581242864,
+      "wave": 0.3552947607207874
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_335094",
+      "psnr": 21.369402769618322,
+      "ssim": 0.7914072871208191,
+      "grad": 0.03653441369533539,
+      "mae255": 17.016200629311413,
+      "wave": 0.2864115719336878
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_347031",
+      "psnr": 16.340191338201826,
+      "ssim": 0.5737980008125305,
+      "grad": 0.034411706030368805,
+      "mae255": 32.06565792459031,
+      "wave": 0.3389456977572791
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_372019",
+      "psnr": 23.431755838346675,
+      "ssim": 0.6537556648254395,
+      "grad": 0.03446657210588455,
+      "mae255": 13.43323295977811,
+      "wave": 0.34796046058020963
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_384022",
+      "psnr": 23.585737528082657,
+      "ssim": 0.6371585726737976,
+      "grad": 0.03131454065442085,
+      "mae255": 13.155030134999777,
+      "wave": 0.477148555091312
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_41006",
+      "psnr": 23.474841804332435,
+      "ssim": 0.7389171719551086,
+      "grad": 0.023135419934988022,
+      "mae255": 14.079979715172044,
+      "wave": 0.5879781407626009
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_49024",
+      "psnr": 23.805398104561917,
+      "ssim": 0.7056373953819275,
+      "grad": 0.026179924607276917,
+      "mae255": 13.140247771429898,
+      "wave": 0.33412521927905836
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_65084",
+      "psnr": 24.153533746658148,
+      "ssim": 0.7778168320655823,
+      "grad": 0.024188492447137833,
+      "mae255": 12.205296216929327,
+      "wave": 0.38035113216126937
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_70011",
+      "psnr": 22.33079464187224,
+      "ssim": 0.5679146647453308,
+      "grad": 0.04457516223192215,
+      "mae255": 15.549618489497732,
+      "wave": 0.49899516971448354
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_77062",
+      "psnr": 21.865790019874346,
+      "ssim": 0.7755708694458008,
+      "grad": 0.03819595277309418,
+      "mae255": 16.490616547429084,
+      "wave": 0.3478413537693863
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_79073",
+      "psnr": 23.09931500889951,
+      "ssim": 0.7894539833068848,
+      "grad": 0.03501778841018677,
+      "mae255": 13.971227098522263,
+      "wave": 0.4777202933732517
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_81095",
+      "psnr": 19.26262497239884,
+      "ssim": 0.5077142119407654,
+      "grad": 0.04695217311382294,
+      "mae255": 21.547807791819338,
+      "wave": 0.40924041149672896
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_kodak_kodim19",
+      "psnr": 21.33772328882597,
+      "ssim": 0.6994310021400452,
+      "grad": 0.03014584444463253,
+      "mae255": 16.23990148814528,
+      "wave": 0.3094434055541434
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_kodak_kodim20",
+      "psnr": 16.348767152589833,
+      "ssim": 0.47245821356773376,
+      "grad": 0.04318679869174957,
+      "mae255": 32.21754422403521,
+      "wave": 0.27773720335934526
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_kodak_kodim22",
+      "psnr": 19.79873060495673,
+      "ssim": 0.6149736046791077,
+      "grad": 0.02539239078760147,
+      "mae255": 21.16494908660343,
+      "wave": 0.3038695356729599
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_kodak_kodim24",
+      "psnr": 24.170869753907873,
+      "ssim": 0.7805278897285461,
+      "grad": 0.034031644463539124,
+      "mae255": 11.568778244204623,
+      "wave": 0.23161638112084837
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_100039",
+      "psnr": 22.168931224479827,
+      "ssim": 0.7978232502937317,
+      "grad": 0.030147448182106018,
+      "mae255": 15.267596236129748,
+      "wave": 0.17996642782634173
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_103029",
+      "psnr": 24.17584819682522,
+      "ssim": 0.7665641903877258,
+      "grad": 0.01997329853475094,
+      "mae255": 12.655633732296394,
+      "wave": 0.38002497427767096
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_103078",
+      "psnr": 20.77318237707984,
+      "ssim": 0.7703441977500916,
+      "grad": 0.030318180099129677,
+      "mae255": 17.905478538162356,
+      "wave": 0.2178811504225588
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_104055",
+      "psnr": 23.16249798503485,
+      "ssim": 0.5739337205886841,
+      "grad": 0.035430796444416046,
+      "mae255": 13.428692800932254,
+      "wave": 0.27793429450830776
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_107072",
+      "psnr": 15.838943882131103,
+      "ssim": 0.552861750125885,
+      "grad": 0.04111374169588089,
+      "mae255": 34.31904985200845,
+      "wave": 0.32507296430445737
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_140088",
+      "psnr": 21.501840183610724,
+      "ssim": 0.6173190474510193,
+      "grad": 0.031826719641685486,
+      "mae255": 15.68104397730238,
+      "wave": 0.36165759406825226
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_16004",
+      "psnr": 21.191946902384494,
+      "ssim": 0.7782289385795593,
+      "grad": 0.03825512155890465,
+      "mae255": 15.981313463038445,
+      "wave": 0.23354683771186324
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_223004",
+      "psnr": 21.51529190556413,
+      "ssim": 0.7129111289978027,
+      "grad": 0.03334575146436691,
+      "mae255": 16.553987911002963,
+      "wave": 0.28866436208581125
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_232076",
+      "psnr": 23.724661686927163,
+      "ssim": 0.6335036158561707,
+      "grad": 0.041123032569885254,
+      "mae255": 12.552964755871727,
+      "wave": 0.3776129048608297
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_247003",
+      "psnr": 25.577880119622797,
+      "ssim": 0.8443632125854492,
+      "grad": 0.021973971277475357,
+      "mae255": 10.579188195621896,
+      "wave": 0.35793881849097436
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_281017",
+      "psnr": 23.266485393302023,
+      "ssim": 0.6265170574188232,
+      "grad": 0.03491602838039398,
+      "mae255": 13.7214405764513,
+      "wave": 0.23412956128821896
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_296058",
+      "psnr": 19.32456847416323,
+      "ssim": 0.6569583415985107,
+      "grad": 0.04549364745616913,
+      "mae255": 22.025397642560165,
+      "wave": 0.35106065233818684
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_3063",
+      "psnr": 25.115153161821723,
+      "ssim": 0.7077455520629883,
+      "grad": 0.02603432908654213,
+      "mae255": 11.389846581242864,
+      "wave": 0.3552947607207874
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_335094",
+      "psnr": 21.369402769618322,
+      "ssim": 0.7914072871208191,
+      "grad": 0.03653441369533539,
+      "mae255": 17.016200629311413,
+      "wave": 0.2864115719336878
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_347031",
+      "psnr": 16.430263144614457,
+      "ssim": 0.6199989914894104,
+      "grad": 0.03009960427880287,
+      "mae255": 31.981677277867963,
+      "wave": 0.12934489917911354
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_372019",
+      "psnr": 23.431755838346675,
+      "ssim": 0.6537556648254395,
+      "grad": 0.03446657210588455,
+      "mae255": 13.43323295977811,
+      "wave": 0.34796046058020963
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_384022",
+      "psnr": 24.075107613716224,
+      "ssim": 0.6676221489906311,
+      "grad": 0.03058251366019249,
+      "mae255": 12.415247711029593,
+      "wave": 0.3071759086994124
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_41006",
+      "psnr": 23.474841804332435,
+      "ssim": 0.7389171719551086,
+      "grad": 0.023135419934988022,
+      "mae255": 14.079979715172044,
+      "wave": 0.5879781407626009
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_49024",
+      "psnr": 24.228704189503066,
+      "ssim": 0.7708932757377625,
+      "grad": 0.01854688860476017,
+      "mae255": 12.577163771681512,
+      "wave": 0.21743438884672325
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_65084",
+      "psnr": 24.153533746658148,
+      "ssim": 0.7778168320655823,
+      "grad": 0.024188492447137833,
+      "mae255": 12.205296216929327,
+      "wave": 0.38035113216126937
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_70011",
+      "psnr": 22.889491645517445,
+      "ssim": 0.6300337910652161,
+      "grad": 0.031541138887405396,
+      "mae255": 14.549523816096723,
+      "wave": 0.352610734335413
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_77062",
+      "psnr": 22.071284578534986,
+      "ssim": 0.7931661009788513,
+      "grad": 0.03533385321497917,
+      "mae255": 16.196437604340872,
+      "wave": 0.1886549216667029
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_79073",
+      "psnr": 23.09931500889951,
+      "ssim": 0.7894539833068848,
+      "grad": 0.03501778841018677,
+      "mae255": 13.971227098522263,
+      "wave": 0.4777202933732517
+    },
+    {
+      "arm": "nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_81095",
+      "psnr": 19.26262497239884,
+      "ssim": 0.5077142119407654,
+      "grad": 0.04695217311382294,
+      "mae255": 21.547807791819338,
+      "wave": 0.40924041149672896
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_kodak_kodim19",
+      "psnr": 20.523308963366645,
+      "ssim": 0.6725011467933655,
+      "grad": 0.030349325388669968,
+      "mae255": 17.971582053539947,
+      "wave": 0.6077709521162208
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_kodak_kodim20",
+      "psnr": 17.016269870578554,
+      "ssim": 0.46159741282463074,
+      "grad": 0.043205663561820984,
+      "mae255": 29.756337394722863,
+      "wave": 0.5435319511629574
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_kodak_kodim22",
+      "psnr": 19.600744188931607,
+      "ssim": 0.5433536171913147,
+      "grad": 0.0255031306296587,
+      "mae255": 21.326728823670607,
+      "wave": 0.6651493226005043
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_kodak_kodim24",
+      "psnr": 23.625467899312397,
+      "ssim": 0.7637829780578613,
+      "grad": 0.03362002596259117,
+      "mae255": 12.715372875682078,
+      "wave": 0.38333016992894925
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_100039",
+      "psnr": 22.129128642789148,
+      "ssim": 0.746044933795929,
+      "grad": 0.030237233266234398,
+      "mae255": 15.665950302017109,
+      "wave": 0.6683401612587565
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_103029",
+      "psnr": 21.411313079025334,
+      "ssim": 0.7289393544197083,
+      "grad": 0.020413421094417572,
+      "mae255": 17.25411315506392,
+      "wave": 0.6277331188690595
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_103078",
+      "psnr": 20.420040859928704,
+      "ssim": 0.6650391221046448,
+      "grad": 0.03526695817708969,
+      "mae255": 18.73187398657862,
+      "wave": 0.7048382632619177
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_104055",
+      "psnr": 22.27923294512591,
+      "ssim": 0.5435178875923157,
+      "grad": 0.04651796072721481,
+      "mae255": 15.756643663238634,
+      "wave": 0.6198861965783935
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_107072",
+      "psnr": 16.59386614506191,
+      "ssim": 0.5605401992797852,
+      "grad": 0.0442328117787838,
+      "mae255": 30.511639767250927,
+      "wave": 0.5789694388214146
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_140088",
+      "psnr": 21.184029284555614,
+      "ssim": 0.5724702477455139,
+      "grad": 0.03230578452348709,
+      "mae255": 16.649786215598823,
+      "wave": 0.5095214675488638
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_16004",
+      "psnr": 20.68646357416427,
+      "ssim": 0.7286685109138489,
+      "grad": 0.04626939445734024,
+      "mae255": 17.47935307939599,
+      "wave": 0.5660119934763335
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_223004",
+      "psnr": 21.604937535180202,
+      "ssim": 0.6823855042457581,
+      "grad": 0.03435789421200752,
+      "mae255": 16.632905284099735,
+      "wave": 0.5917347266671198
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_232076",
+      "psnr": 23.214164095305904,
+      "ssim": 0.6090704798698425,
+      "grad": 0.04034433141350746,
+      "mae255": 13.701081769013399,
+      "wave": 0.5386283547066527
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_247003",
+      "psnr": 24.271681841584133,
+      "ssim": 0.8094081878662109,
+      "grad": 0.022480739280581474,
+      "mae255": 12.431749223991062,
+      "wave": 0.6208492025281448
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_281017",
+      "psnr": 23.098384100559212,
+      "ssim": 0.6363168954849243,
+      "grad": 0.034588467329740524,
+      "mae255": 14.11946593914621,
+      "wave": 0.4262630074923182
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_296058",
+      "psnr": 18.79736833967605,
+      "ssim": 0.6115228533744812,
+      "grad": 0.04500127583742142,
+      "mae255": 23.52726279043509,
+      "wave": 0.6801588563239669
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_3063",
+      "psnr": 23.068226175612875,
+      "ssim": 0.6996526122093201,
+      "grad": 0.024885933846235275,
+      "mae255": 14.83849223774925,
+      "wave": 0.4611832093898354
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_335094",
+      "psnr": 21.253289309166785,
+      "ssim": 0.7869523167610168,
+      "grad": 0.035329971462488174,
+      "mae255": 17.543716511676593,
+      "wave": 0.427714523959165
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_347031",
+      "psnr": 17.49195287891628,
+      "ssim": 0.5916085243225098,
+      "grad": 0.03311217948794365,
+      "mae255": 27.12888605505384,
+      "wave": 0.437327427952454
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_372019",
+      "psnr": 23.069344593274682,
+      "ssim": 0.6266768574714661,
+      "grad": 0.034238602966070175,
+      "mae255": 14.30179192894812,
+      "wave": 0.5116590384878076
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_384022",
+      "psnr": 22.5725347946476,
+      "ssim": 0.6192631721496582,
+      "grad": 0.03050840273499489,
+      "mae255": 15.074233077354648,
+      "wave": 0.6507764387424141
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_41006",
+      "psnr": 22.443824671140398,
+      "ssim": 0.7335752844810486,
+      "grad": 0.02226456068456173,
+      "mae255": 15.917407759730224,
+      "wave": 0.7061897570211353
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_49024",
+      "psnr": 22.185711030294136,
+      "ssim": 0.660922110080719,
+      "grad": 0.026079650968313217,
+      "mae255": 15.95813859536051,
+      "wave": 0.5380879851083344
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_65084",
+      "psnr": 23.087470562924498,
+      "ssim": 0.7509099841117859,
+      "grad": 0.024414602667093277,
+      "mae255": 14.185689296740804,
+      "wave": 0.510732133048733
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_70011",
+      "psnr": 22.232126272886156,
+      "ssim": 0.573215901851654,
+      "grad": 0.04369863122701645,
+      "mae255": 15.579136484405183,
+      "wave": 0.6331238505912824
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_77062",
+      "psnr": 21.756158444613874,
+      "ssim": 0.7895485758781433,
+      "grad": 0.031966112554073334,
+      "mae255": 16.976782575696205,
+      "wave": 0.517880743111386
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_79073",
+      "psnr": 22.43676262228174,
+      "ssim": 0.7772632241249084,
+      "grad": 0.03477330505847931,
+      "mae255": 15.30139914926309,
+      "wave": 0.5816028477654646
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "standard",
+      "id": "compound_bsds_test_81095",
+      "psnr": 19.939255991250032,
+      "ssim": 0.504878580570221,
+      "grad": 0.04417745769023895,
+      "mae255": 20.46272566559125,
+      "wave": 0.6364607322067535
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_kodak_kodim19",
+      "psnr": 20.523308963366645,
+      "ssim": 0.6725011467933655,
+      "grad": 0.030349325388669968,
+      "mae255": 17.971582053539947,
+      "wave": 0.6077709521162208
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_kodak_kodim20",
+      "psnr": 17.161566809106212,
+      "ssim": 0.48348546028137207,
+      "grad": 0.04004441946744919,
+      "mae255": 29.36895901571866,
+      "wave": 0.43213273515338163
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_kodak_kodim22",
+      "psnr": 19.98748870346839,
+      "ssim": 0.5886183381080627,
+      "grad": 0.025008516386151314,
+      "mae255": 20.380265583114436,
+      "wave": 0.5107990849074495
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_kodak_kodim24",
+      "psnr": 23.625467899312397,
+      "ssim": 0.7637829780578613,
+      "grad": 0.03362002596259117,
+      "mae255": 12.715372875682078,
+      "wave": 0.38333016992894925
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_100039",
+      "psnr": 23.03974562483009,
+      "ssim": 0.8105470538139343,
+      "grad": 0.028151225298643112,
+      "mae255": 13.94309669550239,
+      "wave": 0.3553716011962519
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_103029",
+      "psnr": 21.411313079025334,
+      "ssim": 0.7289393544197083,
+      "grad": 0.020413421094417572,
+      "mae255": 17.25411315506392,
+      "wave": 0.6277331188690595
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_103078",
+      "psnr": 21.205072194541415,
+      "ssim": 0.7557685971260071,
+      "grad": 0.03098633885383606,
+      "mae255": 17.031245548603522,
+      "wave": 0.35686155201425895
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_104055",
+      "psnr": 22.798463096298114,
+      "ssim": 0.6021793484687805,
+      "grad": 0.03221535310149193,
+      "mae255": 14.807290587481816,
+      "wave": 0.5032311587065421
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_107072",
+      "psnr": 16.69395717127102,
+      "ssim": 0.586330235004425,
+      "grad": 0.03832298144698143,
+      "mae255": 30.184330973959277,
+      "wave": 0.4705917705217696
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_140088",
+      "psnr": 21.184029284555614,
+      "ssim": 0.5724702477455139,
+      "grad": 0.03230578452348709,
+      "mae255": 16.649786215598823,
+      "wave": 0.5095214675488638
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_16004",
+      "psnr": 21.066713115385134,
+      "ssim": 0.7664647698402405,
+      "grad": 0.03725695610046387,
+      "mae255": 16.546882941365517,
+      "wave": 0.38914724883842533
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_223004",
+      "psnr": 21.853988184492277,
+      "ssim": 0.705585241317749,
+      "grad": 0.03170384466648102,
+      "mae255": 16.1752016751835,
+      "wave": 0.497372617731705
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_232076",
+      "psnr": 23.214164095305904,
+      "ssim": 0.6090704798698425,
+      "grad": 0.04034433141350746,
+      "mae255": 13.701081769013399,
+      "wave": 0.5386283547066527
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_247003",
+      "psnr": 24.271681841584133,
+      "ssim": 0.8094081878662109,
+      "grad": 0.022480739280581474,
+      "mae255": 12.431749223991062,
+      "wave": 0.6208492025281448
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_281017",
+      "psnr": 23.098384100559212,
+      "ssim": 0.6363168954849243,
+      "grad": 0.034588467329740524,
+      "mae255": 14.11946593914621,
+      "wave": 0.4262630074923182
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_296058",
+      "psnr": 19.077674454052826,
+      "ssim": 0.6515875458717346,
+      "grad": 0.04349992796778679,
+      "mae255": 22.645039777137796,
+      "wave": 0.5499825535608288
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_3063",
+      "psnr": 23.068226175612875,
+      "ssim": 0.6996526122093201,
+      "grad": 0.024885933846235275,
+      "mae255": 14.83849223774925,
+      "wave": 0.4611832093898354
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_335094",
+      "psnr": 21.253289309166785,
+      "ssim": 0.7869523167610168,
+      "grad": 0.035329971462488174,
+      "mae255": 17.543716511676593,
+      "wave": 0.427714523959165
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_347031",
+      "psnr": 17.672553188947727,
+      "ssim": 0.6633564829826355,
+      "grad": 0.028014563024044037,
+      "mae255": 26.676914937998504,
+      "wave": 0.18613607779609395
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_372019",
+      "psnr": 23.069344593274682,
+      "ssim": 0.6266768574714661,
+      "grad": 0.034238602966070175,
+      "mae255": 14.30179192894812,
+      "wave": 0.5116590384878076
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_384022",
+      "psnr": 22.95380843512431,
+      "ssim": 0.6540802717208862,
+      "grad": 0.030082331970334053,
+      "mae255": 14.504226247008205,
+      "wave": 0.4461989032936271
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_41006",
+      "psnr": 22.443824671140398,
+      "ssim": 0.7335752844810486,
+      "grad": 0.02226456068456173,
+      "mae255": 15.917407759730224,
+      "wave": 0.7061897570211353
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_49024",
+      "psnr": 22.448323045276602,
+      "ssim": 0.7203819155693054,
+      "grad": 0.019386041909456253,
+      "mae255": 15.48349624166307,
+      "wave": 0.40619973677523163
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_65084",
+      "psnr": 23.087470562924498,
+      "ssim": 0.7509099841117859,
+      "grad": 0.024414602667093277,
+      "mae255": 14.185689296740804,
+      "wave": 0.510732133048733
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_70011",
+      "psnr": 22.945396036479877,
+      "ssim": 0.6462080478668213,
+      "grad": 0.028468206524848938,
+      "mae255": 14.25584554543093,
+      "wave": 0.48007710725392433
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_77062",
+      "psnr": 21.94000381042706,
+      "ssim": 0.8094033598899841,
+      "grad": 0.02988380379974842,
+      "mae255": 16.806269995768375,
+      "wave": 0.33747141360455507
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_79073",
+      "psnr": 22.43676262228174,
+      "ssim": 0.7772632241249084,
+      "grad": 0.03477330505847931,
+      "mae255": 15.30139914926309,
+      "wave": 0.5816028477654646
+    },
+    {
+      "arm": "phys-nafnet",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_81095",
+      "psnr": 19.939255991250032,
+      "ssim": 0.504878580570221,
+      "grad": 0.04417745769023895,
+      "mae255": 20.46272566559125,
+      "wave": 0.6364607322067535
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_kodak_kodim19",
+      "psnr": 21.493793441607835,
+      "ssim": 0.6972108483314514,
+      "grad": 0.030173499137163162,
+      "mae255": 16.200630191041796,
+      "wave": 0.13231112453349558
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_kodak_kodim20",
+      "psnr": 16.471737931338698,
+      "ssim": 0.46375033259391785,
+      "grad": 0.04425717517733574,
+      "mae255": 32.29331730828022,
+      "wave": 0.38136122786019133
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_kodak_kodim22",
+      "psnr": 20.365043198645473,
+      "ssim": 0.5792272686958313,
+      "grad": 0.026480624452233315,
+      "mae255": 19.625867642076855,
+      "wave": 0.41465485353192205
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_kodak_kodim24",
+      "psnr": 24.86222153001934,
+      "ssim": 0.7780491709709167,
+      "grad": 0.034263476729393005,
+      "mae255": 11.058772501655767,
+      "wave": 0.13529231028187869
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_100039",
+      "psnr": 22.575076622823,
+      "ssim": 0.7736404538154602,
+      "grad": 0.030531683936715126,
+      "mae255": 14.816740669618866,
+      "wave": 0.35261221608187404
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_103029",
+      "psnr": 23.25105436171186,
+      "ssim": 0.7660160064697266,
+      "grad": 0.020153949037194252,
+      "mae255": 14.108802186497087,
+      "wave": 0.3331971645810326
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_103078",
+      "psnr": 20.63691714925481,
+      "ssim": 0.6993988156318665,
+      "grad": 0.033868640661239624,
+      "mae255": 18.32278370801646,
+      "wave": 0.47274774220475413
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_104055",
+      "psnr": 23.23364949502598,
+      "ssim": 0.5409656167030334,
+      "grad": 0.04861199110746384,
+      "mae255": 13.700264685545562,
+      "wave": 0.4067245289637294
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_107072",
+      "psnr": 16.079975440533858,
+      "ssim": 0.5492539405822754,
+      "grad": 0.04568417742848396,
+      "mae255": 33.41153603453279,
+      "wave": 0.38882624166799323
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_140088",
+      "psnr": 21.869987228311313,
+      "ssim": 0.6078713536262512,
+      "grad": 0.03328277915716171,
+      "mae255": 15.138658681319868,
+      "wave": 0.43678501116631585
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_16004",
+      "psnr": 21.29976933733029,
+      "ssim": 0.7454354166984558,
+      "grad": 0.04603791609406471,
+      "mae255": 16.11792950046876,
+      "wave": 0.3783911502775328
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_223004",
+      "psnr": 22.100929473680296,
+      "ssim": 0.6978269219398499,
+      "grad": 0.03567839413881302,
+      "mae255": 15.56850511552696,
+      "wave": 0.32039937540054736
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_232076",
+      "psnr": 24.06646220020082,
+      "ssim": 0.6391232013702393,
+      "grad": 0.04089853912591934,
+      "mae255": 12.107516660613413,
+      "wave": 0.32272916212087277
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_247003",
+      "psnr": 26.209560210198255,
+      "ssim": 0.8495972752571106,
+      "grad": 0.021897396072745323,
+      "mae255": 9.913592396477355,
+      "wave": 0.2027332386157606
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_281017",
+      "psnr": 23.62859351817095,
+      "ssim": 0.6309338212013245,
+      "grad": 0.034817587584257126,
+      "mae255": 13.169157457256233,
+      "wave": 0.1810445622922559
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_296058",
+      "psnr": 20.113130166401476,
+      "ssim": 0.6285342574119568,
+      "grad": 0.047290705144405365,
+      "mae255": 19.932995831981373,
+      "wave": 0.43397445539804275
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_3063",
+      "psnr": 25.21027121179797,
+      "ssim": 0.7183752059936523,
+      "grad": 0.02555903047323227,
+      "mae255": 11.33690736509891,
+      "wave": 0.2861385836498459
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_335094",
+      "psnr": 21.827276075234572,
+      "ssim": 0.8103263974189758,
+      "grad": 0.03444932401180267,
+      "mae255": 16.134117165596678,
+      "wave": 0.1800168768899184
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_347031",
+      "psnr": 16.868327886721282,
+      "ssim": 0.5992278456687927,
+      "grad": 0.03246127441525459,
+      "mae255": 30.337385246127155,
+      "wave": 0.3078063218385443
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_372019",
+      "psnr": 24.01241293484151,
+      "ssim": 0.6568713188171387,
+      "grad": 0.03494831547141075,
+      "mae255": 12.52662142639636,
+      "wave": 0.27591547102888186
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_384022",
+      "psnr": 23.973078009673685,
+      "ssim": 0.6414170861244202,
+      "grad": 0.031353116035461426,
+      "mae255": 12.519073019917073,
+      "wave": 0.4281653467700025
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_41006",
+      "psnr": 24.79155220233723,
+      "ssim": 0.7547902464866638,
+      "grad": 0.02250845730304718,
+      "mae255": 11.854069799212255,
+      "wave": 0.5461040196421072
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_49024",
+      "psnr": 23.55283957662058,
+      "ssim": 0.7076827883720398,
+      "grad": 0.025594517588615417,
+      "mae255": 13.523007666739346,
+      "wave": 0.21852118367526682
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_65084",
+      "psnr": 24.834930766492924,
+      "ssim": 0.7801644206047058,
+      "grad": 0.0245173592120409,
+      "mae255": 11.284027156742269,
+      "wave": 0.3464974548567551
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_70011",
+      "psnr": 22.97746191955431,
+      "ssim": 0.5874426960945129,
+      "grad": 0.04424732178449631,
+      "mae255": 14.449928045440572,
+      "wave": 0.41656287913135714
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_77062",
+      "psnr": 22.57307697577005,
+      "ssim": 0.7876364588737488,
+      "grad": 0.03738892823457718,
+      "mae255": 15.106896290192395,
+      "wave": 0.2665762325868797
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_79073",
+      "psnr": 23.267840272081386,
+      "ssim": 0.7904503345489502,
+      "grad": 0.03481261432170868,
+      "mae255": 13.648311829678477,
+      "wave": 0.436770570116265
+    },
+    {
+      "arm": "restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_81095",
+      "psnr": 19.995234162499543,
+      "ssim": 0.5320667028427124,
+      "grad": 0.043936342000961304,
+      "mae255": 19.78381000067401,
+      "wave": 0.3924527775703963
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_kodak_kodim19",
+      "psnr": 21.493793441607835,
+      "ssim": 0.6972108483314514,
+      "grad": 0.030173499137163162,
+      "mae255": 16.200630191041796,
+      "wave": 0.13231112453349558
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_kodak_kodim20",
+      "psnr": 16.58266980437411,
+      "ssim": 0.48531270027160645,
+      "grad": 0.04067503660917282,
+      "mae255": 32.04599987881046,
+      "wave": 0.2729374179285948
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_kodak_kodim22",
+      "psnr": 20.75172851595719,
+      "ssim": 0.6240746974945068,
+      "grad": 0.02573292702436447,
+      "mae255": 18.819168367092516,
+      "wave": 0.2714443909157394
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_kodak_kodim24",
+      "psnr": 24.86222153001934,
+      "ssim": 0.7780491709709167,
+      "grad": 0.034263476729393005,
+      "mae255": 11.058772501655767,
+      "wave": 0.13529231028187869
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_100039",
+      "psnr": 23.06000557746692,
+      "ssim": 0.8084743022918701,
+      "grad": 0.029045626521110535,
+      "mae255": 13.960314328487584,
+      "wave": 0.13797382888604726
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_103029",
+      "psnr": 23.25105436171186,
+      "ssim": 0.7660160064697266,
+      "grad": 0.020153949037194252,
+      "mae255": 14.108802186497087,
+      "wave": 0.3331971645810326
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_103078",
+      "psnr": 21.249666270675768,
+      "ssim": 0.771279513835907,
+      "grad": 0.030112551525235176,
+      "mae255": 17.040178197644877,
+      "wave": 0.1705615243321587
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_104055",
+      "psnr": 23.88037079747324,
+      "ssim": 0.5954709053039551,
+      "grad": 0.03408343717455864,
+      "mae255": 12.724166206611471,
+      "wave": 0.2936021910704428
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_107072",
+      "psnr": 16.180911933376372,
+      "ssim": 0.5707502961158752,
+      "grad": 0.039814844727516174,
+      "mae255": 33.10532366359212,
+      "wave": 0.2821484287905843
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_140088",
+      "psnr": 21.869987228311313,
+      "ssim": 0.6078713536262512,
+      "grad": 0.03328277915716171,
+      "mae255": 15.138658681319868,
+      "wave": 0.43678501116631585
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_16004",
+      "psnr": 21.63759548120741,
+      "ssim": 0.7840413451194763,
+      "grad": 0.037457939237356186,
+      "mae255": 15.30570101214579,
+      "wave": 0.20920537871697029
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_223004",
+      "psnr": 22.399012351496683,
+      "ssim": 0.7221758365631104,
+      "grad": 0.032881960272789,
+      "mae255": 15.024337207409104,
+      "wave": 0.22744847600931561
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_232076",
+      "psnr": 24.06646220020082,
+      "ssim": 0.6391232013702393,
+      "grad": 0.04089853912591934,
+      "mae255": 12.107516660613413,
+      "wave": 0.32272916212087277
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_247003",
+      "psnr": 26.209560210198255,
+      "ssim": 0.8495972752571106,
+      "grad": 0.021897396072745323,
+      "mae255": 9.913592396477355,
+      "wave": 0.2027332386157606
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_281017",
+      "psnr": 23.62859351817095,
+      "ssim": 0.6309338212013245,
+      "grad": 0.034817587584257126,
+      "mae255": 13.169157457256233,
+      "wave": 0.1810445622922559
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_296058",
+      "psnr": 20.418053512390856,
+      "ssim": 0.6667205691337585,
+      "grad": 0.0456983856856823,
+      "mae255": 19.17948506621798,
+      "wave": 0.3073690001646973
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_3063",
+      "psnr": 25.21027121179797,
+      "ssim": 0.7183752059936523,
+      "grad": 0.02555903047323227,
+      "mae255": 11.33690736509891,
+      "wave": 0.2861385836498459
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_335094",
+      "psnr": 21.827276075234572,
+      "ssim": 0.8103263974189758,
+      "grad": 0.03444932401180267,
+      "mae255": 16.134117165596678,
+      "wave": 0.1800168768899184
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_347031",
+      "psnr": 16.968249181649522,
+      "ssim": 0.6530231833457947,
+      "grad": 0.028302954509854317,
+      "mae255": 30.232684457386654,
+      "wave": 0.07647726989112225
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_372019",
+      "psnr": 24.01241293484151,
+      "ssim": 0.6568713188171387,
+      "grad": 0.03494831547141075,
+      "mae255": 12.52662142639636,
+      "wave": 0.27591547102888186
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_384022",
+      "psnr": 24.567224265227082,
+      "ssim": 0.6765086650848389,
+      "grad": 0.030115380883216858,
+      "mae255": 11.667406876800612,
+      "wave": 0.2331764017869262
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_41006",
+      "psnr": 24.79155220233723,
+      "ssim": 0.7547902464866638,
+      "grad": 0.02250845730304718,
+      "mae255": 11.854069799212255,
+      "wave": 0.5461040196421072
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_49024",
+      "psnr": 23.811922797534216,
+      "ssim": 0.7677502632141113,
+      "grad": 0.01860729604959488,
+      "mae255": 13.120162623357174,
+      "wave": 0.09131573237069965
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_65084",
+      "psnr": 24.834930766492924,
+      "ssim": 0.7801644206047058,
+      "grad": 0.0245173592120409,
+      "mae255": 11.284027156742269,
+      "wave": 0.3464974548567551
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_70011",
+      "psnr": 23.74391430666833,
+      "ssim": 0.6537868976593018,
+      "grad": 0.030553171411156654,
+      "mae255": 13.18768145487752,
+      "wave": 0.2729759392095639
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_77062",
+      "psnr": 22.804347274325714,
+      "ssim": 0.8081417083740234,
+      "grad": 0.03414914011955261,
+      "mae255": 14.783053286683199,
+      "wave": 0.09327368817153076
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_79073",
+      "psnr": 23.267840272081386,
+      "ssim": 0.7904503345489502,
+      "grad": 0.03481261432170868,
+      "mae255": 13.648311829678477,
+      "wave": 0.436770570116265
+    },
+    {
+      "arm": "restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_81095",
+      "psnr": 19.995234162499543,
+      "ssim": 0.5320667028427124,
+      "grad": 0.043936342000961304,
+      "mae255": 19.78381000067401,
+      "wave": 0.3924527775703963
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_kodak_kodim19",
+      "psnr": 20.93944186453902,
+      "ssim": 0.6951777338981628,
+      "grad": 0.029926996678113937,
+      "mae255": 16.977993878440714,
+      "wave": 0.1993263875218149
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_kodak_kodim20",
+      "psnr": 17.22856822946436,
+      "ssim": 0.4724251329898834,
+      "grad": 0.04264276474714279,
+      "mae255": 29.108526054759096,
+      "wave": 0.43258211989269657
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_kodak_kodim22",
+      "psnr": 19.626910988632076,
+      "ssim": 0.5803095698356628,
+      "grad": 0.025385551154613495,
+      "mae255": 21.691474279219136,
+      "wave": 0.461466346397126
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_kodak_kodim24",
+      "psnr": 24.697642178477803,
+      "ssim": 0.7753936648368835,
+      "grad": 0.03347551077604294,
+      "mae255": 11.317640459553786,
+      "wave": 0.19028521689818578
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_100039",
+      "psnr": 22.953211332753444,
+      "ssim": 0.7755349278450012,
+      "grad": 0.029244378209114075,
+      "mae255": 14.075934685306493,
+      "wave": 0.45005021016774854
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_103029",
+      "psnr": 22.90773497658488,
+      "ssim": 0.7637304663658142,
+      "grad": 0.019568661227822304,
+      "mae255": 14.481959736912415,
+      "wave": 0.4242286674089614
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_103078",
+      "psnr": 21.099978912182515,
+      "ssim": 0.6954737305641174,
+      "grad": 0.03292858600616455,
+      "mae255": 17.20107235621981,
+      "wave": 0.5555489311529441
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_104055",
+      "psnr": 22.6947359180139,
+      "ssim": 0.5628514885902405,
+      "grad": 0.04573388397693634,
+      "mae255": 14.9647740288151,
+      "wave": 0.4818228011097235
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_107072",
+      "psnr": 17.744546958489384,
+      "ssim": 0.6147192120552063,
+      "grad": 0.04102182760834694,
+      "mae255": 26.720402823061704,
+      "wave": 0.44778071522907315
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_140088",
+      "psnr": 21.805070681945597,
+      "ssim": 0.6058023571968079,
+      "grad": 0.03111359477043152,
+      "mae255": 15.29929485250463,
+      "wave": 0.4323705854768447
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_16004",
+      "psnr": 21.1904892983993,
+      "ssim": 0.7468166947364807,
+      "grad": 0.0451463982462883,
+      "mae255": 16.280368760300377,
+      "wave": 0.4120248732630735
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_223004",
+      "psnr": 23.443741371798698,
+      "ssim": 0.7005149722099304,
+      "grad": 0.03449734300374985,
+      "mae255": 13.409178567544728,
+      "wave": 0.43636562586607636
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_232076",
+      "psnr": 23.804712231978783,
+      "ssim": 0.6380792260169983,
+      "grad": 0.0393344983458519,
+      "mae255": 12.629351157556812,
+      "wave": 0.40794569529713876
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_247003",
+      "psnr": 26.110931948479752,
+      "ssim": 0.8391299247741699,
+      "grad": 0.021845778450369835,
+      "mae255": 9.9671419115883,
+      "wave": 0.28123641021870904
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_281017",
+      "psnr": 24.096404262503704,
+      "ssim": 0.6572150588035583,
+      "grad": 0.03393390774726868,
+      "mae255": 12.460477485220167,
+      "wave": 0.22709443997898474
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_296058",
+      "psnr": 18.88569855201797,
+      "ssim": 0.629472017288208,
+      "grad": 0.04389578849077225,
+      "mae255": 23.460390423327482,
+      "wave": 0.49561283438867526
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_3063",
+      "psnr": 25.297473317513088,
+      "ssim": 0.7228475213050842,
+      "grad": 0.024696514010429382,
+      "mae255": 11.195268279604278,
+      "wave": 0.2823339782591392
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_335094",
+      "psnr": 22.70432492577378,
+      "ssim": 0.8066160678863525,
+      "grad": 0.03325025737285614,
+      "mae255": 14.30376307280767,
+      "wave": 0.2761236690768637
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_347031",
+      "psnr": 17.986477832217776,
+      "ssim": 0.6043485999107361,
+      "grad": 0.03216240182518959,
+      "mae255": 25.384132850422816,
+      "wave": 0.3422265312948282
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_372019",
+      "psnr": 23.774439518876296,
+      "ssim": 0.6580662727355957,
+      "grad": 0.03417649865150452,
+      "mae255": 12.96280000036802,
+      "wave": 0.29197246097109014
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_384022",
+      "psnr": 23.287438268879043,
+      "ssim": 0.636215329170227,
+      "grad": 0.029817352071404457,
+      "mae255": 13.817120600099173,
+      "wave": 0.4717611114588285
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_41006",
+      "psnr": 24.258472153161783,
+      "ssim": 0.7669003009796143,
+      "grad": 0.02111108973622322,
+      "mae255": 12.649467817956719,
+      "wave": 0.4753236791323298
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_49024",
+      "psnr": 24.22880103343371,
+      "ssim": 0.7016239762306213,
+      "grad": 0.025418363511562347,
+      "mae255": 12.452955758998172,
+      "wave": 0.2615636761219357
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_65084",
+      "psnr": 24.282563594308346,
+      "ssim": 0.7780348658561707,
+      "grad": 0.022839201614260674,
+      "mae255": 12.1521797035318,
+      "wave": 0.36109531270908746
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_70011",
+      "psnr": 23.81527268215286,
+      "ssim": 0.6194446682929993,
+      "grad": 0.04388103634119034,
+      "mae255": 13.211899498563753,
+      "wave": 0.4656138959500697
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_77062",
+      "psnr": 21.019423319648,
+      "ssim": 0.7920656800270081,
+      "grad": 0.03287797048687935,
+      "mae255": 18.714078643215117,
+      "wave": 0.36221164343354156
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_79073",
+      "psnr": 22.632836586978804,
+      "ssim": 0.7834958434104919,
+      "grad": 0.034438494592905045,
+      "mae255": 14.82201853684927,
+      "wave": 0.48308998219686394
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "standard",
+      "id": "compound_bsds_test_81095",
+      "psnr": 20.80949486854906,
+      "ssim": 0.5374346375465393,
+      "grad": 0.04323289915919304,
+      "mae255": 18.103367461797717,
+      "wave": 0.39859635140001487
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_kodak_kodim19",
+      "psnr": 20.93944186453902,
+      "ssim": 0.6951777338981628,
+      "grad": 0.029926996678113937,
+      "mae255": 16.977993878440714,
+      "wave": 0.1993263875218149
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_kodak_kodim20",
+      "psnr": 17.40361326671757,
+      "ssim": 0.494620680809021,
+      "grad": 0.0395815372467041,
+      "mae255": 28.60656531502528,
+      "wave": 0.32039163932503006
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_kodak_kodim22",
+      "psnr": 20.013602624302766,
+      "ssim": 0.6286055445671082,
+      "grad": 0.024664541706442833,
+      "mae255": 20.772236655587335,
+      "wave": 0.3109885016673683
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_kodak_kodim24",
+      "psnr": 24.697642178477803,
+      "ssim": 0.7753936648368835,
+      "grad": 0.03347551077604294,
+      "mae255": 11.317640459553786,
+      "wave": 0.19028521689818578
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_100039",
+      "psnr": 24.07225429234365,
+      "ssim": 0.8270244598388672,
+      "grad": 0.027268853038549423,
+      "mae255": 12.190489505049982,
+      "wave": 0.1941842508052866
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_103029",
+      "psnr": 22.90773497658488,
+      "ssim": 0.7637304663658142,
+      "grad": 0.019568661227822304,
+      "mae255": 14.481959736912415,
+      "wave": 0.4242286674089614
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_103078",
+      "psnr": 22.020239967104622,
+      "ssim": 0.7810558676719666,
+      "grad": 0.029249554499983788,
+      "mae255": 15.337432483212297,
+      "wave": 0.23689456248607962
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_104055",
+      "psnr": 23.058971838222885,
+      "ssim": 0.6250599026679993,
+      "grad": 0.03171315789222717,
+      "mae255": 14.417338663323562,
+      "wave": 0.371349945558676
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_107072",
+      "psnr": 17.88159553070152,
+      "ssim": 0.6438502669334412,
+      "grad": 0.03519973158836365,
+      "mae255": 26.35975045213172,
+      "wave": 0.34240510191497486
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_140088",
+      "psnr": 21.805070681945597,
+      "ssim": 0.6058023571968079,
+      "grad": 0.03111359477043152,
+      "mae255": 15.29929485250463,
+      "wave": 0.4323705854768447
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_16004",
+      "psnr": 21.58504809018106,
+      "ssim": 0.7840260863304138,
+      "grad": 0.03673151880502701,
+      "mae255": 15.364686296788648,
+      "wave": 0.2359899978427225
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_223004",
+      "psnr": 23.861194598695498,
+      "ssim": 0.7294058203697205,
+      "grad": 0.03174847364425659,
+      "mae255": 12.733814091573805,
+      "wave": 0.336335659557375
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_232076",
+      "psnr": 23.804712231978783,
+      "ssim": 0.6380792260169983,
+      "grad": 0.0393344983458519,
+      "mae255": 12.629351157556812,
+      "wave": 0.40794569529713876
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_247003",
+      "psnr": 26.110931948479752,
+      "ssim": 0.8391299247741699,
+      "grad": 0.021845778450369835,
+      "mae255": 9.9671419115883,
+      "wave": 0.28123641021870904
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_281017",
+      "psnr": 24.096404262503704,
+      "ssim": 0.6572150588035583,
+      "grad": 0.03393390774726868,
+      "mae255": 12.460477485220167,
+      "wave": 0.22709443997898474
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_296058",
+      "psnr": 19.195121030169037,
+      "ssim": 0.6713759899139404,
+      "grad": 0.04234468936920166,
+      "mae255": 22.494729239098206,
+      "wave": 0.3676542990669187
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_3063",
+      "psnr": 25.297473317513088,
+      "ssim": 0.7228475213050842,
+      "grad": 0.024696514010429382,
+      "mae255": 11.195268279604278,
+      "wave": 0.2823339782591392
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_335094",
+      "psnr": 22.70432492577378,
+      "ssim": 0.8066160678863525,
+      "grad": 0.03325025737285614,
+      "mae255": 14.30376307280767,
+      "wave": 0.2761236690768637
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_347031",
+      "psnr": 18.183314869782144,
+      "ssim": 0.6690607070922852,
+      "grad": 0.02774791419506073,
+      "mae255": 24.884057758592633,
+      "wave": 0.1037144425866468
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_372019",
+      "psnr": 23.774439518876296,
+      "ssim": 0.6580662727355957,
+      "grad": 0.03417649865150452,
+      "mae255": 12.96280000036802,
+      "wave": 0.29197246097109014
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_384022",
+      "psnr": 23.733891707708253,
+      "ssim": 0.6746866703033447,
+      "grad": 0.029245510697364807,
+      "mae255": 13.170608126613388,
+      "wave": 0.2699949117966018
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_41006",
+      "psnr": 24.258472153161783,
+      "ssim": 0.7669003009796143,
+      "grad": 0.02111108973622322,
+      "mae255": 12.649467817956719,
+      "wave": 0.4753236791323298
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_49024",
+      "psnr": 24.67362301251434,
+      "ssim": 0.764543354511261,
+      "grad": 0.01857898384332657,
+      "mae255": 11.820197536650952,
+      "wave": 0.13055592072571448
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_65084",
+      "psnr": 24.282563594308346,
+      "ssim": 0.7780348658561707,
+      "grad": 0.022839201614260674,
+      "mae255": 12.1521797035318,
+      "wave": 0.36109531270908746
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_70011",
+      "psnr": 24.86381338629773,
+      "ssim": 0.7120874524116516,
+      "grad": 0.02614285610616207,
+      "mae255": 11.556008951214096,
+      "wave": 0.3017354702640038
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_77062",
+      "psnr": 21.111442319433547,
+      "ssim": 0.8112168908119202,
+      "grad": 0.03040320612490177,
+      "mae255": 18.781198813390887,
+      "wave": 0.18710142634570623
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_79073",
+      "psnr": 22.632836586978804,
+      "ssim": 0.7834958434104919,
+      "grad": 0.034438494592905045,
+      "mae255": 14.82201853684927,
+      "wave": 0.48308998219686394
+    },
+    {
+      "arm": "phys-restormer",
+      "scenario": "explicit",
+      "id": "compound_bsds_test_81095",
+      "psnr": 20.80949486854906,
+      "ssim": 0.5374346375465393,
+      "grad": 0.04323289915919304,
+      "mae255": 18.103367461797717,
+      "wave": 0.39859635140001487
+    }
+  ],
+  "explicit_minus_standard": {
+    "nafnet": {
+      "mean_db": 0.16006229342725195,
+      "wins": 14,
+      "losses": 0,
+      "bootstrap_95": [
+        0.0879606676835183,
+        0.23706105397297214
+      ]
+    },
+    "phys-nafnet": {
+      "mean_db": 0.19565065524666622,
+      "wins": 14,
+      "losses": 0,
+      "bootstrap_95": [
+        0.10500717152426604,
+        0.2973183298897272
+      ]
+    },
+    "restormer": {
+      "mean_db": 0.18695210308748653,
+      "wins": 14,
+      "losses": 0,
+      "bootstrap_95": [
+        0.10276447241764125,
+        0.27905657435677755
+      ]
+    },
+    "phys-restormer": {
+      "mean_db": 0.23044399414612812,
+      "wins": 14,
+      "losses": 0,
+      "bootstrap_95": [
+        0.11898448733012329,
+        0.3579333257677444
+      ]
+    }
+  }
+}

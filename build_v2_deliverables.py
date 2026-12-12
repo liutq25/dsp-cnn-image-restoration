@@ -534,7 +534,8 @@ def update_html_and_paper_and_word(data):
         for run in p.runs:
             run.font.size = Pt(9)
 
-    out_docx = ROOT / "课程论文_数字信号处理与CNN图像条纹与莫尔纹去除.docx"
+    out_docx = ROOT / "results/my_archive_docs/legacy.docx"
+    out_docx.parent.mkdir(exist_ok=True, parents=True)
     doc.save(out_docx)
     return out_docx
 

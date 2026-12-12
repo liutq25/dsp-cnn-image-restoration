@@ -1,4 +1,6 @@
-# 队友接手指南
+# 早期频域实验接手指南
+
+当前系统、模型权重和答辩材料见 [PhysRestore 首页](../README.md)。首次运行请按[单图说明](../physrestore/README.md)操作。下文保留原有实验的命令与评分口径。
 
 先看[项目首页](../README.md)和[项目结题总览](PROJECT_OVERVIEW.md)。默认分支 `main` 汇集了课程实现、Exp1–23、公开频闪、四类仿真和后续统计。更改可通过 Fork 和 Pull Request 提交。[研究执行记录](EXECUTION.md)
 
