@@ -23,6 +23,8 @@
 
 ## 看效果
 
+**一张图里有两种斜纹，哪一种该留下？** 在同一张自然照片上保留一块印花，再加一层贯穿画面的彩条，就能分别检查算法留下了什么、又扣掉了什么。48 张留出底图的这组仿真中，项目在 42 张上同时超过小波 + FFT 和 ARPENOS，两种对照均使用相同的 CourseCNN。[看两端案例和实际扣除的条纹](paper_v3/PROJECT_OVERVIEW.md#哪一层条纹该留下)
+
 下图是受控三阶彩条实验中的恢复样例。可直接在 GitHub 打开[输入图、纯 CNN、项目输出和干净参考](paper_v3/results/exp9/example)，或查看[课堂拍屏与公开实拍对照](paper_v3/PROJECT_OVERVIEW.md#三组效果图)。
 
 ![受控变频彩条恢复对照](results/cubic/recovery.png)
